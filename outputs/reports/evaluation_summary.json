@@ -1,0 +1,36 @@
+{
+  "n_results": 950,
+  "models": [
+    "CDTEP_FP",
+    "DeltaLGBM",
+    "IndependentMPP_RF",
+    "MMPLookup",
+    "RF_context_only",
+    "RF_mol_pair_diff",
+    "RF_transform_only",
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "b5",
+    "b6"
+  ],
+  "datasets": [
+    "Caco2",
+    "FUBrain",
+    "FreeSolv",
+    "HalfLife",
+    "HemoTox",
+    "HepClear",
+    "MicroClear",
+    "RenClear",
+    "Sol",
+    "VDss"
+  ],
+  "splits": [
+    "random",
+    "scaffold",
+    "transformation"
+  ],
+  "n_statistical_comparisons": 48
+}

@@ -1,0 +1,40 @@
+# ── Uncertainty estimation configuration ─────────────────────────────────────
+
+uncertainty:
+  enabled: true
+
+  # ── Primary method: Deep Ensemble ────────────────────────────────────────────
+  # Reference: Lakshminarayanan et al. (2017) NeurIPS
+  # Chosen because:
+  #   - State-of-the-art calibration for molecular property prediction
+  #   - No architectural change required
+  #   - Naturally parallelisable
+  #   - No additional hyperparameters
+  method: "ensemble"
+  ensemble:
+    n_members: 5              # 5 independently trained models
+    seeds: [42, 43, 44, 45, 46]
+    # Predictions: mean across ensemble members
+    # Uncertainty: std across ensemble members
+
+  # ── Secondary method: MC Dropout (ablation) ──────────────────────────────────
+  mc_dropout:
+    enabled: false            # set true to also run MC Dropout comparison
+    n_samples: 50
+    dropout_rate: 0.1
+    # Apply dropout at ALL layers including at inference time
+
+  # ── Calibration evaluation ───────────────────────────────────────────────────
+  calibration:
+    n_bins: 10                # for expected calibration error (ECE)
+    confidence_levels:        # for prediction interval coverage
+      - 0.50
+      - 0.80
+      - 0.90
+      - 0.95
+
+  # ── Key scientific questions evaluated ───────────────────────────────────────
+  # 1. Is uncertainty correlated with error? (Spearman r)
+  # 2. Are calibration errors acceptable on IID vs OOD?
+  # 3. Are rare transformations assigned higher uncertainty?
+  # 4. Are scaffold-OOD examples assigned higher uncertainty?

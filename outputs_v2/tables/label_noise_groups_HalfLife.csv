@@ -1,0 +1,2 @@
+dataset,std_canon,classification,same_chemical_entity,n_records,raw_smiles_distinct,y_values,y_min,y_max,y_range,y_mean,y_sd,conflicting,exceeds_pipeline_threshold_0p5,raw_smiles_examples
+HalfLife,CCOc1cc(CC(=O)N[C@@H](CC(C)C)c2ccccc2N2CCCCC2)ccc1C(=O)O,notation_only,True,2,2,0.39794;-0.0604807,-0.060480747,0.397940009,0.458420756,0.168729631,0.3241524252042637,True,False,C(c1c(cc(cc1)CC(=O)N[C@@H](CC(C)C)c1c(cccc1)N1CCCCC1)OCC)(=O)O | CCOc1cc(CC(=O)N[C@@H](CC(C)C)c2ccccc2N3CCCCC3)ccc1C(=O)O

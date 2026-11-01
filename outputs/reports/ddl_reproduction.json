@@ -1,0 +1,19 @@
+{
+  "original_paper": "Fralish et al. (2023) J. Cheminform. 15(1):101",
+  "original_repo": "https://github.com/RekerLab/DeepDelta",
+  "original_chemprop_version": "1.5.2",
+  "differences_from_original": [
+    "Trained on MMP pairs only (not full cross-merge of all molecules). This isolates the effect of the representation from the data selection strategy.",
+    "Split is molecule-level (matches our proposed model splits for fair comparison).",
+    "5 random seeds used (original paper uses 5x10-fold CV)."
+  ],
+  "what_is_identical": [
+    "Two-molecule Chemprop D-MPNN architecture.",
+    "50 training epochs.",
+    "R2 as training metric.",
+    "Sum aggregation.",
+    "Directly predicts \u0394Property (delta-learning)."
+  ],
+  "claims_about_reproduction": "This is NOT an exact reproduction of the original DDL evaluation. The training data selection (MMP pairs vs. cross-merge) differs. For the original DDL results, refer to Fralish et al. (2023).",
+  "status": "NOT_RUN_CHEMPROP_UNAVAILABLE"
+}

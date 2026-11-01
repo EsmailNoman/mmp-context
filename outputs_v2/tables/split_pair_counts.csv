@@ -1,0 +1,351 @@
+dataset,split_type,seed_file,partition,status,n_molecules,n_forward_rows,n_unique_pairs,inflation_rows_over_pairs
+Caco2,random,seed_42.json,train,OK,724.0,471.0,300.0,1.57
+Caco2,random,seed_42.json,val,OK,90.0,4.0,2.0,2.0
+Caco2,random,seed_42.json,test,OK,90.0,4.0,3.0,1.333
+Caco2,random,seed_43.json,train,OK,724.0,441.0,266.0,1.658
+Caco2,random,seed_43.json,val,OK,90.0,10.0,7.0,1.429
+Caco2,random,seed_43.json,test,OK,90.0,6.0,5.0,1.2
+Caco2,random,seed_44.json,train,OK,724.0,465.0,290.0,1.603
+Caco2,random,seed_44.json,val,OK,90.0,3.0,2.0,1.5
+Caco2,random,seed_44.json,test,OK,90.0,6.0,5.0,1.2
+Caco2,random,seed_45.json,train,OK,724.0,426.0,283.0,1.505
+Caco2,random,seed_45.json,val,OK,90.0,7.0,4.0,1.75
+Caco2,random,seed_45.json,test,OK,90.0,11.0,6.0,1.833
+Caco2,random,seed_46.json,train,OK,724.0,458.0,285.0,1.607
+Caco2,random,seed_46.json,val,OK,90.0,1.0,1.0,1.0
+Caco2,random,seed_46.json,test,OK,90.0,7.0,5.0,1.4
+Caco2,scaffold,seed_42.json,train,OK,724.0,625.0,396.0,1.578
+Caco2,scaffold,seed_42.json,val,OK,90.0,37.0,24.0,1.542
+Caco2,scaffold,seed_42.json,test,OK,90.0,12.0,6.0,2.0
+Caco2,scaffold,seed_43.json,train,OK,724.0,625.0,396.0,1.578
+Caco2,scaffold,seed_43.json,val,OK,90.0,37.0,24.0,1.542
+Caco2,scaffold,seed_43.json,test,OK,90.0,12.0,6.0,2.0
+Caco2,scaffold,seed_44.json,train,OK,724.0,625.0,396.0,1.578
+Caco2,scaffold,seed_44.json,val,OK,90.0,37.0,24.0,1.542
+Caco2,scaffold,seed_44.json,test,OK,90.0,12.0,6.0,2.0
+Caco2,scaffold,seed_45.json,train,OK,724.0,625.0,396.0,1.578
+Caco2,scaffold,seed_45.json,val,OK,90.0,37.0,24.0,1.542
+Caco2,scaffold,seed_45.json,test,OK,90.0,12.0,6.0,2.0
+Caco2,scaffold,seed_46.json,train,OK,724.0,625.0,396.0,1.578
+Caco2,scaffold,seed_46.json,val,OK,90.0,37.0,24.0,1.542
+Caco2,scaffold,seed_46.json,test,OK,90.0,12.0,6.0,2.0
+Caco2,transformation,seed_42.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+Caco2,transformation,seed_43.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+Caco2,transformation,seed_44.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+Caco2,transformation,seed_45.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+Caco2,transformation,seed_46.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+FUBrain,random,seed_42.json,train,OK,203.0,55.0,40.0,1.375
+FUBrain,random,seed_42.json,val,OK,25.0,0.0,0.0,
+FUBrain,random,seed_42.json,test,OK,25.0,0.0,0.0,
+FUBrain,random,seed_43.json,train,OK,203.0,29.0,20.0,1.45
+FUBrain,random,seed_43.json,val,OK,25.0,3.0,3.0,1.0
+FUBrain,random,seed_43.json,test,OK,25.0,7.0,2.0,3.5
+FUBrain,random,seed_44.json,train,OK,203.0,49.0,37.0,1.324
+FUBrain,random,seed_44.json,val,OK,25.0,0.0,0.0,
+FUBrain,random,seed_44.json,test,OK,25.0,0.0,0.0,
+FUBrain,random,seed_45.json,train,OK,203.0,48.0,33.0,1.455
+FUBrain,random,seed_45.json,val,OK,25.0,0.0,0.0,
+FUBrain,random,seed_45.json,test,OK,25.0,1.0,1.0,1.0
+FUBrain,random,seed_46.json,train,OK,203.0,47.0,30.0,1.567
+FUBrain,random,seed_46.json,val,OK,25.0,2.0,2.0,1.0
+FUBrain,random,seed_46.json,test,OK,25.0,0.0,0.0,
+FUBrain,scaffold,seed_42.json,train,OK,203.0,67.0,46.0,1.457
+FUBrain,scaffold,seed_42.json,val,OK,25.0,1.0,1.0,1.0
+FUBrain,scaffold,seed_42.json,test,OK,25.0,1.0,1.0,1.0
+FUBrain,scaffold,seed_43.json,train,OK,203.0,67.0,46.0,1.457
+FUBrain,scaffold,seed_43.json,val,OK,25.0,1.0,1.0,1.0
+FUBrain,scaffold,seed_43.json,test,OK,25.0,1.0,1.0,1.0
+FUBrain,scaffold,seed_44.json,train,OK,203.0,67.0,46.0,1.457
+FUBrain,scaffold,seed_44.json,val,OK,25.0,1.0,1.0,1.0
+FUBrain,scaffold,seed_44.json,test,OK,25.0,1.0,1.0,1.0
+FUBrain,scaffold,seed_45.json,train,OK,203.0,67.0,46.0,1.457
+FUBrain,scaffold,seed_45.json,val,OK,25.0,1.0,1.0,1.0
+FUBrain,scaffold,seed_45.json,test,OK,25.0,1.0,1.0,1.0
+FUBrain,scaffold,seed_46.json,train,OK,203.0,67.0,46.0,1.457
+FUBrain,scaffold,seed_46.json,val,OK,25.0,1.0,1.0,1.0
+FUBrain,scaffold,seed_46.json,test,OK,25.0,1.0,1.0,1.0
+FUBrain,transformation,seed_42.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+FUBrain,transformation,seed_43.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+FUBrain,transformation,seed_44.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+FUBrain,transformation,seed_45.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+FUBrain,transformation,seed_46.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+FreeSolv,random,seed_42.json,train,OK,502.0,589.0,524.0,1.124
+FreeSolv,random,seed_42.json,val,OK,63.0,8.0,7.0,1.143
+FreeSolv,random,seed_42.json,test,OK,63.0,15.0,14.0,1.071
+FreeSolv,random,seed_43.json,train,OK,502.0,549.0,488.0,1.125
+FreeSolv,random,seed_43.json,val,OK,63.0,8.0,7.0,1.143
+FreeSolv,random,seed_43.json,test,OK,63.0,20.0,19.0,1.053
+FreeSolv,random,seed_44.json,train,OK,502.0,611.0,541.0,1.129
+FreeSolv,random,seed_44.json,val,OK,63.0,15.0,15.0,1.0
+FreeSolv,random,seed_44.json,test,OK,63.0,6.0,6.0,1.0
+FreeSolv,random,seed_45.json,train,OK,502.0,594.0,525.0,1.131
+FreeSolv,random,seed_45.json,val,OK,63.0,8.0,8.0,1.0
+FreeSolv,random,seed_45.json,test,OK,63.0,18.0,14.0,1.286
+FreeSolv,random,seed_46.json,train,OK,502.0,706.0,629.0,1.122
+FreeSolv,random,seed_46.json,val,OK,63.0,2.0,2.0,1.0
+FreeSolv,random,seed_46.json,test,OK,63.0,5.0,4.0,1.25
+FreeSolv,scaffold,seed_42.json,train,OK,496.0,929.0,824.0,1.127
+FreeSolv,scaffold,seed_42.json,val,OK,68.0,24.0,23.0,1.043
+FreeSolv,scaffold,seed_42.json,test,OK,64.0,0.0,0.0,
+FreeSolv,scaffold,seed_43.json,train,OK,496.0,929.0,824.0,1.127
+FreeSolv,scaffold,seed_43.json,val,OK,68.0,24.0,23.0,1.043
+FreeSolv,scaffold,seed_43.json,test,OK,64.0,0.0,0.0,
+FreeSolv,scaffold,seed_44.json,train,OK,496.0,929.0,824.0,1.127
+FreeSolv,scaffold,seed_44.json,val,OK,68.0,24.0,23.0,1.043
+FreeSolv,scaffold,seed_44.json,test,OK,64.0,0.0,0.0,
+FreeSolv,scaffold,seed_45.json,train,OK,496.0,929.0,824.0,1.127
+FreeSolv,scaffold,seed_45.json,val,OK,68.0,24.0,23.0,1.043
+FreeSolv,scaffold,seed_45.json,test,OK,64.0,0.0,0.0,
+FreeSolv,scaffold,seed_46.json,train,OK,496.0,929.0,824.0,1.127
+FreeSolv,scaffold,seed_46.json,val,OK,68.0,24.0,23.0,1.043
+FreeSolv,scaffold,seed_46.json,test,OK,64.0,0.0,0.0,
+FreeSolv,transformation,seed_42.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+FreeSolv,transformation,seed_43.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+FreeSolv,transformation,seed_44.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+FreeSolv,transformation,seed_45.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+FreeSolv,transformation,seed_46.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+HalfLife,random,seed_42.json,train,OK,1020.0,158.0,109.0,1.45
+HalfLife,random,seed_42.json,val,OK,127.0,2.0,1.0,2.0
+HalfLife,random,seed_42.json,test,OK,127.0,2.0,2.0,1.0
+HalfLife,random,seed_43.json,train,OK,1020.0,146.0,94.0,1.553
+HalfLife,random,seed_43.json,val,OK,127.0,1.0,1.0,1.0
+HalfLife,random,seed_43.json,test,OK,127.0,3.0,1.0,3.0
+HalfLife,random,seed_44.json,train,OK,1020.0,150.0,101.0,1.485
+HalfLife,random,seed_44.json,val,OK,127.0,4.0,2.0,2.0
+HalfLife,random,seed_44.json,test,OK,127.0,2.0,1.0,2.0
+HalfLife,random,seed_45.json,train,OK,1020.0,123.0,89.0,1.382
+HalfLife,random,seed_45.json,val,OK,127.0,4.0,2.0,2.0
+HalfLife,random,seed_45.json,test,OK,127.0,2.0,1.0,2.0
+HalfLife,random,seed_46.json,train,OK,1020.0,170.0,102.0,1.667
+HalfLife,random,seed_46.json,val,OK,127.0,2.0,2.0,1.0
+HalfLife,random,seed_46.json,test,OK,127.0,1.0,1.0,1.0
+HalfLife,scaffold,seed_42.json,train,OK,1020.0,191.0,124.0,1.54
+HalfLife,scaffold,seed_42.json,val,OK,127.0,4.0,3.0,1.333
+HalfLife,scaffold,seed_42.json,test,OK,127.0,12.0,6.0,2.0
+HalfLife,scaffold,seed_43.json,train,OK,1020.0,191.0,124.0,1.54
+HalfLife,scaffold,seed_43.json,val,OK,127.0,4.0,3.0,1.333
+HalfLife,scaffold,seed_43.json,test,OK,127.0,12.0,6.0,2.0
+HalfLife,scaffold,seed_44.json,train,OK,1020.0,191.0,124.0,1.54
+HalfLife,scaffold,seed_44.json,val,OK,127.0,4.0,3.0,1.333
+HalfLife,scaffold,seed_44.json,test,OK,127.0,12.0,6.0,2.0
+HalfLife,scaffold,seed_45.json,train,OK,1020.0,191.0,124.0,1.54
+HalfLife,scaffold,seed_45.json,val,OK,127.0,4.0,3.0,1.333
+HalfLife,scaffold,seed_45.json,test,OK,127.0,12.0,6.0,2.0
+HalfLife,scaffold,seed_46.json,train,OK,1020.0,191.0,124.0,1.54
+HalfLife,scaffold,seed_46.json,val,OK,127.0,4.0,3.0,1.333
+HalfLife,scaffold,seed_46.json,test,OK,127.0,12.0,6.0,2.0
+HalfLife,transformation,seed_42.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+HalfLife,transformation,seed_43.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+HalfLife,transformation,seed_44.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+HalfLife,transformation,seed_45.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+HalfLife,transformation,seed_46.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+HemoTox,random,seed_42.json,train,OK,604.0,578.0,298.0,1.94
+HemoTox,random,seed_42.json,val,OK,76.0,15.0,4.0,3.75
+HemoTox,random,seed_42.json,test,OK,76.0,0.0,0.0,
+HemoTox,random,seed_43.json,train,OK,604.0,634.0,313.0,2.026
+HemoTox,random,seed_43.json,val,OK,76.0,4.0,2.0,2.0
+HemoTox,random,seed_43.json,test,OK,76.0,2.0,1.0,2.0
+HemoTox,random,seed_44.json,train,OK,604.0,561.0,288.0,1.948
+HemoTox,random,seed_44.json,val,OK,76.0,5.0,2.0,2.5
+HemoTox,random,seed_44.json,test,OK,76.0,3.0,2.0,1.5
+HemoTox,random,seed_45.json,train,OK,604.0,507.0,257.0,1.973
+HemoTox,random,seed_45.json,val,OK,76.0,9.0,5.0,1.8
+HemoTox,random,seed_45.json,test,OK,76.0,3.0,2.0,1.5
+HemoTox,random,seed_46.json,train,OK,604.0,595.0,295.0,2.017
+HemoTox,random,seed_46.json,val,OK,76.0,3.0,3.0,1.0
+HemoTox,random,seed_46.json,test,OK,76.0,6.0,2.0,3.0
+HemoTox,scaffold,seed_42.json,train,OK,604.0,714.0,341.0,2.094
+HemoTox,scaffold,seed_42.json,val,OK,76.0,3.0,1.0,3.0
+HemoTox,scaffold,seed_42.json,test,OK,76.0,15.0,9.0,1.667
+HemoTox,scaffold,seed_43.json,train,OK,604.0,714.0,341.0,2.094
+HemoTox,scaffold,seed_43.json,val,OK,76.0,3.0,1.0,3.0
+HemoTox,scaffold,seed_43.json,test,OK,76.0,15.0,9.0,1.667
+HemoTox,scaffold,seed_44.json,train,OK,604.0,714.0,341.0,2.094
+HemoTox,scaffold,seed_44.json,val,OK,76.0,3.0,1.0,3.0
+HemoTox,scaffold,seed_44.json,test,OK,76.0,15.0,9.0,1.667
+HemoTox,scaffold,seed_45.json,train,OK,604.0,714.0,341.0,2.094
+HemoTox,scaffold,seed_45.json,val,OK,76.0,3.0,1.0,3.0
+HemoTox,scaffold,seed_45.json,test,OK,76.0,15.0,9.0,1.667
+HemoTox,scaffold,seed_46.json,train,OK,604.0,714.0,341.0,2.094
+HemoTox,scaffold,seed_46.json,val,OK,76.0,3.0,1.0,3.0
+HemoTox,scaffold,seed_46.json,test,OK,76.0,15.0,9.0,1.667
+HemoTox,transformation,seed_42.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+HemoTox,transformation,seed_43.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+HemoTox,transformation,seed_44.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+HemoTox,transformation,seed_45.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+HemoTox,transformation,seed_46.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+HepClear,random,seed_42.json,train,OK,619.0,639.0,328.0,1.948
+HepClear,random,seed_42.json,val,OK,77.0,23.0,11.0,2.091
+HepClear,random,seed_42.json,test,OK,77.0,16.0,9.0,1.778
+HepClear,random,seed_43.json,train,OK,619.0,717.0,365.0,1.964
+HepClear,random,seed_43.json,val,OK,77.0,14.0,6.0,2.333
+HepClear,random,seed_43.json,test,OK,77.0,2.0,1.0,2.0
+HepClear,random,seed_44.json,train,OK,619.0,706.0,363.0,1.945
+HepClear,random,seed_44.json,val,OK,77.0,32.0,13.0,2.462
+HepClear,random,seed_44.json,test,OK,77.0,5.0,2.0,2.5
+HepClear,random,seed_45.json,train,OK,619.0,810.0,423.0,1.915
+HepClear,random,seed_45.json,val,OK,77.0,5.0,2.0,2.5
+HepClear,random,seed_45.json,test,OK,77.0,2.0,1.0,2.0
+HepClear,random,seed_46.json,train,OK,619.0,720.0,366.0,1.967
+HepClear,random,seed_46.json,val,OK,77.0,5.0,3.0,1.667
+HepClear,random,seed_46.json,test,OK,77.0,16.0,8.0,2.0
+HepClear,scaffold,seed_42.json,train,OK,619.0,954.0,480.0,1.988
+HepClear,scaffold,seed_42.json,val,OK,77.0,20.0,16.0,1.25
+HepClear,scaffold,seed_42.json,test,OK,77.0,17.0,9.0,1.889
+HepClear,scaffold,seed_43.json,train,OK,619.0,954.0,480.0,1.988
+HepClear,scaffold,seed_43.json,val,OK,77.0,20.0,16.0,1.25
+HepClear,scaffold,seed_43.json,test,OK,77.0,17.0,9.0,1.889
+HepClear,scaffold,seed_44.json,train,OK,619.0,954.0,480.0,1.988
+HepClear,scaffold,seed_44.json,val,OK,77.0,20.0,16.0,1.25
+HepClear,scaffold,seed_44.json,test,OK,77.0,17.0,9.0,1.889
+HepClear,scaffold,seed_45.json,train,OK,619.0,954.0,480.0,1.988
+HepClear,scaffold,seed_45.json,val,OK,77.0,20.0,16.0,1.25
+HepClear,scaffold,seed_45.json,test,OK,77.0,17.0,9.0,1.889
+HepClear,scaffold,seed_46.json,train,OK,619.0,954.0,480.0,1.988
+HepClear,scaffold,seed_46.json,val,OK,77.0,20.0,16.0,1.25
+HepClear,scaffold,seed_46.json,test,OK,77.0,17.0,9.0,1.889
+HepClear,transformation,seed_42.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+HepClear,transformation,seed_43.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+HepClear,transformation,seed_44.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+HepClear,transformation,seed_45.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+HepClear,transformation,seed_46.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+MicroClear,random,seed_42.json,train,OK,581.0,802.0,448.0,1.79
+MicroClear,random,seed_42.json,val,OK,73.0,12.0,8.0,1.5
+MicroClear,random,seed_42.json,test,OK,73.0,3.0,2.0,1.5
+MicroClear,random,seed_43.json,train,OK,581.0,903.0,484.0,1.866
+MicroClear,random,seed_43.json,val,OK,73.0,4.0,4.0,1.0
+MicroClear,random,seed_43.json,test,OK,73.0,11.0,7.0,1.571
+MicroClear,random,seed_44.json,train,OK,581.0,928.0,494.0,1.879
+MicroClear,random,seed_44.json,val,OK,73.0,14.0,8.0,1.75
+MicroClear,random,seed_44.json,test,OK,73.0,0.0,0.0,
+MicroClear,random,seed_45.json,train,OK,581.0,807.0,449.0,1.797
+MicroClear,random,seed_45.json,val,OK,73.0,11.0,5.0,2.2
+MicroClear,random,seed_45.json,test,OK,73.0,15.0,7.0,2.143
+MicroClear,random,seed_46.json,train,OK,581.0,897.0,456.0,1.967
+MicroClear,random,seed_46.json,val,OK,73.0,4.0,3.0,1.333
+MicroClear,random,seed_46.json,test,OK,73.0,24.0,18.0,1.333
+MicroClear,scaffold,seed_42.json,train,OK,581.0,1056.0,549.0,1.923
+MicroClear,scaffold,seed_42.json,val,OK,73.0,51.0,42.0,1.214
+MicroClear,scaffold,seed_42.json,test,OK,73.0,7.0,5.0,1.4
+MicroClear,scaffold,seed_43.json,train,OK,581.0,1056.0,549.0,1.923
+MicroClear,scaffold,seed_43.json,val,OK,73.0,51.0,42.0,1.214
+MicroClear,scaffold,seed_43.json,test,OK,73.0,7.0,5.0,1.4
+MicroClear,scaffold,seed_44.json,train,OK,581.0,1056.0,549.0,1.923
+MicroClear,scaffold,seed_44.json,val,OK,73.0,51.0,42.0,1.214
+MicroClear,scaffold,seed_44.json,test,OK,73.0,7.0,5.0,1.4
+MicroClear,scaffold,seed_45.json,train,OK,581.0,1056.0,549.0,1.923
+MicroClear,scaffold,seed_45.json,val,OK,73.0,51.0,42.0,1.214
+MicroClear,scaffold,seed_45.json,test,OK,73.0,7.0,5.0,1.4
+MicroClear,scaffold,seed_46.json,train,OK,581.0,1056.0,549.0,1.923
+MicroClear,scaffold,seed_46.json,val,OK,73.0,51.0,42.0,1.214
+MicroClear,scaffold,seed_46.json,test,OK,73.0,7.0,5.0,1.4
+MicroClear,transformation,seed_42.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+MicroClear,transformation,seed_43.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+MicroClear,transformation,seed_44.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+MicroClear,transformation,seed_45.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+MicroClear,transformation,seed_46.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+RenClear,random,seed_42.json,train,OK,502.0,99.0,69.0,1.435
+RenClear,random,seed_42.json,val,OK,63.0,0.0,0.0,
+RenClear,random,seed_42.json,test,OK,63.0,1.0,1.0,1.0
+RenClear,random,seed_43.json,train,OK,502.0,104.0,71.0,1.465
+RenClear,random,seed_43.json,val,OK,63.0,2.0,1.0,2.0
+RenClear,random,seed_43.json,test,OK,63.0,5.0,2.0,2.5
+RenClear,random,seed_44.json,train,OK,502.0,98.0,64.0,1.531
+RenClear,random,seed_44.json,val,OK,63.0,3.0,2.0,1.5
+RenClear,random,seed_44.json,test,OK,63.0,1.0,1.0,1.0
+RenClear,random,seed_45.json,train,OK,502.0,101.0,68.0,1.485
+RenClear,random,seed_45.json,val,OK,63.0,7.0,3.0,2.333
+RenClear,random,seed_45.json,test,OK,63.0,4.0,3.0,1.333
+RenClear,random,seed_46.json,train,OK,502.0,91.0,65.0,1.4
+RenClear,random,seed_46.json,val,OK,63.0,5.0,4.0,1.25
+RenClear,random,seed_46.json,test,OK,63.0,2.0,2.0,1.0
+RenClear,scaffold,seed_42.json,train,OK,502.0,108.0,76.0,1.421
+RenClear,scaffold,seed_42.json,val,OK,63.0,2.0,2.0,1.0
+RenClear,scaffold,seed_42.json,test,OK,63.0,26.0,12.0,2.167
+RenClear,scaffold,seed_43.json,train,OK,502.0,108.0,76.0,1.421
+RenClear,scaffold,seed_43.json,val,OK,63.0,2.0,2.0,1.0
+RenClear,scaffold,seed_43.json,test,OK,63.0,26.0,12.0,2.167
+RenClear,scaffold,seed_44.json,train,OK,502.0,108.0,76.0,1.421
+RenClear,scaffold,seed_44.json,val,OK,63.0,2.0,2.0,1.0
+RenClear,scaffold,seed_44.json,test,OK,63.0,26.0,12.0,2.167
+RenClear,scaffold,seed_45.json,train,OK,502.0,108.0,76.0,1.421
+RenClear,scaffold,seed_45.json,val,OK,63.0,2.0,2.0,1.0
+RenClear,scaffold,seed_45.json,test,OK,63.0,26.0,12.0,2.167
+RenClear,scaffold,seed_46.json,train,OK,502.0,108.0,76.0,1.421
+RenClear,scaffold,seed_46.json,val,OK,63.0,2.0,2.0,1.0
+RenClear,scaffold,seed_46.json,test,OK,63.0,26.0,12.0,2.167
+RenClear,transformation,seed_42.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+RenClear,transformation,seed_43.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+RenClear,transformation,seed_44.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+RenClear,transformation,seed_45.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+RenClear,transformation,seed_46.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+Sol,random,seed_42.json,train,OK,888.0,813.0,677.0,1.201
+Sol,random,seed_42.json,val,OK,111.0,28.0,22.0,1.273
+Sol,random,seed_42.json,test,OK,111.0,12.0,11.0,1.091
+Sol,random,seed_43.json,train,OK,888.0,797.0,644.0,1.238
+Sol,random,seed_43.json,val,OK,111.0,33.0,25.0,1.32
+Sol,random,seed_43.json,test,OK,111.0,17.0,15.0,1.133
+Sol,random,seed_44.json,train,OK,888.0,926.0,755.0,1.226
+Sol,random,seed_44.json,val,OK,111.0,13.0,11.0,1.182
+Sol,random,seed_44.json,test,OK,111.0,21.0,13.0,1.615
+Sol,random,seed_45.json,train,OK,888.0,784.0,616.0,1.273
+Sol,random,seed_45.json,val,OK,111.0,39.0,35.0,1.114
+Sol,random,seed_45.json,test,OK,111.0,18.0,16.0,1.125
+Sol,random,seed_46.json,train,OK,888.0,898.0,738.0,1.217
+Sol,random,seed_46.json,val,OK,111.0,6.0,5.0,1.2
+Sol,random,seed_46.json,test,OK,111.0,10.0,8.0,1.25
+Sol,scaffold,seed_42.json,train,OK,887.0,1393.0,1129.0,1.234
+Sol,scaffold,seed_42.json,val,OK,112.0,8.0,4.0,2.0
+Sol,scaffold,seed_42.json,test,OK,111.0,0.0,0.0,
+Sol,scaffold,seed_43.json,train,OK,887.0,1393.0,1129.0,1.234
+Sol,scaffold,seed_43.json,val,OK,112.0,8.0,4.0,2.0
+Sol,scaffold,seed_43.json,test,OK,111.0,0.0,0.0,
+Sol,scaffold,seed_44.json,train,OK,887.0,1393.0,1129.0,1.234
+Sol,scaffold,seed_44.json,val,OK,112.0,8.0,4.0,2.0
+Sol,scaffold,seed_44.json,test,OK,111.0,0.0,0.0,
+Sol,scaffold,seed_45.json,train,OK,887.0,1393.0,1129.0,1.234
+Sol,scaffold,seed_45.json,val,OK,112.0,8.0,4.0,2.0
+Sol,scaffold,seed_45.json,test,OK,111.0,0.0,0.0,
+Sol,scaffold,seed_46.json,train,OK,887.0,1393.0,1129.0,1.234
+Sol,scaffold,seed_46.json,val,OK,112.0,8.0,4.0,2.0
+Sol,scaffold,seed_46.json,test,OK,111.0,0.0,0.0,
+Sol,transformation,seed_42.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+Sol,transformation,seed_43.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+Sol,transformation,seed_44.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+Sol,transformation,seed_45.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+Sol,transformation,seed_46.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+VDss,random,seed_42.json,train,OK,870.0,177.0,126.0,1.405
+VDss,random,seed_42.json,val,OK,109.0,5.0,3.0,1.667
+VDss,random,seed_42.json,test,OK,109.0,2.0,1.0,2.0
+VDss,random,seed_43.json,train,OK,870.0,166.0,115.0,1.443
+VDss,random,seed_43.json,val,OK,109.0,1.0,1.0,1.0
+VDss,random,seed_43.json,test,OK,109.0,1.0,1.0,1.0
+VDss,random,seed_44.json,train,OK,870.0,156.0,107.0,1.458
+VDss,random,seed_44.json,val,OK,109.0,0.0,0.0,
+VDss,random,seed_44.json,test,OK,109.0,3.0,3.0,1.0
+VDss,random,seed_45.json,train,OK,870.0,167.0,111.0,1.505
+VDss,random,seed_45.json,val,OK,109.0,1.0,1.0,1.0
+VDss,random,seed_45.json,test,OK,109.0,4.0,3.0,1.333
+VDss,random,seed_46.json,train,OK,870.0,151.0,112.0,1.348
+VDss,random,seed_46.json,val,OK,109.0,1.0,1.0,1.0
+VDss,random,seed_46.json,test,OK,109.0,0.0,0.0,
+VDss,scaffold,seed_42.json,train,OK,870.0,203.0,140.0,1.45
+VDss,scaffold,seed_42.json,val,OK,109.0,4.0,3.0,1.333
+VDss,scaffold,seed_42.json,test,OK,109.0,16.0,8.0,2.0
+VDss,scaffold,seed_43.json,train,OK,870.0,203.0,140.0,1.45
+VDss,scaffold,seed_43.json,val,OK,109.0,4.0,3.0,1.333
+VDss,scaffold,seed_43.json,test,OK,109.0,16.0,8.0,2.0
+VDss,scaffold,seed_44.json,train,OK,870.0,203.0,140.0,1.45
+VDss,scaffold,seed_44.json,val,OK,109.0,4.0,3.0,1.333
+VDss,scaffold,seed_44.json,test,OK,109.0,16.0,8.0,2.0
+VDss,scaffold,seed_45.json,train,OK,870.0,203.0,140.0,1.45
+VDss,scaffold,seed_45.json,val,OK,109.0,4.0,3.0,1.333
+VDss,scaffold,seed_45.json,test,OK,109.0,16.0,8.0,2.0
+VDss,scaffold,seed_46.json,train,OK,870.0,203.0,140.0,1.45
+VDss,scaffold,seed_46.json,val,OK,109.0,4.0,3.0,1.333
+VDss,scaffold,seed_46.json,test,OK,109.0,16.0,8.0,2.0
+VDss,transformation,seed_42.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+VDss,transformation,seed_43.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+VDss,transformation,seed_44.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+VDss,transformation,seed_45.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,
+VDss,transformation,seed_46.json,,"INCOMPATIBLE: no mol_ids key (has ['base_mol_split_seed', 'metadata', 'seed', 'separation_check', 'split_type', 'transform_ids'])",,,,

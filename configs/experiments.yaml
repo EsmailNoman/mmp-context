@@ -1,0 +1,131 @@
+# ── Master experiment registry ────────────────────────────────────────────────
+# Every row in the experiment matrix corresponds to a named experiment here.
+# To run a specific experiment: python scripts/run_experiment.py --exp EXP_NAME
+
+experiments:
+
+  # ── Baselines ────────────────────────────────────────────────────────────────
+  b1_mmp_lookup:
+    model: "mmp_lookup"
+    splits: ["random", "scaffold", "transformation", "rare"]
+    datasets: "all"
+    seeds: [42, 43, 44, 45, 46]
+
+  b2_independent_mpp_rf:
+    model: "independent_mpp"
+    backbone: "rf"
+    splits: ["random", "scaffold", "transformation", "rare"]
+    datasets: "all"
+    seeds: [42, 43, 44, 45, 46]
+
+  b3_rf_pair:
+    model: "rf_pair"
+    splits: ["random", "scaffold", "transformation", "rare"]
+    datasets: "all"
+    seeds: [42, 43, 44, 45, 46]
+
+  # ── DDL reproduction ─────────────────────────────────────────────────────────
+  b4_ddl_lgbm:
+    # Delta-LGBM: available without chemprop version conflict
+    model: "delta_lgbm"
+    splits: ["random", "scaffold", "transformation", "rare"]
+    datasets: "all"
+    seeds: [42, 43, 44, 45, 46]
+
+  b4_ddl_chemprop:
+    # Full DDL with Chemprop 2-mol — requires chemprop==1.5.2
+    model: "ddl"
+    splits: ["random", "scaffold", "transformation", "rare"]
+    datasets: "all"
+    seeds: [42, 43, 44, 45, 46]
+    requires_chemprop_152: true
+
+  # ── Ablation baselines ───────────────────────────────────────────────────────
+  b5_transformation_only:
+    model: "transformation_only"
+    splits: ["random", "scaffold", "transformation"]
+    datasets: "all"
+    seeds: [42, 43, 44, 45, 46]
+
+  b6_context_only:
+    model: "context_only"
+    splits: ["random", "scaffold"]
+    datasets: "all"
+    seeds: [42, 43, 44, 45, 46]
+
+  # ── Proposed model variants ──────────────────────────────────────────────────
+  proposed_fp:
+    model: "cdtep"
+    representation: "fp"
+    splits: ["random", "scaffold", "transformation", "rare", "low_data"]
+    datasets: "all"
+    seeds: [42, 43, 44, 45, 46]
+    uncertainty: false
+
+  proposed_gnn:
+    model: "cdtep"
+    representation: "gnn"
+    splits: ["random", "scaffold", "transformation", "rare", "low_data"]
+    datasets: "all"
+    seeds: [42, 43, 44, 45, 46]
+    uncertainty: false
+
+  proposed_llm:
+    model: "cdtep"
+    representation: "llm"
+    splits: ["random", "scaffold", "transformation", "rare"]
+    datasets: "dev"           # LLM variant on dev datasets first
+    seeds: [42, 43, 44, 45, 46]
+    uncertainty: false
+
+  proposed_gnn_uncertainty:
+    model: "cdtep"
+    representation: "gnn"
+    splits: ["random", "scaffold", "transformation", "rare"]
+    datasets: "all"
+    seeds: [42, 43, 44, 45, 46]
+    uncertainty: true
+    uncertainty_method: "ensemble"
+
+  # ── Full ablation study ──────────────────────────────────────────────────────
+  ablation_transform_only:
+    model: "cdtep_ablation"
+    components: ["transformation"]
+    datasets: "dev"
+    splits: ["random"]
+    seeds: [42, 43, 44, 45, 46]
+
+  ablation_context_only:
+    model: "cdtep_ablation"
+    components: ["context"]
+    datasets: "dev"
+    splits: ["random"]
+    seeds: [42, 43, 44, 45, 46]
+
+  ablation_mol_only:
+    model: "cdtep_ablation"
+    components: ["molecule"]
+    datasets: "dev"
+    splits: ["random"]
+    seeds: [42, 43, 44, 45, 46]
+
+  ablation_mol_transform:
+    model: "cdtep_ablation"
+    components: ["molecule", "transformation"]
+    datasets: "dev"
+    splits: ["random"]
+    seeds: [42, 43, 44, 45, 46]
+
+  ablation_mol_context:
+    model: "cdtep_ablation"
+    components: ["molecule", "context"]
+    datasets: "dev"
+    splits: ["random"]
+    seeds: [42, 43, 44, 45, 46]
+
+  ablation_full:
+    model: "cdtep_ablation"
+    components: ["molecule", "transformation", "context"]
+    datasets: "dev"
+    splits: ["random"]
+    seeds: [42, 43, 44, 45, 46]

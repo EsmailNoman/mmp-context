@@ -1,0 +1,66 @@
+# ── Proposed model configuration ──────────────────────────────────────────────
+# Context-Dependent Transformation-Effect Predictor (CDTEP)
+# Key difference from DDL:
+#   1. Restricted to MMP pairs (chemically meaningful)
+#   2. Explicit transformation representation
+#   3. Explicit molecular context (scaffold) representation
+#   4. Uncertainty estimation
+
+proposed:
+  name: "cdtep"
+
+  # ── Pair strategy ───────────────────────────────────────────────────────────
+  pair_strategy: "mmp_only"   # only matched molecular pairs (vs. DDL's cross_merge_all)
+
+  # ── Representation variant (set via CLI or separate config) ─────────────────
+  representation: "fp"        # "fp" | "gnn" | "llm"
+
+  # ── Fingerprint variant (representation: fp) ────────────────────────────────
+  fp:
+    mol_fp_type: "morgan"
+    mol_fp_radius: 2
+    mol_fp_nbits: 2048
+    transform_fp_type: "morgan"   # fingerprint of the variable region
+    transform_fp_radius: 2
+    transform_fp_nbits: 1024
+    context_fp_type: "morgan"     # fingerprint of the common scaffold
+    context_fp_radius: 2
+    context_fp_nbits: 1024
+
+  # ── GNN variant (representation: gnn) ───────────────────────────────────────
+  gnn:
+    backbone: "mpnn"          # message-passing neural network
+    hidden_dim: 300
+    num_layers: 3
+    dropout: 0.1
+    aggregation: "sum"
+    # Separate encoders for: molecule, transformation, context
+
+  # ── LLM variant (representation: llm) — configured separately in llm.yaml ──
+
+  # ── Prediction head (shared across all representation variants) ─────────────
+  head:
+    hidden_dims: [512, 256, 128]
+    dropout: 0.1
+    activation: "relu"
+    # Input concatenation: [mol_A_repr | mol_B_repr | transform_repr | context_repr]
+
+  # ── Training ─────────────────────────────────────────────────────────────────
+  training:
+    loss: "mse"               # "mse" | "mae" | "huber"
+    optimizer: "adam"
+    learning_rate: 1.0e-3
+    weight_decay: 1.0e-5
+    batch_size: 64
+    max_epochs: 200
+    early_stopping_patience: 20
+    early_stopping_metric: "val_rmse"
+    lr_scheduler: "reduce_on_plateau"
+    lr_patience: 10
+    lr_factor: 0.5
+    min_lr: 1.0e-6
+
+  # ── Uncertainty (requires uncertainty.yaml when enabled) ────────────────────
+  uncertainty:
+    enabled: false            # set true in uncertainty.yaml
+    method: "ensemble"        # "ensemble" | "mc_dropout" | "evidential"

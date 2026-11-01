@@ -1,0 +1,85 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite as below."
+type: software
+title: "paper1-mmp-context: Context-Dependent Molecular Transformation-Effect Prediction"
+abstract: >
+  A reproducible research repository implementing CDTEP
+  (Context-Dependent Transformation-Effect Predictor) for predicting
+  ΔProperty between matched molecular pairs. Includes MMP extraction,
+  multiple baseline models (including DeepDelta reproduction), scaffold-OOD
+  and transformation-OOD evaluation, deep ensemble uncertainty, and
+  full statistical analysis.
+authors:
+  - family-names: "Author"
+    given-names: "First"
+    affiliation: "Institution"
+    email: "author@institution.edu"
+repository-code: "https://github.com/author/paper1-mmp-context"
+license: MIT
+version: "0.1.0"
+date-released: "2024-01-01"
+
+references:
+  - type: article
+    title: >
+      DeepDelta: predicting ADMET improvements of molecular derivatives
+      with deep learning
+    authors:
+      - family-names: "Fralish"
+        given-names: "Z."
+      - family-names: "Chen"
+        given-names: "A."
+      - family-names: "Skaluba"
+        given-names: "P."
+      - family-names: "Reker"
+        given-names: "D."
+    journal: "Journal of Cheminformatics"
+    volume: 15
+    issue: 1
+    pages: 101
+    year: 2023
+    doi: "10.1186/s13321-023-00769-x"
+    notes: "Primary baseline (DDL / DeepDelta)"
+
+  - type: article
+    title: >
+      Matched molecular pairs as a guide in the optimization of
+      pharmaceutical properties
+    authors:
+      - family-names: "Hussain"
+        given-names: "J."
+      - family-names: "Rea"
+        given-names: "C."
+    journal: "Journal of Chemical Information and Modeling"
+    volume: 50
+    issue: 3
+    pages: "339-348"
+    year: 2010
+    doi: "10.1021/ci900450m"
+    notes: "MMP extraction algorithm"
+
+  - type: article
+    title: "Simple and scalable predictive uncertainty estimation using deep ensembles"
+    authors:
+      - family-names: "Lakshminarayanan"
+        given-names: "B."
+      - family-names: "Pritzel"
+        given-names: "A."
+      - family-names: "Blundell"
+        given-names: "C."
+    journal: "Advances in Neural Information Processing Systems"
+    volume: 30
+    year: 2017
+    notes: "Deep ensemble uncertainty method"
+
+  - type: article
+    title: >
+      Statistical comparisons of classifiers over multiple data sets
+    authors:
+      - family-names: "Demšar"
+        given-names: "J."
+    journal: "Journal of Machine Learning Research"
+    volume: 7
+    pages: "1-30"
+    year: 2006
+    notes: "Wilcoxon signed-rank test for ML comparison"

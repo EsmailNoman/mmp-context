@@ -1,0 +1,52 @@
+# ── DDL / DeepDelta reproduction configuration ────────────────────────────────
+# Source: Fralish et al. (2023) J. Cheminform. 15(1):101
+# https://github.com/RekerLab/DeepDelta
+# IMPORTANT: This reproduces DDL as faithfully as possible.
+# Differences from original are documented in outputs/tables/ddl_reproduction.csv
+
+ddl:
+  name: "ddl"
+
+  # Architecture: Two-molecule Chemprop D-MPNN
+  # Reference: Vermeire & Green (2021) Chem. Eng. J. 418:129307
+  backbone: "chemprop_2mol"
+
+  # Training data construction: cross-merge ALL molecule pairs (not just MMPs)
+  # This is a key difference from our proposed method
+  pair_strategy: "cross_merge_all"  # NOT restricted to MMPs
+
+  # Target: direct delta prediction
+  target: "delta"   # ΔY = Y(B) - Y(A)
+
+  # Chemprop hyperparameters (from DeepDelta paper/code)
+  epochs: 50
+  ensemble_size: 1
+  aggregation: "sum"
+  metric: "r2"
+  number_of_molecules: 2
+
+  # Split: same molecule-level split as our method, then cross-merge within partition
+  # Matches DeepDelta's own procedure to prevent leakage
+  split_strategy: "molecule_level"  # split molecules, then pair within partitions
+
+  # Chemprop version requirement
+  chemprop_version: "1.5.2"
+  # NOTE: chemprop 1.5.2 may conflict with torch>=2.0
+  # If version conflict occurs, use a separate conda environment:
+  #   conda create -n ddl_env python=3.9
+  #   pip install chemprop==1.5.2 torch==1.13.1
+  # Document exact version used in outputs/tables/ddl_reproduction.csv
+
+  # Fallback: if chemprop 1.5.2 is unavailable, use Delta-LGBM as proxy
+  # (NOT equivalent — must be labeled "DDL-LGBM-proxy" in tables)
+  fallback_to_lgbm: false
+
+  # Delta-LGBM variant (from DeepDelta code — Delta_LGBM class)
+  delta_lgbm:
+    name: "delta_lgbm"
+    subsample: 0.1
+    subsample_freq: 1
+    fp_radius: 2
+    fp_nbits: 2048
+    # concatenate FP(A) and FP(B) as input, predict ΔY directly
+    pair_representation: "concat"

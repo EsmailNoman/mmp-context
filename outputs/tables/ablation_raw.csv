@@ -1,0 +1,8 @@
+status,ablation,components,model,dataset,split_type,seed,fit_time_s,n_train_fwd,n_test_fwd,test_rmse,test_mae,test_r2,test_pearson_r,test_pearson_p,test_spearman_r,test_spearman_p,test_n_total,test_n_valid,test_n_nan,test_coverage
+OK,A_transform_only,transformation,CDTEP_ABL_tra,FreeSolv,random,42,3.8,589,15,3.051977,2.719438,0.190468,0.868909,2.6e-05,0.800537,0.000337,15,15,0,1.0
+OK,B_context_only,context,CDTEP_ABL_con,FreeSolv,random,42,1.9,589,15,3.426282,3.080805,-0.020276,0.200727,0.473176,0.277222,0.317157,15,15,0,1.0
+OK,C_molecule_only,molecule,CDTEP_ABL_mol,FreeSolv,random,42,1.9,589,15,2.96915,2.63817,0.233811,0.742376,0.001526,0.619394,0.013799,15,15,0,1.0
+OK,D_mol_transform,"molecule,transformation",CDTEP_ABL_mol_tra,FreeSolv,random,42,2.2,589,15,2.689475,2.358036,0.371353,0.769524,0.000795,0.723861,0.002281,15,15,0,1.0
+OK,E_mol_context,"context,molecule",CDTEP_ABL_con_mol,FreeSolv,random,42,2.2,589,15,3.223116,2.914401,0.097134,0.537606,0.038743,0.748658,0.001322,15,15,0,1.0
+OK,F_transform_context,"context,transformation",CDTEP_ABL_con_tra,FreeSolv,random,42,2.1,589,15,3.299299,2.997703,0.053948,0.521139,0.046362,0.595175,0.019249,15,15,0,1.0
+OK,G_full,"context,molecule,transformation",CDTEP_ABL_con_mol_tra,FreeSolv,random,42,2.3,589,15,3.006395,2.703364,0.214468,0.701255,0.00358,0.663092,0.007049,15,15,0,1.0

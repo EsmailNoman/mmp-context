@@ -1,0 +1,73 @@
+{
+  "timestamp": "2026-09-17T10:55:35.934264",
+  "total_time_s": 0.9,
+  "n_steps_ok": 0,
+  "n_steps_fail": 0,
+  "n_steps_warn": 0,
+  "hardware": {
+    "platform": "Linux-6.18.44-fc-v33-x86_64-with-glibc2.39",
+    "python_version": "3.12.3 (main, Mar  3 2026, 12:15:18) [GCC 13.3.0]",
+    "numpy_version": "2.4.4",
+    "torch_version": "2.14.0+cu130",
+    "cuda_available": "False",
+    "rdkit_version": "2026.03.6"
+  },
+  "step_results": [
+    {
+      "step": 1,
+      "status": "DRY_RUN"
+    },
+    {
+      "step": 2,
+      "status": "DRY_RUN"
+    },
+    {
+      "step": 3,
+      "status": "DRY_RUN"
+    },
+    {
+      "step": 4,
+      "status": "DRY_RUN"
+    },
+    {
+      "step": 5,
+      "status": "DRY_RUN"
+    },
+    {
+      "step": 6,
+      "status": "DRY_RUN"
+    },
+    {
+      "step": 7,
+      "status": "DRY_RUN"
+    },
+    {
+      "step": 9,
+      "status": "DRY_RUN"
+    },
+    {
+      "step": 10,
+      "status": "DRY_RUN"
+    },
+    {
+      "step": 11,
+      "status": "DRY_RUN"
+    },
+    {
+      "step": 12,
+      "status": "DRY_RUN"
+    },
+    {
+      "step": 13,
+      "status": "DRY_RUN"
+    },
+    {
+      "step": 14,
+      "status": "DRY_RUN"
+    },
+    {
+      "step": 15,
+      "status": "DRY_RUN"
+    }
+  ]
+}

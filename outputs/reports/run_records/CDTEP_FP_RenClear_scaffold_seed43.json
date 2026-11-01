@@ -1,0 +1,52 @@
+{
+  "experiment": "CDTEP_FP",
+  "model": {
+    "model": "CDTEP_FP",
+    "representation": "fingerprint",
+    "mol_fp_bits": 2048,
+    "transform_fp_bits": 1024,
+    "context_fp_bits": 1024,
+    "hidden_dims": [
+      256,
+      128,
+      64
+    ],
+    "dropout": 0.1,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "batch_size": 64,
+    "max_epochs": 200,
+    "patience": 50,
+    "seed": 43,
+    "input_dim": 7168
+  },
+  "dataset": "RenClear",
+  "split_type": "scaffold",
+  "seed": 43,
+  "metrics": {
+    "test_rmse": 0.416749,
+    "test_mae": 0.343813,
+    "test_r2": -2.376143,
+    "test_pearson_r": -0.351681,
+    "test_pearson_p": 0.078101,
+    "test_spearman_r": -0.391083,
+    "test_spearman_p": 0.048205,
+    "test_n_total": 26,
+    "test_n_valid": 26,
+    "test_n_nan": 0,
+    "test_coverage": 1.0
+  },
+  "hardware": {
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python_version": "3.10.21 | packaged by Anaconda, Inc. | (main, Aug 27 2026, 14:35:39) [MSC v.1942 64 bit (AMD64)]",
+    "numpy_version": "1.26.4",
+    "torch_version": "2.6.0+cu124",
+    "cuda_available": "True",
+    "cuda_version": "12.4",
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_count": "1",
+    "rdkit_version": "2026.03.1"
+  },
+  "timestamp": "2026-10-14T15:27:42.381596",
+  "git_commit": "unavailable"
+}

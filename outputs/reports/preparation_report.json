@@ -1,0 +1,83 @@
+[
+  {
+    "dataset": "FreeSolv",
+    "status": "OK",
+    "n_input": 642,
+    "n_after_standardization": 628,
+    "n_removed_by_standardization": 14,
+    "n_duplicates_removed": 0,
+    "n_final": 628,
+    "standardization": {
+      "dataset": "FreeSolv",
+      "n_input": 642,
+      "n_kept": 628,
+      "n_removed": 14,
+      "removal_reasons": {
+        "too_small_2_heavy_atoms": 11,
+        "too_small_1_heavy_atoms": 3
+      },
+      "property_min": -25.47,
+      "property_max": 3.43,
+      "property_mean": -3.847563694267516,
+      "property_std": 3.8527451578218854
+    },
+    "validation": {
+      "passed": true,
+      "n_molecules": 628,
+      "checks": [
+        {
+          "name": "required_columns",
+          "ok": true,
+          "message": "OK"
+        },
+        {
+          "name": "no_missing_canon_smiles",
+          "ok": "True",
+          "message": "OK"
+        },
+        {
+          "name": "no_missing_property",
+          "ok": "True",
+          "message": "OK"
+        },
+        {
+          "name": "unique_canon_smiles",
+          "ok": "True",
+          "message": "OK"
+        },
+        {
+          "name": "unique_mol_ids",
+          "ok": "True",
+          "message": "OK"
+        },
+        {
+          "name": "sequential_mol_ids",
+          "ok": true,
+          "message": "OK"
+        },
+        {
+          "name": "minimum_size",
+          "ok": true,
+          "message": "OK"
+        },
+        {
+          "name": "no_infinite_property",
+          "ok": "True",
+          "message": "OK"
+        },
+        {
+          "name": "canon_smiles_parseable",
+          "ok": true,
+          "message": "OK"
+        },
+        {
+          "name": "single_dataset_label",
+          "ok": true,
+          "message": "OK"
+        }
+      ],
+      "warnings": [],
+      "errors": []
+    }
+  }
+]

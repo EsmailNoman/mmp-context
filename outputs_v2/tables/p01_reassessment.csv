@@ -1,0 +1,5 @@
+dataset,sd_within_transformation,sd_overall,icc1,sigma_critical_would_explain_all_residual,noise_identifiable
+Caco2,0.2016,0.2192,0.2574,0.1426,False
+FreeSolv,0.9488,2.6189,0.8731,0.6709,False
+HemoTox,0.3615,0.4414,0.3452,0.2556,False
+Sol,0.6728,1.3529,0.7603,0.4757,False

@@ -1,0 +1,62 @@
+{
+  "script": "17_freesolv_uncertainty_join.py",
+  "sources": {
+    "freesolv_database": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\external\\FreeSolv_database.txt",
+    "freesolv_sha256": "2d13f095713bc39b85f85dd7b4e5483fbb12fc694bf253bb1d92a4c4d484f260",
+    "freesolv_url": "https://raw.githubusercontent.com/MobleyLab/FreeSolv/master/database.txt",
+    "freesolv_licence": "CC-BY 4.0 (data); cite Mobley & Guthrie, J. Comput. Aided Mol. Des. 28, 711-720 (2014)",
+    "benchmark_sha256": "aa21a6730a0655efc0179446fc3af0ae1fcf3230a4fe5f9b78efdda0cd5b173d",
+    "mmp_sha256": "43fc2de7c470b550c2e0ec04cdbc90b9379aaba32c0a7efb43b3a7dd2dacff40"
+  },
+  "uncertainty_provenance": {
+    "counts": {
+      "default_assigned": 609,
+      "sourced": 33
+    },
+    "modal_default_value": 0.6,
+    "n_sourced": 33,
+    "n_total": 642,
+    "WARNING": "The great majority of FreeSolv uncertainties are an assigned default, not a measurement. Any decomposition using them asserts the noise rather than measuring it."
+  },
+  "join_validation": {
+    "n_compared": 642,
+    "max_abs_difference": 0.0,
+    "median_abs_difference": 0.0,
+    "n_within_tolerance": 642,
+    "pct_within_tolerance": 100.0,
+    "correlation": 1.0,
+    "benchmark_is_freesolv": true
+  },
+  "decomposition": {
+    "all": {
+      "basis": "all_uncertainties_incl_default",
+      "status": "OK",
+      "n_pairs_used": 418,
+      "n_classes": 41,
+      "pooled_observed_sd": 0.9487783396614653,
+      "pooled_assumed_noise_sd": 0.821444274885041,
+      "pooled_context_var": 0.2254096410693559,
+      "pooled_context_sd": 0.47477325226823375,
+      "noise_share_of_observed_variance": 0.7495950182409551,
+      "n_classes_where_noise_exceeds_observed": 22
+    },
+    "sourced_only": {
+      "basis": "sourced_uncertainties_only",
+      "status": "SKIP",
+      "reason": "no transformation class with >= 5 pairs had uncertainties for both molecules"
+    }
+  },
+  "sensitivity_curve_rows": 37,
+  "interpretation": {
+    "OBSERVED": "the join rate, the agreement between Y and FreeSolv expt, the within-transformation spread, and which uncertainties carry a literature source.",
+    "ASSUMED": "that a compound's quoted uncertainty is the standard deviation of its measurement, and that the two measurements in a pair are independent.",
+    "INFERRED": "the context standard deviation at each assumed sigma. This is a curve, not a number. The default-assigned uncertainties cannot settle where on the curve the truth lies."
+  },
+  "limitations": [
+    "About 91 percent of FreeSolv uncertainties are default-assigned, so the 'all' basis is close to assuming a constant sigma of 0.60 kcal/mol.",
+    "The sourced subset is small and not a random sample of the endpoint: compounds whose uncertainty was reported may be better characterised than those whose was not.",
+    "sigma_A^2 + sigma_B^2 assumes the two measurements are independent. Values from the same laboratory or the same compilation are not.",
+    "A negative context variance means the assumed sigma exceeds the observed spread, which is evidence the assumption is too large, not evidence of negative variance.",
+    "This covers FreeSolv only. Nothing here transfers to another endpoint."
+  ]
+}

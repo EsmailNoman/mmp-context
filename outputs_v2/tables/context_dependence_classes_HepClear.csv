@@ -1,0 +1,2 @@
+dataset,transform_id,transformation,n_pairs,n_distinct_contexts,delta_mean,delta_sd,delta_min,delta_max,delta_iqr,delta_range
+HepClear,53b01a18904e,CC[*:1]>>C[*:1],9,9,0.08933366666666666,0.3352051500092891,-0.39794,0.615749,0.41909799999999997,1.013689

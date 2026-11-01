@@ -1,0 +1,3052 @@
+[
+  {
+    "dataset": "FUBrain",
+    "split_type": "random",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 203,
+      "val": 25,
+      "test": 25
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "FUBrain",
+    "split_type": "random",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 203,
+      "val": 25,
+      "test": 25
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "FUBrain",
+    "split_type": "random",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 203,
+      "val": 25,
+      "test": 25
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "FUBrain",
+    "split_type": "random",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 203,
+      "val": 25,
+      "test": 25
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "FUBrain",
+    "split_type": "random",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 203,
+      "val": 25,
+      "test": 25
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "FUBrain",
+    "split_type": "scaffold",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 203,
+      "val": 25,
+      "test": 25
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 25
+  },
+  {
+    "dataset": "FUBrain",
+    "split_type": "scaffold",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 203,
+      "val": 25,
+      "test": 25
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 25
+  },
+  {
+    "dataset": "FUBrain",
+    "split_type": "scaffold",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 203,
+      "val": 25,
+      "test": 25
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 25
+  },
+  {
+    "dataset": "FUBrain",
+    "split_type": "scaffold",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 203,
+      "val": 25,
+      "test": 25
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 25
+  },
+  {
+    "dataset": "FUBrain",
+    "split_type": "scaffold",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 203,
+      "val": 25,
+      "test": 25
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 25
+  },
+  {
+    "dataset": "FUBrain",
+    "split_type": "transformation",
+    "seed": 42,
+    "status": "OK",
+    "n_transforms": 65,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 55,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "FUBrain",
+    "split_type": "transformation",
+    "seed": 43,
+    "status": "OK",
+    "n_transforms": 65,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 55,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "FUBrain",
+    "split_type": "transformation",
+    "seed": 44,
+    "status": "OK",
+    "n_transforms": 65,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 55,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "FUBrain",
+    "split_type": "transformation",
+    "seed": 45,
+    "status": "OK",
+    "n_transforms": 65,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 55,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "FUBrain",
+    "split_type": "transformation",
+    "seed": 46,
+    "status": "OK",
+    "n_transforms": 65,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 55,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "FUBrain",
+    "split_type": "low_data",
+    "seed": 42,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 2,
+      "0.05": 10,
+      "0.1": 20,
+      "0.25": 51,
+      "0.5": 102,
+      "1.0": 203
+    }
+  },
+  {
+    "dataset": "FUBrain",
+    "split_type": "low_data",
+    "seed": 43,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 2,
+      "0.05": 10,
+      "0.1": 20,
+      "0.25": 51,
+      "0.5": 102,
+      "1.0": 203
+    }
+  },
+  {
+    "dataset": "FUBrain",
+    "split_type": "low_data",
+    "seed": 44,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 2,
+      "0.05": 10,
+      "0.1": 20,
+      "0.25": 51,
+      "0.5": 102,
+      "1.0": 203
+    }
+  },
+  {
+    "dataset": "FUBrain",
+    "split_type": "low_data",
+    "seed": 45,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 2,
+      "0.05": 10,
+      "0.1": 20,
+      "0.25": 51,
+      "0.5": 102,
+      "1.0": 203
+    }
+  },
+  {
+    "dataset": "FUBrain",
+    "split_type": "low_data",
+    "seed": 46,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 2,
+      "0.05": 10,
+      "0.1": 20,
+      "0.25": 51,
+      "0.5": 102,
+      "1.0": 203
+    }
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "random",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 502,
+      "val": 63,
+      "test": 63
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "random",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 502,
+      "val": 63,
+      "test": 63
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "random",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 502,
+      "val": 63,
+      "test": 63
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "random",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 502,
+      "val": 63,
+      "test": 63
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "random",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 502,
+      "val": 63,
+      "test": 63
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "scaffold",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 502,
+      "val": 63,
+      "test": 63
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 63
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "scaffold",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 502,
+      "val": 63,
+      "test": 63
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 63
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "scaffold",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 502,
+      "val": 63,
+      "test": 63
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 63
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "scaffold",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 502,
+      "val": 63,
+      "test": 63
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 63
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "scaffold",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 502,
+      "val": 63,
+      "test": 63
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 63
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "transformation",
+    "seed": 42,
+    "status": "OK",
+    "n_transforms": 156,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 99,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "transformation",
+    "seed": 43,
+    "status": "OK",
+    "n_transforms": 156,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 99,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "transformation",
+    "seed": 44,
+    "status": "OK",
+    "n_transforms": 156,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 99,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "transformation",
+    "seed": 45,
+    "status": "OK",
+    "n_transforms": 156,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 99,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "transformation",
+    "seed": 46,
+    "status": "OK",
+    "n_transforms": 156,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 99,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "low_data",
+    "seed": 42,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 5,
+      "0.05": 25,
+      "0.1": 50,
+      "0.25": 126,
+      "0.5": 251,
+      "1.0": 502
+    }
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "low_data",
+    "seed": 43,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 5,
+      "0.05": 25,
+      "0.1": 50,
+      "0.25": 126,
+      "0.5": 251,
+      "1.0": 502
+    }
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "low_data",
+    "seed": 44,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 5,
+      "0.05": 25,
+      "0.1": 50,
+      "0.25": 126,
+      "0.5": 251,
+      "1.0": 502
+    }
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "low_data",
+    "seed": 45,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 5,
+      "0.05": 25,
+      "0.1": 50,
+      "0.25": 126,
+      "0.5": 251,
+      "1.0": 502
+    }
+  },
+  {
+    "dataset": "RenClear",
+    "split_type": "low_data",
+    "seed": 46,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 5,
+      "0.05": 25,
+      "0.1": 50,
+      "0.25": 126,
+      "0.5": 251,
+      "1.0": 502
+    }
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "random",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 502,
+      "val": 63,
+      "test": 63
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "random",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 502,
+      "val": 63,
+      "test": 63
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "random",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 502,
+      "val": 63,
+      "test": 63
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "random",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 502,
+      "val": 63,
+      "test": 63
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "random",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 502,
+      "val": 63,
+      "test": 63
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "scaffold",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 496,
+      "val": 68,
+      "test": 64
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 48
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "scaffold",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 496,
+      "val": 68,
+      "test": 64
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 48
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "scaffold",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 496,
+      "val": 68,
+      "test": 64
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 48
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "scaffold",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 496,
+      "val": 68,
+      "test": 64
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 48
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "scaffold",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 496,
+      "val": 68,
+      "test": 64
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 48
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "transformation",
+    "seed": 42,
+    "status": "OK",
+    "n_transforms": 329,
+    "n_test_transforms": 9,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 769,
+      "val": 0,
+      "test": 1
+    }
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "transformation",
+    "seed": 43,
+    "status": "OK",
+    "n_transforms": 329,
+    "n_test_transforms": 9,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 769,
+      "val": 0,
+      "test": 1
+    }
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "transformation",
+    "seed": 44,
+    "status": "OK",
+    "n_transforms": 329,
+    "n_test_transforms": 9,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 769,
+      "val": 0,
+      "test": 1
+    }
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "transformation",
+    "seed": 45,
+    "status": "OK",
+    "n_transforms": 329,
+    "n_test_transforms": 9,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 769,
+      "val": 0,
+      "test": 1
+    }
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "transformation",
+    "seed": 46,
+    "status": "OK",
+    "n_transforms": 329,
+    "n_test_transforms": 9,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 769,
+      "val": 0,
+      "test": 1
+    }
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "low_data",
+    "seed": 42,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 5,
+      "0.05": 25,
+      "0.1": 50,
+      "0.25": 126,
+      "0.5": 251,
+      "1.0": 502
+    }
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "low_data",
+    "seed": 43,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 5,
+      "0.05": 25,
+      "0.1": 50,
+      "0.25": 126,
+      "0.5": 251,
+      "1.0": 502
+    }
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "low_data",
+    "seed": 44,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 5,
+      "0.05": 25,
+      "0.1": 50,
+      "0.25": 126,
+      "0.5": 251,
+      "1.0": 502
+    }
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "low_data",
+    "seed": 45,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 5,
+      "0.05": 25,
+      "0.1": 50,
+      "0.25": 126,
+      "0.5": 251,
+      "1.0": 502
+    }
+  },
+  {
+    "dataset": "FreeSolv",
+    "split_type": "low_data",
+    "seed": 46,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 5,
+      "0.05": 25,
+      "0.1": 50,
+      "0.25": 126,
+      "0.5": 251,
+      "1.0": 502
+    }
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "random",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 581,
+      "val": 73,
+      "test": 73
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "random",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 581,
+      "val": 73,
+      "test": 73
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "random",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 581,
+      "val": 73,
+      "test": 73
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "random",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 581,
+      "val": 73,
+      "test": 73
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "random",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 581,
+      "val": 73,
+      "test": 73
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "scaffold",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 581,
+      "val": 73,
+      "test": 73
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 73
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "scaffold",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 581,
+      "val": 73,
+      "test": 73
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 73
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "scaffold",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 581,
+      "val": 73,
+      "test": 73
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 73
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "scaffold",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 581,
+      "val": 73,
+      "test": 73
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 73
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "scaffold",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 581,
+      "val": 73,
+      "test": 73
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 73
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "transformation",
+    "seed": 42,
+    "status": "OK",
+    "n_transforms": 1235,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 820,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "transformation",
+    "seed": 43,
+    "status": "OK",
+    "n_transforms": 1235,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 820,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "transformation",
+    "seed": 44,
+    "status": "OK",
+    "n_transforms": 1235,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 820,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "transformation",
+    "seed": 45,
+    "status": "OK",
+    "n_transforms": 1235,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 820,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "transformation",
+    "seed": 46,
+    "status": "OK",
+    "n_transforms": 1235,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 820,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "low_data",
+    "seed": 42,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 6,
+      "0.05": 29,
+      "0.1": 58,
+      "0.25": 145,
+      "0.5": 290,
+      "1.0": 581
+    }
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "low_data",
+    "seed": 43,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 6,
+      "0.05": 29,
+      "0.1": 58,
+      "0.25": 145,
+      "0.5": 290,
+      "1.0": 581
+    }
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "low_data",
+    "seed": 44,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 6,
+      "0.05": 29,
+      "0.1": 58,
+      "0.25": 145,
+      "0.5": 290,
+      "1.0": 581
+    }
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "low_data",
+    "seed": 45,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 6,
+      "0.05": 29,
+      "0.1": 58,
+      "0.25": 145,
+      "0.5": 290,
+      "1.0": 581
+    }
+  },
+  {
+    "dataset": "MicroClear",
+    "split_type": "low_data",
+    "seed": 46,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 6,
+      "0.05": 29,
+      "0.1": 58,
+      "0.25": 145,
+      "0.5": 290,
+      "1.0": 581
+    }
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "random",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 604,
+      "val": 76,
+      "test": 76
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "random",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 604,
+      "val": 76,
+      "test": 76
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "random",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 604,
+      "val": 76,
+      "test": 76
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "random",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 604,
+      "val": 76,
+      "test": 76
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "random",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 604,
+      "val": 76,
+      "test": 76
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "scaffold",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 604,
+      "val": 76,
+      "test": 76
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 76
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "scaffold",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 604,
+      "val": 76,
+      "test": 76
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 76
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "scaffold",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 604,
+      "val": 76,
+      "test": 76
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 76
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "scaffold",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 604,
+      "val": 76,
+      "test": 76
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 76
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "scaffold",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 604,
+      "val": 76,
+      "test": 76
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 76
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "transformation",
+    "seed": 42,
+    "status": "OK",
+    "n_transforms": 605,
+    "n_test_transforms": 7,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 642,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "transformation",
+    "seed": 43,
+    "status": "OK",
+    "n_transforms": 605,
+    "n_test_transforms": 7,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 642,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "transformation",
+    "seed": 44,
+    "status": "OK",
+    "n_transforms": 605,
+    "n_test_transforms": 7,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 642,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "transformation",
+    "seed": 45,
+    "status": "OK",
+    "n_transforms": 605,
+    "n_test_transforms": 7,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 642,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "transformation",
+    "seed": 46,
+    "status": "OK",
+    "n_transforms": 605,
+    "n_test_transforms": 7,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 642,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "low_data",
+    "seed": 42,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 6,
+      "0.05": 30,
+      "0.1": 60,
+      "0.25": 151,
+      "0.5": 302,
+      "1.0": 604
+    }
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "low_data",
+    "seed": 43,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 6,
+      "0.05": 30,
+      "0.1": 60,
+      "0.25": 151,
+      "0.5": 302,
+      "1.0": 604
+    }
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "low_data",
+    "seed": 44,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 6,
+      "0.05": 30,
+      "0.1": 60,
+      "0.25": 151,
+      "0.5": 302,
+      "1.0": 604
+    }
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "low_data",
+    "seed": 45,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 6,
+      "0.05": 30,
+      "0.1": 60,
+      "0.25": 151,
+      "0.5": 302,
+      "1.0": 604
+    }
+  },
+  {
+    "dataset": "HemoTox",
+    "split_type": "low_data",
+    "seed": 46,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 6,
+      "0.05": 30,
+      "0.1": 60,
+      "0.25": 151,
+      "0.5": 302,
+      "1.0": 604
+    }
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "random",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 619,
+      "val": 77,
+      "test": 77
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "random",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 619,
+      "val": 77,
+      "test": 77
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "random",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 619,
+      "val": 77,
+      "test": 77
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "random",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 619,
+      "val": 77,
+      "test": 77
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "random",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 619,
+      "val": 77,
+      "test": 77
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "scaffold",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 619,
+      "val": 77,
+      "test": 77
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 77
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "scaffold",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 619,
+      "val": 77,
+      "test": 77
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 77
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "scaffold",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 619,
+      "val": 77,
+      "test": 77
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 77
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "scaffold",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 619,
+      "val": 77,
+      "test": 77
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 77
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "scaffold",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 619,
+      "val": 77,
+      "test": 77
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 77
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "transformation",
+    "seed": 42,
+    "status": "OK",
+    "n_transforms": 1092,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 657,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "transformation",
+    "seed": 43,
+    "status": "OK",
+    "n_transforms": 1092,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 657,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "transformation",
+    "seed": 44,
+    "status": "OK",
+    "n_transforms": 1092,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 657,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "transformation",
+    "seed": 45,
+    "status": "OK",
+    "n_transforms": 1092,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 657,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "transformation",
+    "seed": 46,
+    "status": "OK",
+    "n_transforms": 1092,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 657,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "low_data",
+    "seed": 42,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 6,
+      "0.05": 31,
+      "0.1": 62,
+      "0.25": 155,
+      "0.5": 310,
+      "1.0": 619
+    }
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "low_data",
+    "seed": 43,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 6,
+      "0.05": 31,
+      "0.1": 62,
+      "0.25": 155,
+      "0.5": 310,
+      "1.0": 619
+    }
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "low_data",
+    "seed": 44,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 6,
+      "0.05": 31,
+      "0.1": 62,
+      "0.25": 155,
+      "0.5": 310,
+      "1.0": 619
+    }
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "low_data",
+    "seed": 45,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 6,
+      "0.05": 31,
+      "0.1": 62,
+      "0.25": 155,
+      "0.5": 310,
+      "1.0": 619
+    }
+  },
+  {
+    "dataset": "HepClear",
+    "split_type": "low_data",
+    "seed": 46,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 6,
+      "0.05": 31,
+      "0.1": 62,
+      "0.25": 155,
+      "0.5": 310,
+      "1.0": 619
+    }
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "random",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 724,
+      "val": 90,
+      "test": 90
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "random",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 724,
+      "val": 90,
+      "test": 90
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "random",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 724,
+      "val": 90,
+      "test": 90
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "random",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 724,
+      "val": 90,
+      "test": 90
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "random",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 724,
+      "val": 90,
+      "test": 90
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "scaffold",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 724,
+      "val": 90,
+      "test": 90
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 90
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "scaffold",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 724,
+      "val": 90,
+      "test": 90
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 90
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "scaffold",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 724,
+      "val": 90,
+      "test": 90
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 90
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "scaffold",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 724,
+      "val": 90,
+      "test": 90
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 90
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "scaffold",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 724,
+      "val": 90,
+      "test": 90
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 90
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "transformation",
+    "seed": 42,
+    "status": "OK",
+    "n_transforms": 610,
+    "n_test_transforms": 1,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 523,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "transformation",
+    "seed": 43,
+    "status": "OK",
+    "n_transforms": 610,
+    "n_test_transforms": 1,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 523,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "transformation",
+    "seed": 44,
+    "status": "OK",
+    "n_transforms": 610,
+    "n_test_transforms": 1,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 523,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "transformation",
+    "seed": 45,
+    "status": "OK",
+    "n_transforms": 610,
+    "n_test_transforms": 1,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 523,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "transformation",
+    "seed": 46,
+    "status": "OK",
+    "n_transforms": 610,
+    "n_test_transforms": 1,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 523,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "low_data",
+    "seed": 42,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 7,
+      "0.05": 36,
+      "0.1": 72,
+      "0.25": 181,
+      "0.5": 362,
+      "1.0": 724
+    }
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "low_data",
+    "seed": 43,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 7,
+      "0.05": 36,
+      "0.1": 72,
+      "0.25": 181,
+      "0.5": 362,
+      "1.0": 724
+    }
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "low_data",
+    "seed": 44,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 7,
+      "0.05": 36,
+      "0.1": 72,
+      "0.25": 181,
+      "0.5": 362,
+      "1.0": 724
+    }
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "low_data",
+    "seed": 45,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 7,
+      "0.05": 36,
+      "0.1": 72,
+      "0.25": 181,
+      "0.5": 362,
+      "1.0": 724
+    }
+  },
+  {
+    "dataset": "Caco2",
+    "split_type": "low_data",
+    "seed": 46,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 7,
+      "0.05": 36,
+      "0.1": 72,
+      "0.25": 181,
+      "0.5": 362,
+      "1.0": 724
+    }
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "random",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 888,
+      "val": 111,
+      "test": 111
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "random",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 888,
+      "val": 111,
+      "test": 111
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "random",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 888,
+      "val": 111,
+      "test": 111
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "random",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 888,
+      "val": 111,
+      "test": 111
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "random",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 888,
+      "val": 111,
+      "test": 111
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "scaffold",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 887,
+      "val": 112,
+      "test": 111
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 111
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "scaffold",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 887,
+      "val": 112,
+      "test": 111
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 111
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "scaffold",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 887,
+      "val": 112,
+      "test": 111
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 111
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "scaffold",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 887,
+      "val": 112,
+      "test": 111
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 111
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "scaffold",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 887,
+      "val": 112,
+      "test": 111
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 111
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "transformation",
+    "seed": 42,
+    "status": "OK",
+    "n_transforms": 531,
+    "n_test_transforms": 12,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 1081,
+      "val": 1,
+      "test": 1
+    }
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "transformation",
+    "seed": 43,
+    "status": "OK",
+    "n_transforms": 531,
+    "n_test_transforms": 12,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 1081,
+      "val": 1,
+      "test": 1
+    }
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "transformation",
+    "seed": 44,
+    "status": "OK",
+    "n_transforms": 531,
+    "n_test_transforms": 12,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 1081,
+      "val": 1,
+      "test": 1
+    }
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "transformation",
+    "seed": 45,
+    "status": "OK",
+    "n_transforms": 531,
+    "n_test_transforms": 12,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 1081,
+      "val": 1,
+      "test": 1
+    }
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "transformation",
+    "seed": 46,
+    "status": "OK",
+    "n_transforms": 531,
+    "n_test_transforms": 12,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 1081,
+      "val": 1,
+      "test": 1
+    }
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "low_data",
+    "seed": 42,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 9,
+      "0.05": 44,
+      "0.1": 89,
+      "0.25": 222,
+      "0.5": 444,
+      "1.0": 888
+    }
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "low_data",
+    "seed": 43,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 9,
+      "0.05": 44,
+      "0.1": 89,
+      "0.25": 222,
+      "0.5": 444,
+      "1.0": 888
+    }
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "low_data",
+    "seed": 44,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 9,
+      "0.05": 44,
+      "0.1": 89,
+      "0.25": 222,
+      "0.5": 444,
+      "1.0": 888
+    }
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "low_data",
+    "seed": 45,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 9,
+      "0.05": 44,
+      "0.1": 89,
+      "0.25": 222,
+      "0.5": 444,
+      "1.0": 888
+    }
+  },
+  {
+    "dataset": "Sol",
+    "split_type": "low_data",
+    "seed": 46,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 9,
+      "0.05": 44,
+      "0.1": 89,
+      "0.25": 222,
+      "0.5": 444,
+      "1.0": 888
+    }
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "random",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 870,
+      "val": 109,
+      "test": 109
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "random",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 870,
+      "val": 109,
+      "test": 109
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "random",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 870,
+      "val": 109,
+      "test": 109
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "random",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 870,
+      "val": 109,
+      "test": 109
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "random",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 870,
+      "val": 109,
+      "test": 109
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "scaffold",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 870,
+      "val": 109,
+      "test": 109
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 109
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "scaffold",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 870,
+      "val": 109,
+      "test": 109
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 109
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "scaffold",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 870,
+      "val": 109,
+      "test": 109
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 109
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "scaffold",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 870,
+      "val": 109,
+      "test": 109
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 109
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "scaffold",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 870,
+      "val": 109,
+      "test": 109
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 109
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "transformation",
+    "seed": 42,
+    "status": "OK",
+    "n_transforms": 241,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 180,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "transformation",
+    "seed": 43,
+    "status": "OK",
+    "n_transforms": 241,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 180,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "transformation",
+    "seed": 44,
+    "status": "OK",
+    "n_transforms": 241,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 180,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "transformation",
+    "seed": 45,
+    "status": "OK",
+    "n_transforms": 241,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 180,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "transformation",
+    "seed": 46,
+    "status": "OK",
+    "n_transforms": 241,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 180,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "low_data",
+    "seed": 42,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 9,
+      "0.05": 44,
+      "0.1": 87,
+      "0.25": 218,
+      "0.5": 435,
+      "1.0": 870
+    }
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "low_data",
+    "seed": 43,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 9,
+      "0.05": 44,
+      "0.1": 87,
+      "0.25": 218,
+      "0.5": 435,
+      "1.0": 870
+    }
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "low_data",
+    "seed": 44,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 9,
+      "0.05": 44,
+      "0.1": 87,
+      "0.25": 218,
+      "0.5": 435,
+      "1.0": 870
+    }
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "low_data",
+    "seed": 45,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 9,
+      "0.05": 44,
+      "0.1": 87,
+      "0.25": 218,
+      "0.5": 435,
+      "1.0": 870
+    }
+  },
+  {
+    "dataset": "VDss",
+    "split_type": "low_data",
+    "seed": 46,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 9,
+      "0.05": 44,
+      "0.1": 87,
+      "0.25": 218,
+      "0.5": 435,
+      "1.0": 870
+    }
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "random",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 1020,
+      "val": 127,
+      "test": 127
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "random",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 1020,
+      "val": 127,
+      "test": 127
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "random",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 1020,
+      "val": 127,
+      "test": 127
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "random",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 1020,
+      "val": 127,
+      "test": 127
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "random",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 1020,
+      "val": 127,
+      "test": 127
+    },
+    "audit_passed": true
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "scaffold",
+    "seed": 42,
+    "status": "OK",
+    "sizes": {
+      "train": 1020,
+      "val": 127,
+      "test": 127
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 127
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "scaffold",
+    "seed": 43,
+    "status": "OK",
+    "sizes": {
+      "train": 1020,
+      "val": 127,
+      "test": 127
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 127
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "scaffold",
+    "seed": 44,
+    "status": "OK",
+    "sizes": {
+      "train": 1020,
+      "val": 127,
+      "test": 127
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 127
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "scaffold",
+    "seed": 45,
+    "status": "OK",
+    "sizes": {
+      "train": 1020,
+      "val": 127,
+      "test": 127
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 127
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "scaffold",
+    "seed": 46,
+    "status": "OK",
+    "sizes": {
+      "train": 1020,
+      "val": 127,
+      "test": 127
+    },
+    "scaffold_separation_ok": true,
+    "n_test_scaffolds": 127
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "transformation",
+    "seed": 42,
+    "status": "OK",
+    "n_transforms": 218,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 162,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "transformation",
+    "seed": 43,
+    "status": "OK",
+    "n_transforms": 218,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 162,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "transformation",
+    "seed": 44,
+    "status": "OK",
+    "n_transforms": 218,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 162,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "transformation",
+    "seed": 45,
+    "status": "OK",
+    "n_transforms": 218,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 162,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "transformation",
+    "seed": 46,
+    "status": "OK",
+    "n_transforms": 218,
+    "n_test_transforms": 0,
+    "separation_ok": true,
+    "n_pairs_per_partition": {
+      "train": 162,
+      "val": 0,
+      "test": 0
+    }
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "low_data",
+    "seed": 42,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 10,
+      "0.05": 51,
+      "0.1": 102,
+      "0.25": 255,
+      "0.5": 510,
+      "1.0": 1020
+    }
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "low_data",
+    "seed": 43,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 10,
+      "0.05": 51,
+      "0.1": 102,
+      "0.25": 255,
+      "0.5": 510,
+      "1.0": 1020
+    }
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "low_data",
+    "seed": 44,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 10,
+      "0.05": 51,
+      "0.1": 102,
+      "0.25": 255,
+      "0.5": 510,
+      "1.0": 1020
+    }
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "low_data",
+    "seed": 45,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 10,
+      "0.05": 51,
+      "0.1": 102,
+      "0.25": 255,
+      "0.5": 510,
+      "1.0": 1020
+    }
+  },
+  {
+    "dataset": "HalfLife",
+    "split_type": "low_data",
+    "seed": 46,
+    "status": "OK",
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "n_train_per_frac": {
+      "0.01": 10,
+      "0.05": 51,
+      "0.1": 102,
+      "0.25": 255,
+      "0.5": 510,
+      "1.0": 1020
+    }
+  }
+]

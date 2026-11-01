@@ -1,0 +1,12 @@
+dataset,std_canon,classification,same_chemical_entity,n_records,raw_smiles_distinct,y_values,y_min,y_max,y_range,y_mean,y_sd,conflicting,exceeds_pipeline_threshold_0p5,raw_smiles_examples
+Sol,OCC(O)C(O)C(O)C(O)CO,exact_duplicate_row,True,2,1,0.06;1.09,0.06,1.09,1.03,0.5750000000000001,0.728319984622144,True,True,OCC(O)C(O)C(O)C(O)CO
+Sol,CC12CCC3C(CCC4CC(O)CCC43C)C1CCC2=O,notation_only,True,2,2,-4.16;-4.402,-4.402,-4.16,0.242,-4.281000000000001,0.1711198410471445,True,False,CC34CCC1C(CCC2CC(O)CCC12C)C3CCC4=O | CC12CCC(O)CC1CCC3C2CCC4(C)C3CCC4=O
+Sol,CCC1(CCC(C)C)C(=O)NC(=O)NC1=O,notation_only,True,2,2,-2.468;-2.658,-2.658,-2.468,0.18999999999999995,-2.5629999999999997,0.134350288425444,True,False,CCC1(CCC(C)C)C(=O)NC(=O)NC1=O | O=C1NC(=O)NC(=O)C1(CC)CCC(C)C
+Sol,CC12CCC(CC1)C(C)(C)O2,exact_duplicate_row,True,2,1,-1.64;-1.74,-1.74,-1.64,0.10000000000000009,-1.69,0.07071067811865482,True,False,CC12CCC(CC1)C(C)(C)O2
+Sol,CCC1(C(C)C)C(=O)NC(=O)NC1=O,notation_only,True,2,2,-2.21;-2.148,-2.21,-2.148,0.06199999999999983,-2.1790000000000003,0.043840620433565826,True,False,CCC1(C(C)C)C(=O)NC(=O)NC1=O | O=C1NC(=O)NC(=O)C1(CC)C(C)C
+Sol,Cc1ncc([N+](=O)[O-])n1CCO,exact_duplicate_row,True,2,1,-1.22;-1.26,-1.26,-1.22,0.040000000000000036,-1.24,0.028284271247461926,True,False,Cc1ncc(N(=O)=O)n1CCO
+Sol,Brc1ccc2ccccc2c1,notation_only,True,2,2,-4.4;-4.4,-4.4,-4.4,0.0,-4.4,0.0,False,False,c1c(Br)ccc2ccccc12 | Brc1ccc2ccccc2c1
+Sol,CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,notation_only,True,2,2,-2.322;-2.322,-2.322,-2.322,0.0,-2.322,0.0,False,False,CCC1(C(=O)NC(=O)NC1=O)c2ccccc2 | O=C1NC(=O)NC(=O)C1(CC)c1ccccc1
+Sol,CCOP(=S)(OCC)SC(CCl)N1C(=O)c2ccccc2C1=O,notation_only,True,2,2,-6.34;-6.34,-6.34,-6.34,0.0,-6.34,0.0,False,False,CCOP(=S)(OCC)SC(CCl)N1C(=O)c2ccccc2C1=O | CCOP(=S)(OCC)SC(CCl)N2C(=O)c1ccccc1C2=O
+Sol,COc1ccccc1O,exact_duplicate_row,True,2,1,-1.96;-1.96,-1.96,-1.96,0.0,-1.96,0.0,False,False,COc1ccccc1O
+Sol,Clc1ccc(C(c2ccc(Cl)cc2)C(Cl)Cl)cc1,exact_duplicate_row,True,2,1,-7.2;-7.2,-7.2,-7.2,0.0,-7.2,0.0,False,False,ClC(Cl)C(c1ccc(Cl)cc1)c2ccc(Cl)cc2

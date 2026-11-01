@@ -1,0 +1,225 @@
+{
+  "FUBrain": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "stats": {
+      "n_rows": 253,
+      "columns": [
+        "SMILES",
+        "Y"
+      ],
+      "n_missing_smiles": 0,
+      "n_missing_y": 0,
+      "n_invalid_smiles_in_sample": 0,
+      "expected_n_rows": 253,
+      "y_min": -3.31202538,
+      "y_max": 0.0,
+      "y_mean": -1.2721393480434782,
+      "y_std": 0.7914386414185592,
+      "n_duplicate_smiles": 0
+    }
+  },
+  "RenClear": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "stats": {
+      "n_rows": 636,
+      "columns": [
+        "SMILES",
+        "Y",
+        "Unnamed: 2"
+      ],
+      "n_missing_smiles": 0,
+      "n_missing_y": 0,
+      "n_invalid_smiles_in_sample": 0,
+      "expected_n_rows": 636,
+      "y_min": 0.0,
+      "y_max": 1.132,
+      "y_mean": 0.2790738993710692,
+      "y_std": 0.2703575163672485,
+      "n_duplicate_smiles": 0
+    }
+  },
+  "FreeSolv": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "stats": {
+      "n_rows": 642,
+      "columns": [
+        "SMILES",
+        "Y"
+      ],
+      "n_missing_smiles": 0,
+      "n_missing_y": 0,
+      "n_invalid_smiles_in_sample": 0,
+      "expected_n_rows": 642,
+      "y_min": -25.47,
+      "y_max": 3.43,
+      "y_mean": -3.8030062305295944,
+      "y_std": 3.8478201171088116,
+      "n_duplicate_smiles": 0
+    }
+  },
+  "MicroClear": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "stats": {
+      "n_rows": 731,
+      "columns": [
+        "SMILES",
+        "Y",
+        "Unnamed: 2"
+      ],
+      "n_missing_smiles": 0,
+      "n_missing_y": 0,
+      "n_invalid_smiles_in_sample": 0,
+      "expected_n_rows": 731,
+      "y_min": 0.480006943,
+      "y_max": 2.164352856,
+      "y_mean": 1.3149389673679892,
+      "y_std": 0.4309894589124989,
+      "n_duplicate_smiles": 0
+    }
+  },
+  "HemoTox": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "10 duplicate SMILES detected (will be deduplicated)"
+    ],
+    "stats": {
+      "n_rows": 828,
+      "columns": [
+        "SMILES",
+        "Y"
+      ],
+      "n_missing_smiles": 0,
+      "n_missing_y": 0,
+      "n_invalid_smiles_in_sample": 0,
+      "expected_n_rows": 828,
+      "y_min": -1.0,
+      "y_max": 5.367,
+      "y_mean": 1.605179347826087,
+      "y_std": 0.8255271228521252,
+      "n_duplicate_smiles": 10
+    }
+  },
+  "HepClear": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "106 duplicate SMILES detected (will be deduplicated)"
+    ],
+    "stats": {
+      "n_rows": 881,
+      "columns": [
+        "SMILES",
+        "Y",
+        "Unnamed: 2"
+      ],
+      "n_missing_smiles": 0,
+      "n_missing_y": 0,
+      "n_invalid_smiles_in_sample": 0,
+      "expected_n_rows": 881,
+      "y_min": 0.489958479,
+      "y_max": 2.173186268,
+      "y_mean": 1.3337640897582295,
+      "y_std": 0.4418683013183003,
+      "n_duplicate_smiles": 106
+    }
+  },
+  "Caco2": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "4 duplicate SMILES detected (will be deduplicated)"
+    ],
+    "stats": {
+      "n_rows": 910,
+      "columns": [
+        "SMILES",
+        "Y"
+      ],
+      "n_missing_smiles": 0,
+      "n_missing_y": 0,
+      "n_invalid_smiles_in_sample": 0,
+      "expected_n_rows": 910,
+      "y_min": -7.7600002,
+      "y_max": -3.51,
+      "y_mean": -5.239498353736264,
+      "y_std": 0.777236234121794,
+      "n_duplicate_smiles": 4
+    }
+  },
+  "Sol": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "4 duplicate SMILES detected (will be deduplicated)"
+    ],
+    "stats": {
+      "n_rows": 1128,
+      "columns": [
+        "SMILES",
+        "Y"
+      ],
+      "n_missing_smiles": 0,
+      "n_missing_y": 0,
+      "n_invalid_smiles_in_sample": 0,
+      "expected_n_rows": 1128,
+      "y_min": -11.6,
+      "y_max": 1.58,
+      "y_mean": -3.05010195035461,
+      "y_std": 2.096441210089345,
+      "n_duplicate_smiles": 4
+    }
+  },
+  "VDss": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "19 duplicate SMILES detected (will be deduplicated)"
+    ],
+    "stats": {
+      "n_rows": 1130,
+      "columns": [
+        "SMILES",
+        "Y"
+      ],
+      "n_missing_smiles": 0,
+      "n_missing_y": 0,
+      "n_invalid_smiles_in_sample": 0,
+      "expected_n_rows": 1130,
+      "y_min": -2.0,
+      "y_max": 2.84509804,
+      "y_mean": 0.02436001283097346,
+      "y_std": 0.6541933126511201,
+      "n_duplicate_smiles": 19
+    }
+  },
+  "HalfLife": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "stats": {
+      "n_rows": 1321,
+      "columns": [
+        "SMILES",
+        "Y"
+      ],
+      "n_missing_smiles": 0,
+      "n_missing_y": 0,
+      "n_invalid_smiles_in_sample": 0,
+      "expected_n_rows": 1321,
+      "y_min": -1.698970004,
+      "y_max": 3.128399269,
+      "y_mean": 0.668663356363361,
+      "y_std": 0.6370223158022241,
+      "n_duplicate_smiles": 0
+    }
+  }
+}

@@ -1,0 +1,810 @@
+{
+  "script": "16_measure_label_noise.py",
+  "standardization_config": {
+    "canonicalize": true,
+    "remove_salts": true,
+    "neutralize_charges": false,
+    "remove_isotopes": false,
+    "remove_stereo": false,
+    "min_heavy_atoms": 3,
+    "max_heavy_atoms": 100,
+    "allowed_elements": [
+      "C",
+      "H",
+      "N",
+      "O",
+      "S",
+      "F",
+      "Cl",
+      "Br",
+      "I",
+      "P"
+    ]
+  },
+  "deduplication": {
+    "key": "canonical SMILES after standardization",
+    "conflict_strategy_used_by_script_02": "median",
+    "pipeline_warning_threshold": 0.5,
+    "note": "scripts/02 keeps the record closest to the median and discards the rest. The discarded values are not written anywhere, so the spread they represent is invisible downstream."
+  },
+  "classification_rules": {
+    "exact_duplicate_row": "identical raw SMILES string; same entity",
+    "notation_only": "different spelling, identical molecule before any standardization; same entity",
+    "salt_or_mixture_collapse": "a '.' component removed by SaltRemover; NOT the same entity, excluded",
+    "other_standardization_collapse": "structure changed some other way; NOT the same entity, excluded"
+  },
+  "identifiability_thresholds": {
+    "min_same_entity_groups": 20,
+    "min_groups_with_differing_values": 5
+  },
+  "limitations": [
+    "OBSERVATION: the source files carry only SMILES and Y. No publication, assay, protocol or replicate-count column exists.",
+    "CONSEQUENCE: no repeat can be shown to be an independent experiment. Every sigma below rests on the ASSUMPTION that same-entity repeats are independent measurements, which cannot be checked from these files.",
+    "A single measurement entered twice under two spellings contributes a difference of zero and biases sigma downward.",
+    "Two genuinely different substances that collapse to one canonical SMILES bias sigma upward; the classification excludes the detectable cases, not the undetectable ones.",
+    "A sigma estimated from the molecules that happen to be duplicated need not apply to the rest of the endpoint.",
+    "sqrt(2)*sigma is the floor for dY only if the two measurements are independent and equally precise."
+  ],
+  "crosscheck_preparation_report": {
+    "available": true,
+    "path": "D:\\WorkSpace\\phd\\paper1_mmp_context\\outputs\\reports\\preparation_report.json",
+    "comparison": [
+      {
+        "dataset": "Caco2",
+        "recomputed_n_kept_standardization": 909,
+        "report_n_after_standardization": null,
+        "recomputed_n_surplus_records": 5,
+        "report_n_duplicates_removed": null,
+        "report_n_final": null
+      },
+      {
+        "dataset": "FUBrain",
+        "recomputed_n_kept_standardization": 253,
+        "report_n_after_standardization": null,
+        "recomputed_n_surplus_records": 0,
+        "report_n_duplicates_removed": null,
+        "report_n_final": null
+      },
+      {
+        "dataset": "FreeSolv",
+        "recomputed_n_kept_standardization": 628,
+        "report_n_after_standardization": 628,
+        "recomputed_n_surplus_records": 0,
+        "report_n_duplicates_removed": 0,
+        "report_n_final": 628
+      },
+      {
+        "dataset": "HalfLife",
+        "recomputed_n_kept_standardization": 1275,
+        "report_n_after_standardization": null,
+        "recomputed_n_surplus_records": 1,
+        "report_n_duplicates_removed": null,
+        "report_n_final": null
+      },
+      {
+        "dataset": "HemoTox",
+        "recomputed_n_kept_standardization": 766,
+        "report_n_after_standardization": null,
+        "recomputed_n_surplus_records": 10,
+        "report_n_duplicates_removed": null,
+        "report_n_final": null
+      },
+      {
+        "dataset": "HepClear",
+        "recomputed_n_kept_standardization": 879,
+        "report_n_after_standardization": null,
+        "recomputed_n_surplus_records": 106,
+        "report_n_duplicates_removed": null,
+        "report_n_final": null
+      },
+      {
+        "dataset": "MicroClear",
+        "recomputed_n_kept_standardization": 727,
+        "report_n_after_standardization": null,
+        "recomputed_n_surplus_records": 0,
+        "report_n_duplicates_removed": null,
+        "report_n_final": null
+      },
+      {
+        "dataset": "RenClear",
+        "recomputed_n_kept_standardization": 628,
+        "report_n_after_standardization": null,
+        "recomputed_n_surplus_records": 0,
+        "report_n_duplicates_removed": null,
+        "report_n_final": null
+      },
+      {
+        "dataset": "Sol",
+        "recomputed_n_kept_standardization": 1121,
+        "report_n_after_standardization": null,
+        "recomputed_n_surplus_records": 11,
+        "report_n_duplicates_removed": null,
+        "report_n_final": null
+      },
+      {
+        "dataset": "VDss",
+        "recomputed_n_kept_standardization": 1107,
+        "report_n_after_standardization": null,
+        "recomputed_n_surplus_records": 19,
+        "report_n_duplicates_removed": null,
+        "report_n_final": null
+      }
+    ]
+  },
+  "results": [
+    {
+      "dataset": "Caco2",
+      "status": "OK",
+      "provenance": {
+        "raw_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\raw\\Caco2.csv",
+        "raw_sha256": "e5ee5551a3556da808e87ce6ce744211fd7831da0fd48d019ce5195dc1558e9b",
+        "n_raw_rows": 910,
+        "raw_columns": [
+          "SMILES",
+          "Y"
+        ]
+      },
+      "provenance_available": {
+        "non_smiles_non_y_columns": [],
+        "recognised_provenance_columns": [],
+        "can_link_repeats_to_experiments": false,
+        "note": "No column identifies a publication, assay, protocol or replicate count, so repeated records cannot be attributed to independent experiments. Every repeat below is of UNKNOWN provenance."
+      },
+      "value_precision": {
+        "decimal_places_min": 1,
+        "decimal_places_modal": 7,
+        "decimal_places_max": 7,
+        "rounding_step": 1e-07,
+        "rounding_sd_contribution": 2.886751345948129e-08,
+        "n_y_non_numeric": 0
+      },
+      "standardization": {
+        "n_kept": 909,
+        "n_removed": 1,
+        "removal_reasons": {
+          "too_small_2_heavy_atoms": 1
+        },
+        "n_unique_raw_smiles_strings": 906,
+        "n_unique_standardized_molecules": 904,
+        "note": "Removals here are curation decisions, not duplicates. min_heavy_atoms strips the smallest molecules from the endpoint."
+      },
+      "repeats": {
+        "n_molecules_unique": 904,
+        "n_repeated_record_groups": 5,
+        "n_surplus_records_removed_by_dedup": 5,
+        "groups_by_classification": {
+          "exact_duplicate_row": 4,
+          "salt_or_mixture_collapse": 1
+        },
+        "n_groups_same_entity": 4,
+        "n_groups_excluded_not_same_entity": 1,
+        "n_groups_same_entity_with_conflict": 4,
+        "n_groups_same_entity_identical_values": 0,
+        "n_groups_exceeding_pipeline_threshold": 2
+      },
+      "noise_estimate": {
+        "identifiable": false,
+        "criteria": {
+          "min_same_entity_groups": 20,
+          "observed_same_entity_groups": 4,
+          "min_groups_with_differing_values": 5,
+          "observed_groups_with_differing_values": 4
+        },
+        "reason": "only 4 same-entity repeat groups, 4 of them with differing values. Too few to estimate a measurement standard deviation. The noise floor is NOT identifiable from this file."
+      }
+    },
+    {
+      "dataset": "FUBrain",
+      "status": "OK",
+      "provenance": {
+        "raw_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\raw\\FUBrain.csv",
+        "raw_sha256": "f961ba3036b885a1dfc2c55d2d6379513edbedfd15ee573e6566c1b02f1254b9",
+        "n_raw_rows": 253,
+        "raw_columns": [
+          "SMILES",
+          "Y"
+        ]
+      },
+      "provenance_available": {
+        "non_smiles_non_y_columns": [],
+        "recognised_provenance_columns": [],
+        "can_link_repeats_to_experiments": false,
+        "note": "No column identifies a publication, assay, protocol or replicate count, so repeated records cannot be attributed to independent experiments. Every repeat below is of UNKNOWN provenance."
+      },
+      "value_precision": {
+        "decimal_places_min": 1,
+        "decimal_places_modal": 9,
+        "decimal_places_max": 9,
+        "rounding_step": 1e-09,
+        "rounding_sd_contribution": 2.8867513459481294e-10,
+        "n_y_non_numeric": 0
+      },
+      "standardization": {
+        "n_kept": 253,
+        "n_removed": 0,
+        "removal_reasons": {},
+        "n_unique_raw_smiles_strings": 253,
+        "n_unique_standardized_molecules": 253,
+        "note": "Removals here are curation decisions, not duplicates. min_heavy_atoms strips the smallest molecules from the endpoint."
+      },
+      "repeats": {
+        "n_molecules_unique": 253,
+        "n_repeated_record_groups": 0,
+        "n_surplus_records_removed_by_dedup": 0,
+        "groups_by_classification": {}
+      },
+      "noise_estimate": {
+        "identifiable": false,
+        "reason": "no molecule appears more than once after standardization"
+      }
+    },
+    {
+      "dataset": "FreeSolv",
+      "status": "OK",
+      "provenance": {
+        "raw_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\raw\\FreeSolv.csv",
+        "raw_sha256": "aa21a6730a0655efc0179446fc3af0ae1fcf3230a4fe5f9b78efdda0cd5b173d",
+        "n_raw_rows": 642,
+        "raw_columns": [
+          "SMILES",
+          "Y"
+        ]
+      },
+      "provenance_available": {
+        "non_smiles_non_y_columns": [],
+        "recognised_provenance_columns": [],
+        "can_link_repeats_to_experiments": false,
+        "note": "No column identifies a publication, assay, protocol or replicate count, so repeated records cannot be attributed to independent experiments. Every repeat below is of UNKNOWN provenance."
+      },
+      "value_precision": {
+        "decimal_places_min": 1,
+        "decimal_places_modal": 2,
+        "decimal_places_max": 2,
+        "rounding_step": 0.01,
+        "rounding_sd_contribution": 0.002886751345948129,
+        "n_y_non_numeric": 0
+      },
+      "standardization": {
+        "n_kept": 628,
+        "n_removed": 14,
+        "removal_reasons": {
+          "too_small_2_heavy_atoms": 11,
+          "too_small_1_heavy_atoms": 3
+        },
+        "n_unique_raw_smiles_strings": 642,
+        "n_unique_standardized_molecules": 628,
+        "note": "Removals here are curation decisions, not duplicates. min_heavy_atoms strips the smallest molecules from the endpoint."
+      },
+      "repeats": {
+        "n_molecules_unique": 628,
+        "n_repeated_record_groups": 0,
+        "n_surplus_records_removed_by_dedup": 0,
+        "groups_by_classification": {}
+      },
+      "noise_estimate": {
+        "identifiable": false,
+        "reason": "no molecule appears more than once after standardization"
+      }
+    },
+    {
+      "dataset": "HalfLife",
+      "status": "OK",
+      "provenance": {
+        "raw_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\raw\\HalfLife.csv",
+        "raw_sha256": "fc9356ab265c9525201a4fa9001ff18c6d72ff2384b426128fbb8697277b43d5",
+        "n_raw_rows": 1321,
+        "raw_columns": [
+          "SMILES",
+          "Y"
+        ]
+      },
+      "provenance_available": {
+        "non_smiles_non_y_columns": [],
+        "recognised_provenance_columns": [],
+        "can_link_repeats_to_experiments": false,
+        "note": "No column identifies a publication, assay, protocol or replicate count, so repeated records cannot be attributed to independent experiments. Every repeat below is of UNKNOWN provenance."
+      },
+      "value_precision": {
+        "decimal_places_min": 1,
+        "decimal_places_modal": 9,
+        "decimal_places_max": 9,
+        "rounding_step": 1e-09,
+        "rounding_sd_contribution": 2.8867513459481294e-10,
+        "n_y_non_numeric": 0
+      },
+      "standardization": {
+        "n_kept": 1275,
+        "n_removed": 46,
+        "removal_reasons": {
+          "disallowed_elements_['B']": 5,
+          "too_large_132_heavy_atoms": 3,
+          "too_large_214_heavy_atoms": 2,
+          "too_large_128_heavy_atoms": 2,
+          "too_large_133_heavy_atoms": 2,
+          "too_large_105_heavy_atoms": 2,
+          "disallowed_elements_['Si']": 2,
+          "too_large_102_heavy_atoms": 2,
+          "too_large_239_heavy_atoms": 2,
+          "too_large_111_heavy_atoms": 1,
+          "too_large_177_heavy_atoms": 1,
+          "too_large_215_heavy_atoms": 1,
+          "too_large_270_heavy_atoms": 1,
+          "too_large_101_heavy_atoms": 1,
+          "too_large_289_heavy_atoms": 1,
+          "too_large_121_heavy_atoms": 1,
+          "too_large_306_heavy_atoms": 1,
+          "too_large_197_heavy_atoms": 1,
+          "too_large_236_heavy_atoms": 1,
+          "too_large_146_heavy_atoms": 1,
+          "too_large_277_heavy_atoms": 1,
+          "too_large_125_heavy_atoms": 1,
+          "disallowed_elements_['Pt']": 1,
+          "too_large_155_heavy_atoms": 1,
+          "too_large_266_heavy_atoms": 1,
+          "disallowed_elements_['*']": 1,
+          "too_large_112_heavy_atoms": 1,
+          "too_large_107_heavy_atoms": 1,
+          "too_large_108_heavy_atoms": 1,
+          "too_large_319_heavy_atoms": 1,
+          "too_large_117_heavy_atoms": 1,
+          "too_large_115_heavy_atoms": 1,
+          "too_large_136_heavy_atoms": 1
+        },
+        "n_unique_raw_smiles_strings": 1321,
+        "n_unique_standardized_molecules": 1274,
+        "note": "Removals here are curation decisions, not duplicates. min_heavy_atoms strips the smallest molecules from the endpoint."
+      },
+      "repeats": {
+        "n_molecules_unique": 1274,
+        "n_repeated_record_groups": 1,
+        "n_surplus_records_removed_by_dedup": 1,
+        "groups_by_classification": {
+          "notation_only": 1
+        },
+        "n_groups_same_entity": 1,
+        "n_groups_excluded_not_same_entity": 0,
+        "n_groups_same_entity_with_conflict": 1,
+        "n_groups_same_entity_identical_values": 0,
+        "n_groups_exceeding_pipeline_threshold": 0
+      },
+      "noise_estimate": {
+        "identifiable": false,
+        "criteria": {
+          "min_same_entity_groups": 20,
+          "observed_same_entity_groups": 1,
+          "min_groups_with_differing_values": 5,
+          "observed_groups_with_differing_values": 1
+        },
+        "reason": "only 1 same-entity repeat groups, 1 of them with differing values. Too few to estimate a measurement standard deviation. The noise floor is NOT identifiable from this file."
+      }
+    },
+    {
+      "dataset": "HemoTox",
+      "status": "OK",
+      "provenance": {
+        "raw_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\raw\\HemoTox.csv",
+        "raw_sha256": "777979655d40a17a98a8d6f1551fb41b7f453c23d9e5304fefdbb008c098a8c7",
+        "n_raw_rows": 828,
+        "raw_columns": [
+          "SMILES",
+          "Y"
+        ]
+      },
+      "provenance_available": {
+        "non_smiles_non_y_columns": [],
+        "recognised_provenance_columns": [],
+        "can_link_repeats_to_experiments": false,
+        "note": "No column identifies a publication, assay, protocol or replicate count, so repeated records cannot be attributed to independent experiments. Every repeat below is of UNKNOWN provenance."
+      },
+      "value_precision": {
+        "decimal_places_min": 1,
+        "decimal_places_modal": 3,
+        "decimal_places_max": 4,
+        "rounding_step": 0.001,
+        "rounding_sd_contribution": 0.0002886751345948129,
+        "n_y_non_numeric": 0
+      },
+      "standardization": {
+        "n_kept": 766,
+        "n_removed": 62,
+        "removal_reasons": {
+          "too_large_103_heavy_atoms": 7,
+          "too_large_101_heavy_atoms": 6,
+          "too_large_118_heavy_atoms": 5,
+          "too_large_136_heavy_atoms": 4,
+          "too_large_106_heavy_atoms": 3,
+          "too_large_126_heavy_atoms": 3,
+          "too_large_107_heavy_atoms": 2,
+          "too_large_104_heavy_atoms": 2,
+          "too_large_127_heavy_atoms": 2,
+          "too_large_131_heavy_atoms": 2,
+          "too_large_138_heavy_atoms": 2,
+          "too_large_134_heavy_atoms": 2,
+          "too_large_133_heavy_atoms": 2,
+          "too_large_110_heavy_atoms": 2,
+          "too_large_120_heavy_atoms": 1,
+          "too_large_111_heavy_atoms": 1,
+          "too_large_116_heavy_atoms": 1,
+          "too_large_102_heavy_atoms": 1,
+          "too_large_125_heavy_atoms": 1,
+          "too_large_115_heavy_atoms": 1,
+          "too_large_109_heavy_atoms": 1,
+          "too_large_119_heavy_atoms": 1,
+          "too_large_174_heavy_atoms": 1,
+          "too_large_129_heavy_atoms": 1,
+          "too_large_161_heavy_atoms": 1,
+          "too_large_185_heavy_atoms": 1,
+          "too_large_154_heavy_atoms": 1,
+          "too_large_122_heavy_atoms": 1,
+          "too_large_114_heavy_atoms": 1,
+          "too_large_197_heavy_atoms": 1,
+          "too_large_140_heavy_atoms": 1,
+          "too_large_113_heavy_atoms": 1
+        },
+        "n_unique_raw_smiles_strings": 818,
+        "n_unique_standardized_molecules": 756,
+        "note": "Removals here are curation decisions, not duplicates. min_heavy_atoms strips the smallest molecules from the endpoint."
+      },
+      "repeats": {
+        "n_molecules_unique": 756,
+        "n_repeated_record_groups": 9,
+        "n_surplus_records_removed_by_dedup": 10,
+        "groups_by_classification": {
+          "exact_duplicate_row": 9
+        },
+        "n_groups_same_entity": 9,
+        "n_groups_excluded_not_same_entity": 0,
+        "n_groups_same_entity_with_conflict": 9,
+        "n_groups_same_entity_identical_values": 0,
+        "n_groups_exceeding_pipeline_threshold": 2
+      },
+      "noise_estimate": {
+        "identifiable": false,
+        "criteria": {
+          "min_same_entity_groups": 20,
+          "observed_same_entity_groups": 9,
+          "min_groups_with_differing_values": 5,
+          "observed_groups_with_differing_values": 9
+        },
+        "reason": "only 9 same-entity repeat groups, 9 of them with differing values. Too few to estimate a measurement standard deviation. The noise floor is NOT identifiable from this file."
+      }
+    },
+    {
+      "dataset": "HepClear",
+      "status": "OK",
+      "provenance": {
+        "raw_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\raw\\HepClear.csv",
+        "raw_sha256": "a24df6658fe5896e47e9685c8e85a511a7374444c809e507ddaa793c172afa90",
+        "n_raw_rows": 881,
+        "raw_columns": [
+          "SMILES",
+          "Y",
+          "Unnamed: 2"
+        ]
+      },
+      "provenance_available": {
+        "non_smiles_non_y_columns": [
+          "Unnamed: 2"
+        ],
+        "recognised_provenance_columns": [],
+        "can_link_repeats_to_experiments": false,
+        "note": "No column identifies a publication, assay, protocol or replicate count, so repeated records cannot be attributed to independent experiments. Every repeat below is of UNKNOWN provenance."
+      },
+      "value_precision": {
+        "decimal_places_min": 1,
+        "decimal_places_modal": 9,
+        "decimal_places_max": 9,
+        "rounding_step": 1e-09,
+        "rounding_sd_contribution": 2.8867513459481294e-10,
+        "n_y_non_numeric": 0
+      },
+      "standardization": {
+        "n_kept": 879,
+        "n_removed": 2,
+        "removal_reasons": {
+          "disallowed_elements_['B']": 2
+        },
+        "n_unique_raw_smiles_strings": 775,
+        "n_unique_standardized_molecules": 773,
+        "note": "Removals here are curation decisions, not duplicates. min_heavy_atoms strips the smallest molecules from the endpoint."
+      },
+      "repeats": {
+        "n_molecules_unique": 773,
+        "n_repeated_record_groups": 106,
+        "n_surplus_records_removed_by_dedup": 106,
+        "groups_by_classification": {
+          "exact_duplicate_row": 106
+        },
+        "n_groups_same_entity": 106,
+        "n_groups_excluded_not_same_entity": 0,
+        "n_groups_same_entity_with_conflict": 106,
+        "n_groups_same_entity_identical_values": 0,
+        "n_groups_exceeding_pipeline_threshold": 36
+      },
+      "noise_estimate": {
+        "identifiable": true,
+        "criteria": {
+          "min_same_entity_groups": 20,
+          "observed_same_entity_groups": 106,
+          "min_groups_with_differing_values": 5,
+          "observed_groups_with_differing_values": 106
+        },
+        "sigma_lower_bound_all_same_entity_groups": {
+          "n_groups_used": 106,
+          "n_records_used": 212,
+          "degrees_of_freedom": 106,
+          "sigma_pooled": 0.3684041481212749,
+          "delta_noise_floor_sqrt2_sigma": 0.5210021427076136,
+          "n_two_record_groups": 106,
+          "abs_diff_median": 0.349548,
+          "abs_diff_sd": 0.31648248046327043,
+          "abs_diff_q25": 0.1690925,
+          "abs_diff_q75": 0.59998,
+          "abs_diff_q90": 0.8985295,
+          "abs_diff_q95": 1.0296647499999998,
+          "abs_diff_max": 1.380152,
+          "sigma_robust_from_median_abs_diff": 0.3664459023724171
+        },
+        "sigma_upper_bound_conflicting_groups_only": {
+          "n_groups_used": 106,
+          "n_records_used": 212,
+          "degrees_of_freedom": 106,
+          "sigma_pooled": 0.3684041481212749,
+          "delta_noise_floor_sqrt2_sigma": 0.5210021427076136,
+          "n_two_record_groups": 106,
+          "abs_diff_median": 0.349548,
+          "abs_diff_sd": 0.31648248046327043,
+          "abs_diff_q25": 0.1690925,
+          "abs_diff_q75": 0.59998,
+          "abs_diff_q90": 0.8985295,
+          "abs_diff_q95": 1.0296647499999998,
+          "abs_diff_max": 1.380152,
+          "sigma_robust_from_median_abs_diff": 0.3664459023724171
+        },
+        "interpretation": "The lower bound includes groups whose values are identical, which may be one measurement recorded twice; including them pulls sigma down. The upper bound uses only groups that actually disagree, which excludes genuine zero-error replicates and pulls sigma up. The true measurement sigma lies between them, assuming these repeats are independent experiments -- which the source file gives no way to confirm."
+      }
+    },
+    {
+      "dataset": "MicroClear",
+      "status": "OK",
+      "provenance": {
+        "raw_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\raw\\MicroClear.csv",
+        "raw_sha256": "6edb89136f87d3d6cef54045a611e9054c57414771c3719ce233b2ea3b9f5bb2",
+        "n_raw_rows": 731,
+        "raw_columns": [
+          "SMILES",
+          "Y",
+          "Unnamed: 2"
+        ]
+      },
+      "provenance_available": {
+        "non_smiles_non_y_columns": [
+          "Unnamed: 2"
+        ],
+        "recognised_provenance_columns": [],
+        "can_link_repeats_to_experiments": false,
+        "note": "No column identifies a publication, assay, protocol or replicate count, so repeated records cannot be attributed to independent experiments. Every repeat below is of UNKNOWN provenance."
+      },
+      "value_precision": {
+        "decimal_places_min": 1,
+        "decimal_places_modal": 9,
+        "decimal_places_max": 9,
+        "rounding_step": 1e-09,
+        "rounding_sd_contribution": 2.8867513459481294e-10,
+        "n_y_non_numeric": 0
+      },
+      "standardization": {
+        "n_kept": 727,
+        "n_removed": 4,
+        "removal_reasons": {
+          "disallowed_elements_['B']": 4
+        },
+        "n_unique_raw_smiles_strings": 731,
+        "n_unique_standardized_molecules": 727,
+        "note": "Removals here are curation decisions, not duplicates. min_heavy_atoms strips the smallest molecules from the endpoint."
+      },
+      "repeats": {
+        "n_molecules_unique": 727,
+        "n_repeated_record_groups": 0,
+        "n_surplus_records_removed_by_dedup": 0,
+        "groups_by_classification": {}
+      },
+      "noise_estimate": {
+        "identifiable": false,
+        "reason": "no molecule appears more than once after standardization"
+      }
+    },
+    {
+      "dataset": "RenClear",
+      "status": "OK",
+      "provenance": {
+        "raw_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\raw\\RenClear.csv",
+        "raw_sha256": "25d93f02985cd33362574b73f2939e4df0cf0225a92dec77a7338eb3476b7dc2",
+        "n_raw_rows": 636,
+        "raw_columns": [
+          "SMILES",
+          "Y",
+          "Unnamed: 2"
+        ]
+      },
+      "provenance_available": {
+        "non_smiles_non_y_columns": [
+          "Unnamed: 2"
+        ],
+        "recognised_provenance_columns": [],
+        "can_link_repeats_to_experiments": false,
+        "note": "No column identifies a publication, assay, protocol or replicate count, so repeated records cannot be attributed to independent experiments. Every repeat below is of UNKNOWN provenance."
+      },
+      "value_precision": {
+        "decimal_places_min": 1,
+        "decimal_places_modal": 3,
+        "decimal_places_max": 3,
+        "rounding_step": 0.001,
+        "rounding_sd_contribution": 0.0002886751345948129,
+        "n_y_non_numeric": 0
+      },
+      "standardization": {
+        "n_kept": 628,
+        "n_removed": 8,
+        "removal_reasons": {
+          "disallowed_elements_['Gd']": 2,
+          "too_large_132_heavy_atoms": 1,
+          "too_large_101_heavy_atoms": 1,
+          "too_large_115_heavy_atoms": 1,
+          "too_large_123_heavy_atoms": 1,
+          "too_large_121_heavy_atoms": 1,
+          "too_large_128_heavy_atoms": 1
+        },
+        "n_unique_raw_smiles_strings": 636,
+        "n_unique_standardized_molecules": 628,
+        "note": "Removals here are curation decisions, not duplicates. min_heavy_atoms strips the smallest molecules from the endpoint."
+      },
+      "repeats": {
+        "n_molecules_unique": 628,
+        "n_repeated_record_groups": 0,
+        "n_surplus_records_removed_by_dedup": 0,
+        "groups_by_classification": {}
+      },
+      "noise_estimate": {
+        "identifiable": false,
+        "reason": "no molecule appears more than once after standardization"
+      }
+    },
+    {
+      "dataset": "Sol",
+      "status": "OK",
+      "provenance": {
+        "raw_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\raw\\Sol.csv",
+        "raw_sha256": "2ba8c9344424377c26246a57a69f347794df82cd7086fea8d1346577256da61d",
+        "n_raw_rows": 1128,
+        "raw_columns": [
+          "SMILES",
+          "Y"
+        ]
+      },
+      "provenance_available": {
+        "non_smiles_non_y_columns": [],
+        "recognised_provenance_columns": [],
+        "can_link_repeats_to_experiments": false,
+        "note": "No column identifies a publication, assay, protocol or replicate count, so repeated records cannot be attributed to independent experiments. Every repeat below is of UNKNOWN provenance."
+      },
+      "value_precision": {
+        "decimal_places_min": 1,
+        "decimal_places_modal": 2,
+        "decimal_places_max": 3,
+        "rounding_step": 0.01,
+        "rounding_sd_contribution": 0.002886751345948129,
+        "n_y_non_numeric": 0
+      },
+      "standardization": {
+        "n_kept": 1121,
+        "n_removed": 7,
+        "removal_reasons": {
+          "too_small_2_heavy_atoms": 6,
+          "too_small_1_heavy_atoms": 1
+        },
+        "n_unique_raw_smiles_strings": 1123,
+        "n_unique_standardized_molecules": 1110,
+        "note": "Removals here are curation decisions, not duplicates. min_heavy_atoms strips the smallest molecules from the endpoint."
+      },
+      "repeats": {
+        "n_molecules_unique": 1110,
+        "n_repeated_record_groups": 11,
+        "n_surplus_records_removed_by_dedup": 11,
+        "groups_by_classification": {
+          "notation_only": 6,
+          "exact_duplicate_row": 5
+        },
+        "n_groups_same_entity": 11,
+        "n_groups_excluded_not_same_entity": 0,
+        "n_groups_same_entity_with_conflict": 6,
+        "n_groups_same_entity_identical_values": 5,
+        "n_groups_exceeding_pipeline_threshold": 1
+      },
+      "noise_estimate": {
+        "identifiable": false,
+        "criteria": {
+          "min_same_entity_groups": 20,
+          "observed_same_entity_groups": 11,
+          "min_groups_with_differing_values": 5,
+          "observed_groups_with_differing_values": 6
+        },
+        "reason": "only 11 same-entity repeat groups, 6 of them with differing values. Too few to estimate a measurement standard deviation. The noise floor is NOT identifiable from this file."
+      }
+    },
+    {
+      "dataset": "VDss",
+      "status": "OK",
+      "provenance": {
+        "raw_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\raw\\VDss.csv",
+        "raw_sha256": "2dd492f9f2765f8837764ae2d9c8c2b624160a4233bed872bf51167726b1f538",
+        "n_raw_rows": 1130,
+        "raw_columns": [
+          "SMILES",
+          "Y"
+        ]
+      },
+      "provenance_available": {
+        "non_smiles_non_y_columns": [],
+        "recognised_provenance_columns": [],
+        "can_link_repeats_to_experiments": false,
+        "note": "No column identifies a publication, assay, protocol or replicate count, so repeated records cannot be attributed to independent experiments. Every repeat below is of UNKNOWN provenance."
+      },
+      "value_precision": {
+        "decimal_places_min": 1,
+        "decimal_places_modal": 9,
+        "decimal_places_max": 9,
+        "rounding_step": 1e-09,
+        "rounding_sd_contribution": 2.8867513459481294e-10,
+        "n_y_non_numeric": 0
+      },
+      "standardization": {
+        "n_kept": 1107,
+        "n_removed": 23,
+        "removal_reasons": {
+          "disallowed_elements_['B']": 4,
+          "too_large_132_heavy_atoms": 3,
+          "too_large_102_heavy_atoms": 2,
+          "too_large_133_heavy_atoms": 2,
+          "too_large_128_heavy_atoms": 2,
+          "too_large_117_heavy_atoms": 1,
+          "too_large_101_heavy_atoms": 1,
+          "disallowed_elements_['Si']": 1,
+          "too_large_111_heavy_atoms": 1,
+          "too_large_155_heavy_atoms": 1,
+          "too_large_114_heavy_atoms": 1,
+          "too_large_105_heavy_atoms": 1,
+          "too_large_121_heavy_atoms": 1,
+          "too_large_108_heavy_atoms": 1,
+          "too_large_115_heavy_atoms": 1
+        },
+        "n_unique_raw_smiles_strings": 1111,
+        "n_unique_standardized_molecules": 1088,
+        "note": "Removals here are curation decisions, not duplicates. min_heavy_atoms strips the smallest molecules from the endpoint."
+      },
+      "repeats": {
+        "n_molecules_unique": 1088,
+        "n_repeated_record_groups": 19,
+        "n_surplus_records_removed_by_dedup": 19,
+        "groups_by_classification": {
+          "exact_duplicate_row": 19
+        },
+        "n_groups_same_entity": 19,
+        "n_groups_excluded_not_same_entity": 0,
+        "n_groups_same_entity_with_conflict": 17,
+        "n_groups_same_entity_identical_values": 2,
+        "n_groups_exceeding_pipeline_threshold": 0
+      },
+      "noise_estimate": {
+        "identifiable": false,
+        "criteria": {
+          "min_same_entity_groups": 20,
+          "observed_same_entity_groups": 19,
+          "min_groups_with_differing_values": 5,
+          "observed_groups_with_differing_values": 17
+        },
+        "reason": "only 19 same-entity repeat groups, 17 of them with differing values. Too few to estimate a measurement standard deviation. The noise floor is NOT identifiable from this file."
+      }
+    }
+  ]
+}

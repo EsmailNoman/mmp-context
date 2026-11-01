@@ -1,0 +1,97 @@
+{
+  "molecule_leakage": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "name": "molecule_overlap_train\u2229val",
+        "ok": true,
+        "message": "OK"
+      },
+      {
+        "name": "molecule_overlap_train\u2229test",
+        "ok": true,
+        "message": "OK"
+      },
+      {
+        "name": "molecule_overlap_val\u2229test",
+        "ok": true,
+        "message": "OK"
+      }
+    ]
+  },
+  "pair_leakage_train_test": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "name": "exact_pair_overlap",
+        "ok": true,
+        "message": "OK"
+      },
+      {
+        "name": "reverse_pair_overlap",
+        "ok": true,
+        "message": "OK"
+      }
+    ]
+  },
+  "pair_leakage_train_val": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "name": "exact_pair_overlap",
+        "ok": true,
+        "message": "OK"
+      },
+      {
+        "name": "reverse_pair_overlap",
+        "ok": true,
+        "message": "OK"
+      }
+    ]
+  },
+  "molecule_identity": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "name": "split_references_valid_mol_ids",
+        "ok": true,
+        "message": "OK"
+      },
+      {
+        "name": "all_molecules_in_split",
+        "ok": true,
+        "message": "OK"
+      }
+    ]
+  },
+  "partition_sizes": {
+    "train": {
+      "n": 724,
+      "frac": 0.801
+    },
+    "val": {
+      "n": 90,
+      "frac": 0.1
+    },
+    "test": {
+      "n": 90,
+      "frac": 0.1
+    },
+    "total": 904
+  },
+  "mmp_counts": {
+    "train": 852,
+    "val": 14,
+    "test": 22
+  },
+  "all_passed": true,
+  "split_name": "random_Caco2_seed45"
+}

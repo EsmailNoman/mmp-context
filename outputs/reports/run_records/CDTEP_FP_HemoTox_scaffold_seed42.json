@@ -1,0 +1,52 @@
+{
+  "experiment": "CDTEP_FP",
+  "model": {
+    "model": "CDTEP_FP",
+    "representation": "fingerprint",
+    "mol_fp_bits": 2048,
+    "transform_fp_bits": 1024,
+    "context_fp_bits": 1024,
+    "hidden_dims": [
+      256,
+      128,
+      64
+    ],
+    "dropout": 0.1,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "batch_size": 64,
+    "max_epochs": 200,
+    "patience": 50,
+    "seed": 42,
+    "input_dim": 7168
+  },
+  "dataset": "HemoTox",
+  "split_type": "scaffold",
+  "seed": 42,
+  "metrics": {
+    "test_rmse": 0.427915,
+    "test_mae": 0.30571,
+    "test_r2": -0.359693,
+    "test_pearson_r": -0.346647,
+    "test_pearson_p": 0.205591,
+    "test_spearman_r": -0.202178,
+    "test_spearman_p": 0.469916,
+    "test_n_total": 15,
+    "test_n_valid": 15,
+    "test_n_nan": 0,
+    "test_coverage": 1.0
+  },
+  "hardware": {
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python_version": "3.10.21 | packaged by Anaconda, Inc. | (main, Aug 27 2026, 14:35:39) [MSC v.1942 64 bit (AMD64)]",
+    "numpy_version": "1.26.4",
+    "torch_version": "2.6.0+cu124",
+    "cuda_available": "True",
+    "cuda_version": "12.4",
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_count": "1",
+    "rdkit_version": "2026.03.1"
+  },
+  "timestamp": "2026-10-19T11:26:54.699687",
+  "git_commit": "unavailable"
+}

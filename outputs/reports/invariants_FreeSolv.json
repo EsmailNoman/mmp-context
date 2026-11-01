@@ -1,0 +1,18 @@
+{
+  "model": "CDTEP_FP",
+  "dataset": "FreeSolv",
+  "invariant_1_self_pairs": {
+    "equation": "f(x,x) = 0",
+    "expected": 0.0,
+    "n_tested": 15,
+    "mae": 1.274453,
+    "rmse": 1.380698
+  },
+  "invariant_2_antisymmetry": {
+    "equation": "f(x,y) = -f(y,x)",
+    "expected_correlation": 1.0,
+    "n_tested": 15,
+    "mae": 1.072834,
+    "correlation": -0.1037
+  }
+}

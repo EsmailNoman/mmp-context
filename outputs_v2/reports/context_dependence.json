@@ -1,0 +1,1335 @@
+{
+  "script": "15_measure_context_dependence.py",
+  "parameters": {
+    "min_group": 5,
+    "sensitivity_groups": [
+      3,
+      5,
+      10
+    ],
+    "n_permutations": 200,
+    "seed": 42,
+    "interim_dir": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\interim",
+    "duplicate_fragmentation_policies": {
+      "one_frag": "one row per unordered pair; largest context wins, ties broken on transform_id (PRIMARY)",
+      "all_frag": "every fragmentation kept, as scripts 05 and 07 do"
+    }
+  },
+  "interpretation": {
+    "icc1": "share of dY variance explained by transformation identity",
+    "one_minus_icc1": "share attributable to CONTEXT PLUS MEASUREMENT NOISE",
+    "caveat": "This is an upper bound on context-dependence. dY is a difference of two measurements, so its noise variance is at least 2*sigma_Y^2 even for a perfectly constant transformation effect. Run the duplicate-measurement analysis (P0.2) to estimate sigma_Y before converting this bound into a claim.",
+    "replication": "Each (transformation, context) cell holds at most one pair, so context effect and noise cannot be separated within this dataset by any amount of reanalysis.",
+    "null": "eta2 is inflated when groups are small. Compare it to null_eta2_mean; only the excess is evidence."
+  },
+  "results": [
+    {
+      "dataset": "Caco2",
+      "status": "OK",
+      "provenance": {
+        "dataset": "Caco2",
+        "mmp_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\interim\\Caco2_mmps.csv",
+        "mmp_sha256": "0438aba8a1d886eb9e1ff1a26354af73d261547ac11933a58a7dba1dca0d295a",
+        "mmp_bytes": 467707,
+        "processed_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\processed\\Caco2.csv",
+        "processed_sha256": "457111cb6db448af4f9c6d674be5fb638642902c2381672247e1272e843967ab",
+        "n_molecules": 904,
+        "property_min": -7.7600002,
+        "property_max": -3.51,
+        "property_mean": -5.242583421460177,
+        "property_std": 0.7765621535863203
+      },
+      "counts_raw": {
+        "rows_all_directions": 1418,
+        "rows_forward": 709,
+        "delta_non_numeric_dropped": 0,
+        "unique_pairs": 446,
+        "unique_transformations": 610,
+        "unique_contexts": 272,
+        "unique_molecules_in_pairs": 350,
+        "rows_per_pair_mean": 1.5896860986547086,
+        "rows_per_pair_max": 6,
+        "pairs_with_multiple_fragmentations": 175
+      },
+      "policies": {
+        "one_frag": {
+          "n_rows": 446,
+          "n_unique_pairs": 446,
+          "n_transformations": 367,
+          "n_distinct_contexts": 188,
+          "transformations_with_1_pair": 320,
+          "sd_all_pairs": 0.4415641730695126,
+          "min_group_results": {
+            "3": {
+              "k_transformations": 13,
+              "n_pairs_used": 58,
+              "sd_overall": 0.24718661539562148,
+              "sd_within_pooled": 0.24688559789723163,
+              "sd_between_means": 0.11894215589027837,
+              "ms_between": 0.06165893926200299,
+              "ms_within": 0.06095249844907354,
+              "eta2": 0.2124479464883173,
+              "icc1": 0.0026674860053371337,
+              "n0_effective_group_size": 4.333333333333333,
+              "variance_ratio_within_over_overall": 0.9987822257369879,
+              "n_transformations_retained": 13,
+              "n_pairs_retained": 58,
+              "pct_pairs_retained": 13.004484304932735,
+              "n_distinct_contexts_retained": 50,
+              "mean_contexts_per_transformation": 4.461538461538462,
+              "status": "OK"
+            },
+            "5": {
+              "k_transformations": 2,
+              "n_pairs_used": 21,
+              "sd_overall": 0.21919174190355414,
+              "sd_within_pooled": 0.2016467414417977,
+              "sd_between_means": 0.13407946010000615,
+              "ms_between": 0.18833363602647674,
+              "ms_within": 0.04066140833409521,
+              "eta2": 0.19599704311612326,
+              "icc1": 0.25742615593879836,
+              "n0_effective_group_size": 10.476190476190476,
+              "variance_ratio_within_over_overall": 0.9199559239349612,
+              "n_transformations_retained": 2,
+              "n_pairs_retained": 21,
+              "pct_pairs_retained": 4.708520179372197,
+              "n_distinct_contexts_retained": 21,
+              "mean_contexts_per_transformation": 10.5,
+              "n_permutations": 200,
+              "null_eta2_mean": 0.044099943458124215,
+              "null_eta2_p95": 0.177440867589842,
+              "null_icc1_mean": -0.018697766519861263,
+              "eta2_excess_over_null": 0.15189709965799905,
+              "p_value_permutation": 0.03980099502487562,
+              "status": "OK"
+            },
+            "10": {
+              "k_transformations": 2,
+              "n_pairs_used": 21,
+              "sd_overall": 0.21919174190355414,
+              "sd_within_pooled": 0.2016467414417977,
+              "sd_between_means": 0.13407946010000615,
+              "ms_between": 0.18833363602647674,
+              "ms_within": 0.04066140833409521,
+              "eta2": 0.19599704311612326,
+              "icc1": 0.25742615593879836,
+              "n0_effective_group_size": 10.476190476190476,
+              "variance_ratio_within_over_overall": 0.9199559239349612,
+              "n_transformations_retained": 2,
+              "n_pairs_retained": 21,
+              "pct_pairs_retained": 4.708520179372197,
+              "n_distinct_contexts_retained": 21,
+              "mean_contexts_per_transformation": 10.5,
+              "status": "OK"
+            }
+          }
+        },
+        "all_frag": {
+          "n_rows": 709,
+          "n_unique_pairs": 446,
+          "n_transformations": 610,
+          "n_distinct_contexts": 272,
+          "transformations_with_1_pair": 551,
+          "sd_all_pairs": 0.46333612757383535,
+          "min_group_results": {
+            "3": {
+              "k_transformations": 18,
+              "n_pairs_used": 76,
+              "sd_overall": 0.23969975386662667,
+              "sd_within_pooled": 0.244272942359029,
+              "sd_between_means": 0.1075428772002894,
+              "ms_between": 0.049904718758372324,
+              "ms_within": 0.0596692703687375,
+              "eta2": 0.1968765971127435,
+              "icc1": -0.04106552376136999,
+              "n0_effective_group_size": 4.148606811145511,
+              "variance_ratio_within_over_overall": 1.0190788201432486,
+              "n_transformations_retained": 18,
+              "n_pairs_retained": 76,
+              "pct_pairs_retained": 10.719322990126939,
+              "n_distinct_contexts_retained": 56,
+              "mean_contexts_per_transformation": 4.222222222222222,
+              "status": "OK"
+            },
+            "5": {
+              "k_transformations": 3,
+              "n_pairs_used": 26,
+              "sd_overall": 0.21813183599251657,
+              "sd_within_pooled": 0.20751109201287124,
+              "sd_between_means": 0.10021425061929415,
+              "ms_between": 0.0995689103720224,
+              "ms_within": 0.04306085330837431,
+              "eta2": 0.16740777793386288,
+              "icc1": 0.13695994797511035,
+              "n0_effective_group_size": 8.26923076923077,
+              "variance_ratio_within_over_overall": 0.9513104360428631,
+              "n_transformations_retained": 3,
+              "n_pairs_retained": 26,
+              "pct_pairs_retained": 3.6671368124118477,
+              "n_distinct_contexts_retained": 22,
+              "mean_contexts_per_transformation": 8.666666666666666,
+              "n_permutations": 200,
+              "null_eta2_mean": 0.07811029141093559,
+              "null_eta2_p95": 0.23498658153013247,
+              "null_icc1_mean": -0.007714192493529166,
+              "eta2_excess_over_null": 0.0892974865229273,
+              "p_value_permutation": 0.13432835820895522,
+              "status": "OK"
+            },
+            "10": {
+              "k_transformations": 2,
+              "n_pairs_used": 21,
+              "sd_overall": 0.21919174190355414,
+              "sd_within_pooled": 0.2016467414417977,
+              "sd_between_means": 0.13407946010000613,
+              "ms_between": 0.18833363602647663,
+              "ms_within": 0.04066140833409521,
+              "eta2": 0.19599704311612315,
+              "icc1": 0.25742615593879814,
+              "n0_effective_group_size": 10.476190476190476,
+              "variance_ratio_within_over_overall": 0.9199559239349612,
+              "n_transformations_retained": 2,
+              "n_pairs_retained": 21,
+              "pct_pairs_retained": 2.9619181946403383,
+              "n_distinct_contexts_retained": 21,
+              "mean_contexts_per_transformation": 10.5,
+              "status": "OK"
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "FreeSolv",
+      "status": "OK",
+      "provenance": {
+        "dataset": "FreeSolv",
+        "mmp_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\interim\\FreeSolv_mmps.csv",
+        "mmp_sha256": "43fc2de7c470b550c2e0ec04cdbc90b9379aaba32c0a7efb43b3a7dd2dacff40",
+        "mmp_bytes": 269575,
+        "processed_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\processed\\FreeSolv.csv",
+        "processed_sha256": "53b154a60602ef0c33519ac6d85b1a4abc15be88dd03cd3360aaa97681f08124",
+        "n_molecules": 628,
+        "property_min": -25.47,
+        "property_max": 3.43,
+        "property_mean": -3.847563694267515,
+        "property_std": 3.852745157821885
+      },
+      "counts_raw": {
+        "rows_all_directions": 1910,
+        "rows_forward": 955,
+        "delta_non_numeric_dropped": 0,
+        "unique_pairs": 848,
+        "unique_transformations": 329,
+        "unique_contexts": 150,
+        "unique_molecules_in_pairs": 254,
+        "rows_per_pair_mean": 1.1261792452830188,
+        "rows_per_pair_max": 4,
+        "pairs_with_multiple_fragmentations": 99
+      },
+      "policies": {
+        "one_frag": {
+          "n_rows": 848,
+          "n_unique_pairs": 848,
+          "n_transformations": 288,
+          "n_distinct_contexts": 141,
+          "transformations_with_1_pair": 148,
+          "sd_all_pairs": 2.8558088331054714,
+          "min_group_results": {
+            "3": {
+              "k_transformations": 101,
+              "n_pairs_used": 622,
+              "sd_overall": 2.8117100863946045,
+              "sd_within_pooled": 0.8948779255520947,
+              "sd_between_means": 2.8351142112132854,
+              "ms_between": 44.9222796441383,
+              "ms_within": 0.8008065016404203,
+              "eta2": 0.9150168869378186,
+              "icc1": 0.900398827587128,
+              "n0_effective_group_size": 6.094694533762058,
+              "variance_ratio_within_over_overall": 0.3182682062002976,
+              "n_transformations_retained": 101,
+              "n_pairs_retained": 622,
+              "pct_pairs_retained": 73.34905660377359,
+              "n_distinct_contexts_retained": 133,
+              "mean_contexts_per_transformation": 6.158415841584159,
+              "status": "OK"
+            },
+            "5": {
+              "k_transformations": 41,
+              "n_pairs_used": 418,
+              "sd_overall": 2.6188775167965157,
+              "sd_within_pooled": 0.9487783396614653,
+              "sd_between_means": 2.3917520566977877,
+              "ms_between": 63.01586556134883,
+              "ms_within": 0.9001803378107668,
+              "eta2": 0.8813399728410146,
+              "icc1": 0.8731339763035533,
+              "n0_effective_group_size": 10.026196172248804,
+              "variance_ratio_within_over_overall": 0.3622843502899049,
+              "n_transformations_retained": 41,
+              "n_pairs_retained": 418,
+              "pct_pairs_retained": 49.29245283018868,
+              "n_distinct_contexts_retained": 128,
+              "mean_contexts_per_transformation": 10.195121951219512,
+              "n_permutations": 200,
+              "null_eta2_mean": 0.09289269305548807,
+              "null_eta2_p95": 0.12897074647002332,
+              "null_icc1_mean": -0.0035079186910410543,
+              "eta2_excess_over_null": 0.7884472797855265,
+              "p_value_permutation": 0.004975124378109453,
+              "status": "OK"
+            },
+            "10": {
+              "k_transformations": 11,
+              "n_pairs_used": 224,
+              "sd_overall": 2.6898338543332674,
+              "sd_within_pooled": 1.017861428344882,
+              "sd_between_means": 2.558060499329856,
+              "ms_between": 139.2774052556055,
+              "ms_within": 1.036041887312283,
+              "eta2": 0.8632267571324405,
+              "icc1": 0.8707082493575733,
+              "n0_effective_group_size": 19.81339285714286,
+              "variance_ratio_within_over_overall": 0.3784105203022588,
+              "n_transformations_retained": 11,
+              "n_pairs_retained": 224,
+              "pct_pairs_retained": 26.41509433962264,
+              "n_distinct_contexts_retained": 119,
+              "mean_contexts_per_transformation": 20.363636363636363,
+              "status": "OK"
+            }
+          }
+        },
+        "all_frag": {
+          "n_rows": 955,
+          "n_unique_pairs": 848,
+          "n_transformations": 329,
+          "n_distinct_contexts": 150,
+          "transformations_with_1_pair": 164,
+          "sd_all_pairs": 2.866358665846483,
+          "min_group_results": {
+            "3": {
+              "k_transformations": 118,
+              "n_pairs_used": 697,
+              "sd_overall": 2.8307078263978522,
+              "sd_within_pooled": 0.8576593600906397,
+              "sd_between_means": 2.8734734628075302,
+              "ms_between": 44.02634663310802,
+              "ms_within": 0.7355795779510856,
+              "eta2": 0.923632443280621,
+              "icc1": 0.9095910823011266,
+              "n0_effective_group_size": 5.849660940048314,
+              "variance_ratio_within_over_overall": 0.30298406359445196,
+              "n_transformations_retained": 118,
+              "n_pairs_retained": 697,
+              "pct_pairs_retained": 72.98429319371728,
+              "n_distinct_contexts_retained": 140,
+              "mean_contexts_per_transformation": 5.906779661016949,
+              "status": "OK"
+            },
+            "5": {
+              "k_transformations": 44,
+              "n_pairs_used": 449,
+              "sd_overall": 2.6366610515113225,
+              "sd_within_pooled": 0.9213820366882115,
+              "sd_between_means": 2.446606214774067,
+              "ms_between": 64.43407081276973,
+              "ms_within": 0.8489448575317168,
+              "eta2": 0.8896053864819975,
+              "icc1": 0.8818880284693389,
+              "n0_effective_group_size": 10.0312839902626,
+              "variance_ratio_within_over_overall": 0.34945031564071516,
+              "n_transformations_retained": 44,
+              "n_pairs_retained": 449,
+              "pct_pairs_retained": 47.01570680628272,
+              "n_distinct_contexts_retained": 135,
+              "mean_contexts_per_transformation": 10.204545454545455,
+              "n_permutations": 200,
+              "null_eta2_mean": 0.09505603038217371,
+              "null_eta2_p95": 0.1231077501601372,
+              "null_icc1_mean": -0.0010798142601130664,
+              "eta2_excess_over_null": 0.7945493560998238,
+              "p_value_permutation": 0.004975124378109453,
+              "status": "OK"
+            },
+            "10": {
+              "k_transformations": 11,
+              "n_pairs_used": 232,
+              "sd_overall": 2.6710614168157667,
+              "sd_within_pooled": 0.9993059255427981,
+              "sd_between_means": 2.5580558874731114,
+              "ms_between": 142.73921347905144,
+              "ms_within": 0.9986123328249482,
+              "eta2": 0.8660910912301004,
+              "icc1": 0.8742384305746458,
+              "n0_effective_group_size": 20.41810344827586,
+              "variance_ratio_within_over_overall": 0.37412315540617314,
+              "n_transformations_retained": 11,
+              "n_pairs_retained": 232,
+              "pct_pairs_retained": 24.293193717277486,
+              "n_distinct_contexts_retained": 125,
+              "mean_contexts_per_transformation": 21.09090909090909,
+              "status": "OK"
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "FUBrain",
+      "status": "OK",
+      "provenance": {
+        "dataset": "FUBrain",
+        "mmp_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\interim\\FUBrain_mmps.csv",
+        "mmp_sha256": "7c1e6a2c2a4857cd7a1cad2fe2db09db83df8897c5008aff6266059ddd937d8b",
+        "mmp_bytes": 41212,
+        "processed_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\processed\\FUBrain.csv",
+        "processed_sha256": "869cbc604d58e46ba01e2aeb6cc47303df1eabe61747d51886ff1ae2ccd89320",
+        "n_molecules": 253,
+        "property_min": -3.31202538,
+        "property_max": 0.0,
+        "property_mean": -1.2721393480434784,
+        "property_std": 0.7914386414185592
+      },
+      "counts_raw": {
+        "rows_all_directions": 148,
+        "rows_forward": 74,
+        "delta_non_numeric_dropped": 0,
+        "unique_pairs": 53,
+        "unique_transformations": 65,
+        "unique_contexts": 49,
+        "unique_molecules_in_pairs": 66,
+        "rows_per_pair_mean": 1.3962264150943395,
+        "rows_per_pair_max": 5,
+        "pairs_with_multiple_fragmentations": 13
+      },
+      "policies": {
+        "one_frag": {
+          "n_rows": 53,
+          "n_unique_pairs": 53,
+          "n_transformations": 46,
+          "n_distinct_contexts": 32,
+          "transformations_with_1_pair": 40,
+          "sd_all_pairs": 0.5920201083369162,
+          "min_group_results": {
+            "3": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 3 pairs",
+              "n_transformations_retained": 1,
+              "n_pairs_retained": 3
+            },
+            "5": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 5 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            },
+            "10": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 10 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            }
+          }
+        },
+        "all_frag": {
+          "n_rows": 74,
+          "n_unique_pairs": 53,
+          "n_transformations": 65,
+          "n_distinct_contexts": 49,
+          "transformations_with_1_pair": 57,
+          "sd_all_pairs": 0.6546308321281356,
+          "min_group_results": {
+            "3": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 3 pairs",
+              "n_transformations_retained": 1,
+              "n_pairs_retained": 3
+            },
+            "5": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 5 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            },
+            "10": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 10 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "HalfLife",
+      "status": "OK",
+      "provenance": {
+        "dataset": "HalfLife",
+        "mmp_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\interim\\HalfLife_mmps.csv",
+        "mmp_sha256": "0367cb62adc882138e470d2a53a8595add97cf6cb6cf73a4b675c9143b2b30da",
+        "mmp_bytes": 141418,
+        "processed_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\processed\\HalfLife.csv",
+        "processed_sha256": "388ac52ea114328f489ab6d72ae953bf6e6e54edb14a550ca56f7420673d4522",
+        "n_molecules": 1274,
+        "property_min": -1.698970004,
+        "property_max": 3.128399269,
+        "property_mean": 0.6706517919929356,
+        "property_std": 0.6246174279799571
+      },
+      "counts_raw": {
+        "rows_all_directions": 464,
+        "rows_forward": 232,
+        "delta_non_numeric_dropped": 0,
+        "unique_pairs": 151,
+        "unique_transformations": 218,
+        "unique_contexts": 156,
+        "unique_molecules_in_pairs": 203,
+        "rows_per_pair_mean": 1.5364238410596027,
+        "rows_per_pair_max": 5,
+        "pairs_with_multiple_fragmentations": 54
+      },
+      "policies": {
+        "one_frag": {
+          "n_rows": 151,
+          "n_unique_pairs": 151,
+          "n_transformations": 139,
+          "n_distinct_contexts": 110,
+          "transformations_with_1_pair": 130,
+          "sd_all_pairs": 0.5196603380509079,
+          "min_group_results": {
+            "3": {
+              "k_transformations": 2,
+              "n_pairs_used": 7,
+              "sd_overall": 0.34963522677785197,
+              "sd_within_pooled": 0.291198725240914,
+              "sd_between_means": 0.30044389662078436,
+              "ms_between": 0.3094852629143334,
+              "ms_within": 0.08479669758193334,
+              "eta2": 0.4219474416144501,
+              "icc1": 0.4359328737401138,
+              "n0_effective_group_size": 3.4285714285714284,
+              "variance_ratio_within_over_overall": 0.8328643767520977,
+              "n_transformations_retained": 2,
+              "n_pairs_retained": 7,
+              "pct_pairs_retained": 4.635761589403973,
+              "n_distinct_contexts_retained": 7,
+              "mean_contexts_per_transformation": 3.5,
+              "status": "OK"
+            },
+            "5": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 5 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            },
+            "10": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 10 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            }
+          }
+        },
+        "all_frag": {
+          "n_rows": 232,
+          "n_unique_pairs": 151,
+          "n_transformations": 218,
+          "n_distinct_contexts": 156,
+          "transformations_with_1_pair": 207,
+          "sd_all_pairs": 0.5744434822731802,
+          "min_group_results": {
+            "3": {
+              "k_transformations": 2,
+              "n_pairs_used": 7,
+              "sd_overall": 0.349635226777852,
+              "sd_within_pooled": 0.291198725240914,
+              "sd_between_means": 0.30044389662078436,
+              "ms_between": 0.3094852629143333,
+              "ms_within": 0.08479669758193334,
+              "eta2": 0.42194744161445,
+              "icc1": 0.43593287374011364,
+              "n0_effective_group_size": 3.4285714285714284,
+              "variance_ratio_within_over_overall": 0.8328643767520975,
+              "n_transformations_retained": 2,
+              "n_pairs_retained": 7,
+              "pct_pairs_retained": 3.0172413793103448,
+              "n_distinct_contexts_retained": 7,
+              "mean_contexts_per_transformation": 3.5,
+              "status": "OK"
+            },
+            "5": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 5 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            },
+            "10": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 10 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "HemoTox",
+      "status": "OK",
+      "provenance": {
+        "dataset": "HemoTox",
+        "mmp_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\interim\\HemoTox_mmps.csv",
+        "mmp_sha256": "5e8f7a3eb07305603aafa14405a27a81737d5fe8992b6749d637af551967b267",
+        "mmp_bytes": 594725,
+        "processed_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\processed\\HemoTox.csv",
+        "processed_sha256": "afed5e12c964c604cf090b97ce0dfc7ea304690d522f0751e9c3c83327919432",
+        "n_molecules": 756,
+        "property_min": -1.0,
+        "property_max": 5.367,
+        "property_mean": 1.6525460317460317,
+        "property_std": 0.8116606437626742
+      },
+      "counts_raw": {
+        "rows_all_directions": 1746,
+        "rows_forward": 873,
+        "delta_non_numeric_dropped": 0,
+        "unique_pairs": 436,
+        "unique_transformations": 605,
+        "unique_contexts": 207,
+        "unique_molecules_in_pairs": 203,
+        "rows_per_pair_mean": 2.0022935779816513,
+        "rows_per_pair_max": 7,
+        "pairs_with_multiple_fragmentations": 254
+      },
+      "policies": {
+        "one_frag": {
+          "n_rows": 436,
+          "n_unique_pairs": 436,
+          "n_transformations": 335,
+          "n_distinct_contexts": 113,
+          "transformations_with_1_pair": 299,
+          "sd_all_pairs": 0.5121434307747204,
+          "min_group_results": {
+            "3": {
+              "k_transformations": 18,
+              "n_pairs_used": 101,
+              "sd_overall": 0.4396093078231538,
+              "sd_within_pooled": 0.3726835841974325,
+              "sd_between_means": 0.27572281755811845,
+              "ms_between": 0.45867711036852526,
+              "ms_within": 0.1388930539302448,
+              "eta2": 0.4034802032392906,
+              "icc1": 0.29223976528122103,
+              "n0_effective_group_size": 5.576004659289459,
+              "variance_ratio_within_over_overall": 0.8477609039783021,
+              "n_transformations_retained": 18,
+              "n_pairs_retained": 101,
+              "pct_pairs_retained": 23.165137614678898,
+              "n_distinct_contexts_retained": 64,
+              "mean_contexts_per_transformation": 5.611111111111111,
+              "status": "OK"
+            },
+            "5": {
+              "k_transformations": 13,
+              "n_pairs_used": 84,
+              "sd_overall": 0.4413510537874455,
+              "sd_within_pooled": 0.3614901730404854,
+              "sd_between_means": 0.28918638686548337,
+              "ms_between": 0.5741414302364418,
+              "ms_within": 0.1306751452048401,
+              "eta2": 0.4261413768903345,
+              "icc1": 0.34522872578787084,
+              "n0_effective_group_size": 6.436507936507937,
+              "variance_ratio_within_over_overall": 0.8190536080935222,
+              "n_transformations_retained": 13,
+              "n_pairs_retained": 84,
+              "pct_pairs_retained": 19.26605504587156,
+              "n_distinct_contexts_retained": 55,
+              "mean_contexts_per_transformation": 6.461538461538462,
+              "n_permutations": 200,
+              "null_eta2_mean": 0.13984560584727007,
+              "null_eta2_p95": 0.22797666709907022,
+              "null_icc1_mean": -0.006238933121217474,
+              "eta2_excess_over_null": 0.2862957710430644,
+              "p_value_permutation": 0.004975124378109453,
+              "status": "OK"
+            },
+            "10": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 10 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            }
+          }
+        },
+        "all_frag": {
+          "n_rows": 873,
+          "n_unique_pairs": 436,
+          "n_transformations": 605,
+          "n_distinct_contexts": 207,
+          "transformations_with_1_pair": 522,
+          "sd_all_pairs": 0.4530656357140866,
+          "min_group_results": {
+            "3": {
+              "k_transformations": 54,
+              "n_pairs_used": 293,
+              "sd_overall": 0.36676311937833395,
+              "sd_within_pooled": 0.3177502592676273,
+              "sd_between_means": 0.22960395520782848,
+              "ms_between": 0.28580650789997747,
+              "ms_within": 0.10096522726464435,
+              "eta2": 0.385650426595182,
+              "icc1": 0.2526589938363036,
+              "n0_effective_group_size": 5.415158735269496,
+              "variance_ratio_within_over_overall": 0.8663637167396117,
+              "n_transformations_retained": 54,
+              "n_pairs_retained": 293,
+              "pct_pairs_retained": 33.562428407789234,
+              "n_distinct_contexts_retained": 137,
+              "mean_contexts_per_transformation": 5.425925925925926,
+              "status": "OK"
+            },
+            "5": {
+              "k_transformations": 35,
+              "n_pairs_used": 223,
+              "sd_overall": 0.3494020860383523,
+              "sd_within_pooled": 0.28342859041842977,
+              "sd_between_means": 0.23415835820213743,
+              "ms_between": 0.35293504566731515,
+              "ms_within": 0.08033176586657803,
+              "eta2": 0.44276138829005385,
+              "icc1": 0.34786554238684164,
+              "n0_effective_group_size": 6.361646003692957,
+              "variance_ratio_within_over_overall": 0.811181735152317,
+              "n_transformations_retained": 35,
+              "n_pairs_retained": 223,
+              "pct_pairs_retained": 25.544100801832762,
+              "n_distinct_contexts_retained": 113,
+              "mean_contexts_per_transformation": 6.371428571428571,
+              "n_permutations": 200,
+              "null_eta2_mean": 0.1525468206814271,
+              "null_eta2_p95": 0.20387510118657495,
+              "null_icc1_mean": -0.0007817463231431033,
+              "eta2_excess_over_null": 0.29021456760862674,
+              "p_value_permutation": 0.004975124378109453,
+              "status": "OK"
+            },
+            "10": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 10 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "HepClear",
+      "status": "OK",
+      "provenance": {
+        "dataset": "HepClear",
+        "mmp_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\interim\\HepClear_mmps.csv",
+        "mmp_sha256": "ea94ecffb32013472df0c8605b3eaa3846b8aa987e191b4b850bcdb025ee0bcf",
+        "mmp_bytes": 783860,
+        "processed_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\processed\\HepClear.csv",
+        "processed_sha256": "cce8b76d1074ae8325adb80a0e5e33e89fb966903cb25778f4f94026be038c73",
+        "n_molecules": 773,
+        "property_min": 0.489958479,
+        "property_max": 2.173186268,
+        "property_mean": 1.3354623762522637,
+        "property_std": 0.4398392273954715
+      },
+      "counts_raw": {
+        "rows_all_directions": 2312,
+        "rows_forward": 1156,
+        "delta_non_numeric_dropped": 0,
+        "unique_pairs": 588,
+        "unique_transformations": 1092,
+        "unique_contexts": 165,
+        "unique_molecules_in_pairs": 261,
+        "rows_per_pair_mean": 1.965986394557823,
+        "rows_per_pair_max": 6,
+        "pairs_with_multiple_fragmentations": 362
+      },
+      "policies": {
+        "one_frag": {
+          "n_rows": 588,
+          "n_unique_pairs": 588,
+          "n_transformations": 540,
+          "n_distinct_contexts": 121,
+          "transformations_with_1_pair": 506,
+          "sd_all_pairs": 0.40264918405362626,
+          "min_group_results": {
+            "3": {
+              "k_transformations": 6,
+              "n_pairs_used": 26,
+              "sd_overall": 0.36168296935487787,
+              "sd_within_pooled": 0.3857116580505983,
+              "sd_between_means": 0.1128730724281417,
+              "ms_between": 0.05897891898224102,
+              "ms_within": 0.14877348315614167,
+              "eta2": 0.09017178871948638,
+              "icc1": -0.1714913247993407,
+              "n0_effective_group_size": 4.123076923076923,
+              "variance_ratio_within_over_overall": 1.066435775891189,
+              "n_transformations_retained": 6,
+              "n_pairs_retained": 26,
+              "pct_pairs_retained": 4.421768707482993,
+              "n_distinct_contexts_retained": 19,
+              "mean_contexts_per_transformation": 4.333333333333333,
+              "status": "OK"
+            },
+            "5": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 5 pairs",
+              "n_transformations_retained": 1,
+              "n_pairs_retained": 9
+            },
+            "10": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 10 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            }
+          }
+        },
+        "all_frag": {
+          "n_rows": 1156,
+          "n_unique_pairs": 588,
+          "n_transformations": 1092,
+          "n_distinct_contexts": 165,
+          "transformations_with_1_pair": 1044,
+          "sd_all_pairs": 0.3814015283129953,
+          "min_group_results": {
+            "3": {
+              "k_transformations": 8,
+              "n_pairs_used": 32,
+              "sd_overall": 0.3550146680481508,
+              "sd_within_pooled": 0.3827620633009439,
+              "sd_between_means": 0.11782434486393958,
+              "ms_between": 0.05584781713599999,
+              "ms_within": 0.1465067971023958,
+              "eta2": 0.10005757084149464,
+              "icc1": -0.19056142286399635,
+              "n0_effective_group_size": 3.8660714285714284,
+              "variance_ratio_within_over_overall": 1.0781584473828831,
+              "n_transformations_retained": 8,
+              "n_pairs_retained": 32,
+              "pct_pairs_retained": 2.7681660899653977,
+              "n_distinct_contexts_retained": 24,
+              "mean_contexts_per_transformation": 4.0,
+              "status": "OK"
+            },
+            "5": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 5 pairs",
+              "n_transformations_retained": 1,
+              "n_pairs_retained": 9
+            },
+            "10": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 10 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "MicroClear",
+      "status": "OK",
+      "provenance": {
+        "dataset": "MicroClear",
+        "mmp_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\interim\\MicroClear_mmps.csv",
+        "mmp_sha256": "f0b38d2c86e167bd06fcc2a1ebed7335ec6027233a91f24b557c83b3fc077e6f",
+        "mmp_bytes": 877183,
+        "processed_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\processed\\MicroClear.csv",
+        "processed_sha256": "d42188919ae1f670cd3508f8b7fd879b3962949c643061f1d27641453bb9d46d",
+        "n_molecules": 727,
+        "property_min": 0.480006943,
+        "property_max": 2.164352856,
+        "property_mean": 1.316644103,
+        "property_std": 0.43134287349865225
+      },
+      "counts_raw": {
+        "rows_all_directions": 2582,
+        "rows_forward": 1291,
+        "delta_non_numeric_dropped": 0,
+        "unique_pairs": 707,
+        "unique_transformations": 1235,
+        "unique_contexts": 192,
+        "unique_molecules_in_pairs": 308,
+        "rows_per_pair_mean": 1.8260254596888261,
+        "rows_per_pair_max": 6,
+        "pairs_with_multiple_fragmentations": 356
+      },
+      "policies": {
+        "one_frag": {
+          "n_rows": 707,
+          "n_unique_pairs": 707,
+          "n_transformations": 664,
+          "n_distinct_contexts": 140,
+          "transformations_with_1_pair": 632,
+          "sd_all_pairs": 0.434491858632646,
+          "min_group_results": {
+            "3": {
+              "k_transformations": 9,
+              "n_pairs_used": 29,
+              "sd_overall": 0.34768112945550506,
+              "sd_within_pooled": 0.3583989715544211,
+              "sd_between_means": 0.16855305106760854,
+              "ms_between": 0.10196303019992818,
+              "ms_within": 0.1284498228112667,
+              "eta2": 0.24099745130305106,
+              "icc1": -0.06852173983355235,
+              "n0_effective_group_size": 3.2155172413793105,
+              "variance_ratio_within_over_overall": 1.0308266431246957,
+              "n_transformations_retained": 9,
+              "n_pairs_retained": 29,
+              "pct_pairs_retained": 4.101838755304102,
+              "n_distinct_contexts_retained": 24,
+              "mean_contexts_per_transformation": 3.2222222222222223,
+              "status": "OK"
+            },
+            "5": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 5 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            },
+            "10": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 10 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            }
+          }
+        },
+        "all_frag": {
+          "n_rows": 1291,
+          "n_unique_pairs": 707,
+          "n_transformations": 1235,
+          "n_distinct_contexts": 192,
+          "transformations_with_1_pair": 1192,
+          "sd_all_pairs": 0.39650867886249863,
+          "min_group_results": {
+            "3": {
+              "k_transformations": 11,
+              "n_pairs_used": 35,
+              "sd_overall": 0.3196750575134568,
+              "sd_within_pooled": 0.3324025862345907,
+              "sd_between_means": 0.15096858620937362,
+              "ms_between": 0.0822737337421219,
+              "ms_within": 0.1104914793354445,
+              "eta2": 0.23679077877781396,
+              "icc1": -0.0874075892215462,
+              "n0_effective_group_size": 3.177142857142857,
+              "variance_ratio_within_over_overall": 1.0398139561470106,
+              "n_transformations_retained": 11,
+              "n_pairs_retained": 35,
+              "pct_pairs_retained": 2.7110766847405112,
+              "n_distinct_contexts_retained": 30,
+              "mean_contexts_per_transformation": 3.1818181818181817,
+              "status": "OK"
+            },
+            "5": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 5 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            },
+            "10": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 10 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "RenClear",
+      "status": "OK",
+      "provenance": {
+        "dataset": "RenClear",
+        "mmp_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\interim\\RenClear_mmps.csv",
+        "mmp_sha256": "a1079ee9eee08489df262002120f2cacd691b6956c907bff3ef55bbb74ff8bcb",
+        "mmp_bytes": 95589,
+        "processed_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\processed\\RenClear.csv",
+        "processed_sha256": "00567e9c8c751880a73ec75002bed47b27df7b347a7d6bfe4a28c0a785d39d5a",
+        "n_molecules": 628,
+        "property_min": 0.0,
+        "property_max": 1.132,
+        "property_mean": 0.28012420382165604,
+        "property_std": 0.2713510421162572
+      },
+      "counts_raw": {
+        "rows_all_directions": 326,
+        "rows_forward": 163,
+        "delta_non_numeric_dropped": 0,
+        "unique_pairs": 110,
+        "unique_transformations": 156,
+        "unique_contexts": 88,
+        "unique_molecules_in_pairs": 127,
+        "rows_per_pair_mean": 1.481818181818182,
+        "rows_per_pair_max": 4,
+        "pairs_with_multiple_fragmentations": 38
+      },
+      "policies": {
+        "one_frag": {
+          "n_rows": 110,
+          "n_unique_pairs": 110,
+          "n_transformations": 105,
+          "n_distinct_contexts": 65,
+          "transformations_with_1_pair": 101,
+          "sd_all_pairs": 0.22044131962080854,
+          "min_group_results": {
+            "3": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 3 pairs",
+              "n_transformations_retained": 1,
+              "n_pairs_retained": 3
+            },
+            "5": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 5 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            },
+            "10": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 10 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            }
+          }
+        },
+        "all_frag": {
+          "n_rows": 163,
+          "n_unique_pairs": 110,
+          "n_transformations": 156,
+          "n_distinct_contexts": 88,
+          "transformations_with_1_pair": 150,
+          "sd_all_pairs": 0.22820364215965738,
+          "min_group_results": {
+            "3": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 3 pairs",
+              "n_transformations_retained": 1,
+              "n_pairs_retained": 3
+            },
+            "5": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 5 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            },
+            "10": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 10 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "Sol",
+      "status": "OK",
+      "provenance": {
+        "dataset": "Sol",
+        "mmp_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\interim\\Sol_mmps.csv",
+        "mmp_sha256": "d6f72fc43aef8125f7f05e277a2df205d55d2b9d53d6842cb49b25071d6e4aa6",
+        "mmp_bytes": 468303,
+        "processed_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\processed\\Sol.csv",
+        "processed_sha256": "918fe5cc68c1cb6132b4993edfca1289b0ed84cdfdfc871b8c156b1b621f132b",
+        "n_molecules": 1110,
+        "property_min": -11.6,
+        "property_max": 1.58,
+        "property_mean": -3.066483783783784,
+        "property_std": 2.0908679998923767
+      },
+      "counts_raw": {
+        "rows_all_directions": 2818,
+        "rows_forward": 1409,
+        "delta_non_numeric_dropped": 0,
+        "unique_pairs": 1139,
+        "unique_transformations": 531,
+        "unique_contexts": 325,
+        "unique_molecules_in_pairs": 470,
+        "rows_per_pair_mean": 1.2370500438981562,
+        "rows_per_pair_max": 8,
+        "pairs_with_multiple_fragmentations": 160
+      },
+      "policies": {
+        "one_frag": {
+          "n_rows": 1139,
+          "n_unique_pairs": 1139,
+          "n_transformations": 401,
+          "n_distinct_contexts": 289,
+          "transformations_with_1_pair": 270,
+          "sd_all_pairs": 1.3842888976783032,
+          "min_group_results": {
+            "3": {
+              "k_transformations": 94,
+              "n_pairs_used": 795,
+              "sd_overall": 1.3983002106099425,
+              "sd_within_pooled": 0.6534865081715499,
+              "sd_between_means": 1.3295752396641782,
+              "ms_between": 13.474247809135086,
+              "ms_within": 0.4270446163622451,
+              "eta2": 0.8071720782281219,
+              "icc1": 0.7862245156102358,
+              "n0_effective_group_size": 8.307215797660106,
+              "variance_ratio_within_over_overall": 0.46734349549049786,
+              "n_transformations_retained": 94,
+              "n_pairs_retained": 795,
+              "pct_pairs_retained": 69.79806848112379,
+              "n_distinct_contexts_retained": 248,
+              "mean_contexts_per_transformation": 8.457446808510639,
+              "status": "OK"
+            },
+            "5": {
+              "k_transformations": 49,
+              "n_pairs_used": 643,
+              "sd_overall": 1.3529230100808876,
+              "sd_within_pooled": 0.6728478046239865,
+              "sd_between_means": 1.1780075991009047,
+              "ms_between": 18.87914739606659,
+              "ms_within": 0.45272416818731837,
+              "eta2": 0.7711563162987594,
+              "icc1": 0.7602545620442236,
+              "n0_effective_group_size": 12.835082944530845,
+              "variance_ratio_within_over_overall": 0.4973289681751801,
+              "n_transformations_retained": 49,
+              "n_pairs_retained": 643,
+              "pct_pairs_retained": 56.453028972783144,
+              "n_distinct_contexts_retained": 232,
+              "mean_contexts_per_transformation": 13.122448979591837,
+              "n_permutations": 200,
+              "null_eta2_mean": 0.07347778709878858,
+              "null_eta2_p95": 0.09606692867840258,
+              "null_icc1_mean": -0.0014615635742963593,
+              "eta2_excess_over_null": 0.6976785291999708,
+              "p_value_permutation": 0.004975124378109453,
+              "status": "OK"
+            },
+            "10": {
+              "k_transformations": 23,
+              "n_pairs_used": 478,
+              "sd_overall": 1.3711939327935307,
+              "sd_within_pooled": 0.6872362504462834,
+              "sd_between_means": 1.169989709671999,
+              "ms_between": 30.997673143059647,
+              "ms_within": 0.47229366392746686,
+              "eta2": 0.7603886582514839,
+              "icc1": 0.7620120278417721,
+              "n0_effective_group_size": 20.185621909471283,
+              "variance_ratio_within_over_overall": 0.5011955158277125,
+              "n_transformations_retained": 23,
+              "n_pairs_retained": 478,
+              "pct_pairs_retained": 41.96663740122915,
+              "n_distinct_contexts_retained": 211,
+              "mean_contexts_per_transformation": 20.782608695652176,
+              "status": "OK"
+            }
+          }
+        },
+        "all_frag": {
+          "n_rows": 1409,
+          "n_unique_pairs": 1139,
+          "n_transformations": 531,
+          "n_distinct_contexts": 325,
+          "transformations_with_1_pair": 352,
+          "sd_all_pairs": 1.3568925859848149,
+          "min_group_results": {
+            "3": {
+              "k_transformations": 121,
+              "n_pairs_used": 941,
+              "sd_overall": 1.3685125249540844,
+              "sd_within_pooled": 0.6387451598756047,
+              "sd_between_means": 1.2932541831317093,
+              "ms_between": 11.882506067516095,
+              "ms_within": 0.40799537926451174,
+              "eta2": 0.8099605826381887,
+              "icc1": 0.7857878900937527,
+              "n0_effective_group_size": 7.66686149486362,
+              "variance_ratio_within_over_overall": 0.46674410955576423,
+              "n_transformations_retained": 121,
+              "n_pairs_retained": 941,
+              "pct_pairs_retained": 66.78495386799149,
+              "n_distinct_contexts_retained": 278,
+              "mean_contexts_per_transformation": 7.776859504132231,
+              "status": "OK"
+            },
+            "5": {
+              "k_transformations": 60,
+              "n_pairs_used": 737,
+              "sd_overall": 1.323843020654338,
+              "sd_within_pooled": 0.6479272892477931,
+              "sd_between_means": 1.1553120872960247,
+              "ms_between": 17.045308422844215,
+              "ms_within": 0.4198097721519934,
+              "eta2": 0.7796614852076927,
+              "icc1": 0.7666568366998359,
+              "n0_effective_group_size": 12.053584159326633,
+              "variance_ratio_within_over_overall": 0.489429093282934,
+              "n_transformations_retained": 60,
+              "n_pairs_retained": 737,
+              "pct_pairs_retained": 52.30660042583393,
+              "n_distinct_contexts_retained": 259,
+              "mean_contexts_per_transformation": 12.283333333333333,
+              "n_permutations": 200,
+              "null_eta2_mean": 0.08121334360371339,
+              "null_eta2_p95": 0.10972333900167194,
+              "null_icc1_mean": 0.001172782817800991,
+              "eta2_excess_over_null": 0.6984481416039794,
+              "p_value_permutation": 0.004975124378109453,
+              "status": "OK"
+            },
+            "10": {
+              "k_transformations": 25,
+              "n_pairs_used": 516,
+              "sd_overall": 1.353958299425198,
+              "sd_within_pooled": 0.6737437159430314,
+              "sd_between_means": 1.1646520818536352,
+              "ms_between": 30.05081926693813,
+              "ms_within": 0.4539305947727242,
+              "eta2": 0.7639232918785482,
+              "icc1": 0.7645416972031771,
+              "n0_effective_group_size": 20.080264857881136,
+              "variance_ratio_within_over_overall": 0.4976103889086236,
+              "n_transformations_retained": 25,
+              "n_pairs_retained": 516,
+              "pct_pairs_retained": 36.62171753016324,
+              "n_distinct_contexts_retained": 219,
+              "mean_contexts_per_transformation": 20.64,
+              "status": "OK"
+            }
+          }
+        }
+      }
+    },
+    {
+      "dataset": "VDss",
+      "status": "OK",
+      "provenance": {
+        "dataset": "VDss",
+        "mmp_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\interim\\VDss_mmps.csv",
+        "mmp_sha256": "1c5296e5391288566e1a2732654b66663d96c4504df503a95baa920fdd2e342d",
+        "mmp_bytes": 151649,
+        "processed_file": "D:\\WorkSpace\\phd\\paper1_mmp_context\\data\\processed\\VDss.csv",
+        "processed_sha256": "e9377d2d3e7eada709159efe07b5f51a32075ee895c4dc82c8dcc1046a8dc892",
+        "n_molecules": 1088,
+        "property_min": -2.0,
+        "property_max": 2.84509804,
+        "property_mean": 0.031489857124080894,
+        "property_std": 0.6537554802384147
+      },
+      "counts_raw": {
+        "rows_all_directions": 510,
+        "rows_forward": 255,
+        "delta_non_numeric_dropped": 0,
+        "unique_pairs": 175,
+        "unique_transformations": 241,
+        "unique_contexts": 156,
+        "unique_molecules_in_pairs": 213,
+        "rows_per_pair_mean": 1.457142857142857,
+        "rows_per_pair_max": 4,
+        "pairs_with_multiple_fragmentations": 56
+      },
+      "policies": {
+        "one_frag": {
+          "n_rows": 175,
+          "n_unique_pairs": 175,
+          "n_transformations": 163,
+          "n_distinct_contexts": 114,
+          "transformations_with_1_pair": 153,
+          "sd_all_pairs": 0.3703495057096798,
+          "min_group_results": {
+            "3": {
+              "k_transformations": 2,
+              "n_pairs_used": 6,
+              "sd_overall": 0.3500269890270844,
+              "sd_within_pooled": 0.37177599075765144,
+              "sd_between_means": 0.1410967942247449,
+              "ms_between": 0.05972491602150001,
+              "ms_within": 0.13821738730383332,
+              "eta2": 0.09749503041691691,
+              "icc1": -0.23349757115561484,
+              "n0_effective_group_size": 3.0,
+              "variance_ratio_within_over_overall": 1.0621352136045834,
+              "n_transformations_retained": 2,
+              "n_pairs_retained": 6,
+              "pct_pairs_retained": 3.4285714285714284,
+              "n_distinct_contexts_retained": 6,
+              "mean_contexts_per_transformation": 3.0,
+              "status": "OK"
+            },
+            "5": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 5 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            },
+            "10": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 10 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            }
+          }
+        },
+        "all_frag": {
+          "n_rows": 255,
+          "n_unique_pairs": 175,
+          "n_transformations": 241,
+          "n_distinct_contexts": 156,
+          "transformations_with_1_pair": 229,
+          "sd_all_pairs": 0.4214567947425222,
+          "min_group_results": {
+            "3": {
+              "k_transformations": 2,
+              "n_pairs_used": 6,
+              "sd_overall": 0.3500269890270844,
+              "sd_within_pooled": 0.37177599075765144,
+              "sd_between_means": 0.1410967942247449,
+              "ms_between": 0.05972491602150001,
+              "ms_within": 0.13821738730383332,
+              "eta2": 0.09749503041691691,
+              "icc1": -0.23349757115561484,
+              "n0_effective_group_size": 3.0,
+              "variance_ratio_within_over_overall": 1.0621352136045834,
+              "n_transformations_retained": 2,
+              "n_pairs_retained": 6,
+              "pct_pairs_retained": 2.3529411764705883,
+              "n_distinct_contexts_retained": 6,
+              "mean_contexts_per_transformation": 3.0,
+              "status": "OK"
+            },
+            "5": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 5 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            },
+            "10": {
+              "status": "SKIP",
+              "reason": "fewer than 2 transformation classes with >= 10 pairs",
+              "n_transformations_retained": 0,
+              "n_pairs_retained": 0
+            }
+          }
+        }
+      }
+    }
+  ]
+}

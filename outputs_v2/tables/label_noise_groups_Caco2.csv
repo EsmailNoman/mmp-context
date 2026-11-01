@@ -1,0 +1,6 @@
+dataset,std_canon,classification,same_chemical_entity,n_records,raw_smiles_distinct,y_values,y_min,y_max,y_range,y_mean,y_sd,conflicting,exceeds_pipeline_threshold_0p5,raw_smiles_examples
+Caco2,CN1CCC(=C2c3ccccc3CC(=O)c3sccc32)CC1,exact_duplicate_row,True,2,1,-3.95468;-4.95,-4.9499998,-3.9546771,0.9953226999999996,-4.45233845,0.7037994306389034,True,True,CN1CCC(=C2c3ccccc3CC(=O)c3sccc32)CC1
+Caco2,CC(C)(C(=O)O)c1ccc(C(O)CCCN2CCC(C(O)(c3ccccc3)c3ccccc3)CC2)cc1,salt_or_mixture_collapse,False,2,2,-6.51;-5.7,-6.5100002,-5.6999998,0.8100004000000007,-6.105,0.5727567756038165,True,True,CC(C)(C(=O)O)c1ccc(C(O)CCCN2CCC(C(O)(c3ccccc3)c3ccccc3)CC2)cc1 | CC(C)(C(=O)O)c1ccc(C(O)CCCN2CCC(C(O)(c3ccccc3)c3ccccc3)CC2)cc1.Cl
+Caco2,CN(C)CCC=C1c2ccccc2CCc2ccccc21,exact_duplicate_row,True,2,1,-3.90066;-4.26,-4.2600002,-3.9006648,0.3593354000000004,-4.0803325,0.2540884980603808,True,False,CN(C)CCC=C1c2ccccc2CCc2ccccc21
+Caco2,NC(N)=N/N=C/c1c(Cl)cccc1Cl,exact_duplicate_row,True,2,1,-4.68;-4.36341,-4.6799998,-4.3634119,0.31658790000000003,-4.52170585,0.2238614509316086,True,False,NC(N)=N/N=C/c1c(Cl)cccc1Cl
+Caco2,C/N=C(\NC#N)NCCSCc1csc(N=C(N)N)n1,exact_duplicate_row,True,2,1,-5.88;-5.65879,-5.8800001,-5.6587887,0.2212114000000005,-5.7693943999999995,0.1564200810157702,True,False,C/N=C(\NC#N)NCCSCc1csc(N=C(N)N)n1

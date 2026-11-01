@@ -1,0 +1,47 @@
+# ── Split configuration ───────────────────────────────────────────────────────
+# IMPORTANT: Splits are applied at the MOLECULE level.
+# MMP pairs are derived AFTER splitting to prevent leakage.
+# This matches the DeepDelta methodology (cross-merge after split).
+
+random:
+  type: "random"
+  train_frac: 0.8
+  val_frac: 0.1
+  test_frac: 0.1
+  seeds: [42, 43, 44, 45, 46]
+
+scaffold:
+  type: "scaffold"
+  # Bemis-Murcko scaffold-based holdout
+  # Entire scaffolds assigned to one partition only
+  train_frac: 0.8
+  val_frac: 0.1
+  test_frac: 0.1
+  scaffold_type: "bemis_murcko"   # or "generic" (without side chains)
+  seeds: [42, 43, 44, 45, 46]
+  # Note: for small datasets, scaffold split may not reach exact fractions.
+  # Document actual fractions in leakage audit.
+
+transformation:
+  type: "transformation"
+  # Hold out transformation CLASSES from test set
+  # A transformation class is defined by its SMARTS pattern
+  test_frac: 0.2              # fraction of transformation classes in test
+  val_frac: 0.1
+  min_train_examples: 5       # minimum pairs per transformation in train
+  seeds: [42, 43, 44, 45, 46]
+
+rare_transformation:
+  type: "rare_transformation"
+  # Evaluate specifically on rare transformations
+  # rare = observed <= rare_threshold times in full dataset
+  rare_threshold: 5
+  # Note: this is an evaluation split, not a training split.
+  # Train on all data; test only on rare-transformation pairs.
+
+low_data:
+  type: "low_data"
+  # Fractions of TRAINING data used (test set is fixed)
+  fractions: [0.01, 0.05, 0.10, 0.25, 0.50, 1.00]
+  base_split: "random"        # use random split as the base
+  seeds: [42, 43, 44, 45, 46]

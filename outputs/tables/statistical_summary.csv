@@ -1,0 +1,13 @@
+baseline,split_type,n_datasets,n_proposed_better,frac_better,n_significant_005,n_sig_bonferroni,mean_delta_rmse
+MMPLookup,random,5,2,0.4,0,0,0.1092
+MMPLookup,scaffold,3,0,0.0,0,0,-0.0276
+IndependentMPP_RF,random,5,2,0.4,0,0,0.0392
+IndependentMPP_RF,scaffold,3,3,1.0,0,0,0.0296
+RF_mol_pair_diff,random,5,1,0.2,0,0,0.0591
+RF_mol_pair_diff,scaffold,3,0,0.0,0,0,-0.0673
+DeltaLGBM,random,5,4,0.8,0,0,0.3449
+DeltaLGBM,scaffold,3,2,0.667,0,0,-0.0153
+RF_transform_only,random,5,3,0.6,0,0,0.0151
+RF_transform_only,scaffold,3,2,0.667,0,0,0.0451
+RF_context_only,random,5,3,0.6,0,0,0.4948
+RF_context_only,scaffold,3,1,0.333,0,0,-0.0273

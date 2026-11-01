@@ -1,0 +1,99 @@
+{
+  "molecule_leakage": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "name": "molecule_overlap_train\u2229val",
+        "ok": true,
+        "message": "OK"
+      },
+      {
+        "name": "molecule_overlap_train\u2229test",
+        "ok": true,
+        "message": "OK"
+      },
+      {
+        "name": "molecule_overlap_val\u2229test",
+        "ok": true,
+        "message": "OK"
+      }
+    ]
+  },
+  "pair_leakage_train_test": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "name": "pair_leakage",
+        "ok": true,
+        "message": "One partition is empty \u2014 no pairs to check"
+      }
+    ]
+  },
+  "pair_leakage_train_val": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "name": "exact_pair_overlap",
+        "ok": true,
+        "message": "OK"
+      },
+      {
+        "name": "reverse_pair_overlap",
+        "ok": true,
+        "message": "OK"
+      }
+    ]
+  },
+  "molecule_identity": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "name": "split_references_valid_mol_ids",
+        "ok": true,
+        "message": "OK"
+      },
+      {
+        "name": "all_molecules_in_split",
+        "ok": true,
+        "message": "OK"
+      }
+    ]
+  },
+  "partition_sizes": {
+    "train": {
+      "n": 887,
+      "frac": 0.799
+    },
+    "val": {
+      "n": 112,
+      "frac": 0.101
+    },
+    "test": {
+      "n": 111,
+      "frac": 0.1
+    },
+    "total": 1110
+  },
+  "mmp_counts": {
+    "train": 2786,
+    "val": 16,
+    "test": 0
+  },
+  "all_passed": true,
+  "split_name": "scaffold_Sol_seed42",
+  "scaffold_separation": {
+    "ok": true,
+    "n_train_scaffolds": 58,
+    "n_test_scaffolds": 111,
+    "n_overlapping_scaffolds": 0,
+    "overlapping_scaffolds": []
+  }
+}

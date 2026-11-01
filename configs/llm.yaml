@@ -1,0 +1,51 @@
+# ── Chemical LLM configuration ────────────────────────────────────────────────
+# Scientific question: does a pretrained chemical language model improve
+# context-dependent transformation-effect prediction?
+# Start with Variant A (frozen) before considering fine-tuning.
+
+llm:
+  enabled: true
+
+  # ── Model selection ──────────────────────────────────────────────────────────
+  # Options tested in paper:
+  #   "seyonec/ChemBERTa-zinc-base-v1"  (90M params, SMILES, public)
+  #   "seyonec/ChemBERTa-zinc250k-v2-40k" (smaller, faster)
+  #   "ibm/MoLFormer-XL-both-10pct"     (47M params, requires separate install)
+  # We use ChemBERTa as the primary because:
+  #   - Publicly available on HuggingFace
+  #   - No special licensing for research
+  #   - Small enough to run on a single GPU
+  model_name: "seyonec/ChemBERTa-zinc-base-v1"
+  source: "huggingface"
+  # Checkpoint will be cached locally — no internet needed after first download
+
+  # ── Tokenizer ────────────────────────────────────────────────────────────────
+  max_length: 512             # maximum SMILES token length
+  truncation: true
+  padding: "max_length"
+
+  # ── Pooling strategy ─────────────────────────────────────────────────────────
+  # "cls": use [CLS] token embedding
+  # "mean": mean pool all token embeddings
+  # "max": max pool all token embeddings
+  pooling: "mean"
+
+  # ── Variant A: frozen pretrained (primary) ───────────────────────────────────
+  frozen: true                # freeze all pretrained weights
+  fine_tune: false            # do NOT fine-tune LLM in first experiments
+
+  # ── Variant B: limited fine-tuning (secondary, compute-permitting) ───────────
+  # fine_tune: true
+  # fine_tune_layers: 2       # only last N transformer layers
+  # fine_tune_lr: 1.0e-5      # lower LR for pretrained weights
+
+  # ── Runtime documentation (filled in after first run) ───────────────────────
+  parameter_count: null       # filled automatically
+  embedding_dim: 768          # ChemBERTa hidden size
+  inference_batch_size: 32
+  # Expected inference time: ~2min/1000 molecules on GPU
+
+  # ── Offline mode ─────────────────────────────────────────────────────────────
+  # After first download, set this to point to local cache
+  local_model_path: null      # e.g., "models/chemberta-zinc-base-v1"
+  # To download once: python scripts/download_llm.py

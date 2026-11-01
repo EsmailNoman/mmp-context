@@ -1,0 +1,56 @@
+# ── Baseline model configuration ──────────────────────────────────────────────
+
+# B1: MMP Lookup
+mmp_lookup:
+  name: "mmp_lookup"
+  # Uses mean ΔProperty observed for each transformation in training data
+  smoothing: "laplace"        # "none" | "laplace" | "bayesian"
+  fallback: "global_mean"     # when transformation unseen: "global_mean" | "nan"
+  min_observations: 1         # minimum observations to use lookup
+
+# B2: Independent MPP — train on absolute property, subtract at prediction
+independent_mpp:
+  name: "independent_mpp"
+  backbone: "rf"              # "rf" | "lgbm" | "chemprop_single"
+  fingerprint: "morgan"       # for rf/lgbm backends
+  fp_radius: 2
+  fp_nbits: 2048
+
+# B3: RF Fingerprint Pair
+rf_pair:
+  name: "rf_pair"
+  # Input representation options (ablated)
+  pair_representation: "concat_diff"
+  # "concat": [FP(A) || FP(B)]
+  # "concat_diff": [FP(A) || FP(B) || |FP(A)-FP(B)|]
+  # "diff_only": [FP(B) - FP(A)]
+  fingerprint: "morgan"
+  fp_radius: 2
+  fp_nbits: 2048
+  # RF hyperparameters (fixed, not tuned on test)
+  n_estimators: 500
+  max_features: "sqrt"
+  min_samples_leaf: 1
+  random_state: 42
+
+# B5: Transformation-only (ablation baseline)
+transformation_only:
+  name: "transformation_only"
+  # Input: only the transformation SMARTS/fingerprint, no scaffold context
+  transformation_representation: "smarts_fp"  # ECFP of the variable region
+  fp_radius: 2
+  fp_nbits: 1024
+  backbone: "rf"
+  n_estimators: 500
+  random_state: 42
+
+# B6: Context-only (ablation baseline)
+context_only:
+  name: "context_only"
+  # Input: only the molecular context (scaffold), no transformation
+  context_representation: "morgan"
+  fp_radius: 2
+  fp_nbits: 1024
+  backbone: "rf"
+  n_estimators: 500
+  random_state: 42

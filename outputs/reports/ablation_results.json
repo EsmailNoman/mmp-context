@@ -1,0 +1,199 @@
+{
+  "ablation_results": [
+    {
+      "status": "OK",
+      "ablation": "A_transform_only",
+      "components": "transformation",
+      "model": "CDTEP_ABL_tra",
+      "dataset": "FreeSolv",
+      "split_type": "random",
+      "seed": 42,
+      "fit_time_s": 3.8,
+      "n_train_fwd": 589,
+      "n_test_fwd": 15,
+      "test_rmse": 3.051977,
+      "test_mae": 2.719438,
+      "test_r2": 0.190468,
+      "test_pearson_r": 0.868909,
+      "test_pearson_p": 2.6e-05,
+      "test_spearman_r": 0.800537,
+      "test_spearman_p": 0.000337,
+      "test_n_total": 15,
+      "test_n_valid": 15,
+      "test_n_nan": 0,
+      "test_coverage": 1.0
+    },
+    {
+      "status": "OK",
+      "ablation": "B_context_only",
+      "components": "context",
+      "model": "CDTEP_ABL_con",
+      "dataset": "FreeSolv",
+      "split_type": "random",
+      "seed": 42,
+      "fit_time_s": 1.9,
+      "n_train_fwd": 589,
+      "n_test_fwd": 15,
+      "test_rmse": 3.426282,
+      "test_mae": 3.080805,
+      "test_r2": -0.020276,
+      "test_pearson_r": 0.200727,
+      "test_pearson_p": 0.473176,
+      "test_spearman_r": 0.277222,
+      "test_spearman_p": 0.317157,
+      "test_n_total": 15,
+      "test_n_valid": 15,
+      "test_n_nan": 0,
+      "test_coverage": 1.0
+    },
+    {
+      "status": "OK",
+      "ablation": "C_molecule_only",
+      "components": "molecule",
+      "model": "CDTEP_ABL_mol",
+      "dataset": "FreeSolv",
+      "split_type": "random",
+      "seed": 42,
+      "fit_time_s": 1.9,
+      "n_train_fwd": 589,
+      "n_test_fwd": 15,
+      "test_rmse": 2.96915,
+      "test_mae": 2.63817,
+      "test_r2": 0.233811,
+      "test_pearson_r": 0.742376,
+      "test_pearson_p": 0.001526,
+      "test_spearman_r": 0.619394,
+      "test_spearman_p": 0.013799,
+      "test_n_total": 15,
+      "test_n_valid": 15,
+      "test_n_nan": 0,
+      "test_coverage": 1.0
+    },
+    {
+      "status": "OK",
+      "ablation": "D_mol_transform",
+      "components": "molecule,transformation",
+      "model": "CDTEP_ABL_mol_tra",
+      "dataset": "FreeSolv",
+      "split_type": "random",
+      "seed": 42,
+      "fit_time_s": 2.2,
+      "n_train_fwd": 589,
+      "n_test_fwd": 15,
+      "test_rmse": 2.689475,
+      "test_mae": 2.358036,
+      "test_r2": 0.371353,
+      "test_pearson_r": 0.769524,
+      "test_pearson_p": 0.000795,
+      "test_spearman_r": 0.723861,
+      "test_spearman_p": 0.002281,
+      "test_n_total": 15,
+      "test_n_valid": 15,
+      "test_n_nan": 0,
+      "test_coverage": 1.0
+    },
+    {
+      "status": "OK",
+      "ablation": "E_mol_context",
+      "components": "context,molecule",
+      "model": "CDTEP_ABL_con_mol",
+      "dataset": "FreeSolv",
+      "split_type": "random",
+      "seed": 42,
+      "fit_time_s": 2.2,
+      "n_train_fwd": 589,
+      "n_test_fwd": 15,
+      "test_rmse": 3.223116,
+      "test_mae": 2.914401,
+      "test_r2": 0.097134,
+      "test_pearson_r": 0.537606,
+      "test_pearson_p": 0.038743,
+      "test_spearman_r": 0.748658,
+      "test_spearman_p": 0.001322,
+      "test_n_total": 15,
+      "test_n_valid": 15,
+      "test_n_nan": 0,
+      "test_coverage": 1.0
+    },
+    {
+      "status": "OK",
+      "ablation": "F_transform_context",
+      "components": "context,transformation",
+      "model": "CDTEP_ABL_con_tra",
+      "dataset": "FreeSolv",
+      "split_type": "random",
+      "seed": 42,
+      "fit_time_s": 2.1,
+      "n_train_fwd": 589,
+      "n_test_fwd": 15,
+      "test_rmse": 3.299299,
+      "test_mae": 2.997703,
+      "test_r2": 0.053948,
+      "test_pearson_r": 0.521139,
+      "test_pearson_p": 0.046362,
+      "test_spearman_r": 0.595175,
+      "test_spearman_p": 0.019249,
+      "test_n_total": 15,
+      "test_n_valid": 15,
+      "test_n_nan": 0,
+      "test_coverage": 1.0
+    },
+    {
+      "status": "OK",
+      "ablation": "G_full",
+      "components": "context,molecule,transformation",
+      "model": "CDTEP_ABL_con_mol_tra",
+      "dataset": "FreeSolv",
+      "split_type": "random",
+      "seed": 42,
+      "fit_time_s": 2.3,
+      "n_train_fwd": 589,
+      "n_test_fwd": 15,
+      "test_rmse": 3.006395,
+      "test_mae": 2.703364,
+      "test_r2": 0.214468,
+      "test_pearson_r": 0.701255,
+      "test_pearson_p": 0.00358,
+      "test_spearman_r": 0.663092,
+      "test_spearman_p": 0.007049,
+      "test_n_total": 15,
+      "test_n_valid": 15,
+      "test_n_nan": 0,
+      "test_coverage": 1.0
+    }
+  ],
+  "ablation_specs": {
+    "A_transform_only": [
+      "transformation"
+    ],
+    "B_context_only": [
+      "context"
+    ],
+    "C_molecule_only": [
+      "molecule"
+    ],
+    "D_mol_transform": [
+      "molecule",
+      "transformation"
+    ],
+    "E_mol_context": [
+      "molecule",
+      "context"
+    ],
+    "F_transform_context": [
+      "transformation",
+      "context"
+    ],
+    "G_full": [
+      "molecule",
+      "transformation",
+      "context"
+    ]
+  },
+  "datasets": [
+    "FreeSolv"
+  ],
+  "seeds": [
+    42
+  ]
+}

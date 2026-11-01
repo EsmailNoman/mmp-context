@@ -1,0 +1,104 @@
+{
+  "molecule_leakage": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "name": "molecule_overlap_train\u2229val",
+        "ok": true,
+        "message": "OK"
+      },
+      {
+        "name": "molecule_overlap_train\u2229test",
+        "ok": true,
+        "message": "OK"
+      },
+      {
+        "name": "molecule_overlap_val\u2229test",
+        "ok": true,
+        "message": "OK"
+      }
+    ]
+  },
+  "pair_leakage_train_test": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "name": "exact_pair_overlap",
+        "ok": true,
+        "message": "OK"
+      },
+      {
+        "name": "reverse_pair_overlap",
+        "ok": true,
+        "message": "OK"
+      }
+    ]
+  },
+  "pair_leakage_train_val": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "name": "exact_pair_overlap",
+        "ok": true,
+        "message": "OK"
+      },
+      {
+        "name": "reverse_pair_overlap",
+        "ok": true,
+        "message": "OK"
+      }
+    ]
+  },
+  "molecule_identity": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "name": "split_references_valid_mol_ids",
+        "ok": true,
+        "message": "OK"
+      },
+      {
+        "name": "all_molecules_in_split",
+        "ok": true,
+        "message": "OK"
+      }
+    ]
+  },
+  "partition_sizes": {
+    "train": {
+      "n": 581,
+      "frac": 0.799
+    },
+    "val": {
+      "n": 73,
+      "frac": 0.1
+    },
+    "test": {
+      "n": 73,
+      "frac": 0.1
+    },
+    "total": 727
+  },
+  "mmp_counts": {
+    "train": 2112,
+    "val": 102,
+    "test": 14
+  },
+  "all_passed": true,
+  "split_name": "scaffold_MicroClear_seed42",
+  "scaffold_separation": {
+    "ok": true,
+    "n_train_scaffolds": 383,
+    "n_test_scaffolds": 73,
+    "n_overlapping_scaffolds": 0,
+    "overlapping_scaffolds": []
+  }
+}

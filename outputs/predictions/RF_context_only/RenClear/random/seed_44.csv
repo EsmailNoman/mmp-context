@@ -1,0 +1,2 @@
+mol_id_a,mol_id_b,pair_id,transform_id,direction,delta,delta_pred,abs_error
+420,452,abc1bf2b1e64,f5b698bab9f6,forward,0.0,-0.06468392498853053,0.06468392498853053

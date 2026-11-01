@@ -1,0 +1,17 @@
+{
+  "metric": "test_rmse",
+  "alpha": 0.05,
+  "proposed_model": "CDTEP_FP",
+  "baselines_tested": [
+    "MMPLookup",
+    "IndependentMPP_RF",
+    "RF_mol_pair_diff",
+    "DeltaLGBM",
+    "RF_transform_only",
+    "RF_context_only"
+  ],
+  "n_comparisons": 48,
+  "n_significant_005": 0,
+  "n_significant_bonf": 0,
+  "n_proposed_better": 23
+}

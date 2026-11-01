@@ -1,0 +1,31 @@
+# ── Base configuration shared across all experiments ─────────────────────────
+# Override any value via CLI: --config configs/base.yaml key=value
+
+experiment:
+  name: "paper1_mmp_context"
+  seed: 42
+  seeds: [42, 43, 44, 45, 46]   # all 5 seeds for multi-run experiments
+  device: "auto"                  # "cpu" | "cuda" | "auto"
+  debug: false
+  smoke_test: false               # if true, use tiny subsets
+
+paths:
+  data_dir: "data"
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  splits_dir: "data/splits"
+  outputs_dir: "outputs"
+  checkpoints_dir: "outputs/checkpoints"
+  predictions_dir: "outputs/predictions"
+  tables_dir: "outputs/tables"
+  figures_dir: "outputs/figures"
+  reports_dir: "outputs/reports"
+  logs_dir: "outputs/logs"
+
+logging:
+  level: "INFO"
+  log_to_file: true
+
+reproducibility:
+  deterministic: true        # torch.use_deterministic_algorithms(True)
+  benchmark: false           # torch.backends.cudnn.benchmark

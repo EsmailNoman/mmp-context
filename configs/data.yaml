@@ -1,0 +1,126 @@
+# ── Dataset configuration ─────────────────────────────────────────────────────
+# DeepDelta ADMET benchmarks are used for direct DDL comparison.
+# Source: https://github.com/RekerLab/DeepDelta
+# License: GPLv2 (non-commercial academic use)
+
+datasets:
+  # Full list of 10 DeepDelta ADMET benchmarks
+  all:
+    - RenClear
+    - FreeSolv
+    - MicroClear
+    - HemoTox
+    - HepClear
+    - Caco2
+    - Sol
+    - VDss
+    - HalfLife
+
+  # Subset for initial development / smoke tests
+  dev:
+    - FreeSolv   # smallest dataset (642 molecules)
+    - Sol        # medium (1128 molecules)
+
+  # Primary datasets for full paper (all 10 for DDL comparison)
+  paper:
+    - RenClear
+    - FreeSolv
+    - MicroClear
+    - HemoTox
+    - HepClear
+    - Caco2
+    - Sol
+    - VDss
+    - HalfLife
+
+# Column names in the raw CSV files (DeepDelta format)
+columns:
+  smiles: "SMILES"          # molecule SMILES string
+  property: "Y"             # property value (log-transformed in source data)
+  # MMP pairs are derived; these are single-molecule input files
+
+# Standardization settings
+standardization:
+  canonicalize: true          # RDKit canonical SMILES
+  remove_salts: true          # strip largest fragment
+  neutralize_charges: false   # do NOT neutralize — may change property
+  remove_isotopes: false      # keep isotopes by default (log them)
+  remove_stereo: false        # keep stereochemistry
+  min_heavy_atoms: 3          # filter trivially small molecules
+  max_heavy_atoms: 100        # filter very large molecules (log them)
+  allowed_elements:           # elements allowed after filtering
+    - C
+    - H
+    - N
+    - O
+    - S
+    - F
+    - Cl
+    - Br
+    - I
+    - P
+
+# MMP extraction settings
+mmp:
+  # Method: RDKit MMP algorithm (Hussain & Rea 2010)
+  max_heavy_atom_ratio: 0.33  # changed region <= 33% of molecule (standard MMP cutoff)
+  min_context_atoms: 5        # minimum atoms in common context
+  include_self_pairs: false   # do not include mol paired with itself
+  max_variable_atoms: 13      # maximum atoms in the variable region
+  # Direction: A→B means ΔY = Y(B) - Y(A)
+  # Both directions are generated: (A,B) and (B,A)
+  # Training uses both directions (doubles training data, preserves antisymmetry)
+  # Evaluation uses only one canonical direction per unique pair
+
+# Property metadata (for reporting)
+property_metadata:
+  FUBrain:
+    name: "Fraction Unbound, Brain"
+    units: "Log(fu,brain)"
+    admet_class: "Distribution"
+    n_molecules: 253
+  RenClear:
+    name: "Renal Clearance"
+    units: "Log(CLr)"
+    admet_class: "Excretion"
+    n_molecules: 636
+  FreeSolv:
+    name: "Free Solvation"
+    units: "kcal/mol"
+    admet_class: "Absorption"
+    n_molecules: 642
+  MicroClear:
+    name: "Microsomal Clearance"
+    units: "Log(mL/min/kg)"
+    admet_class: "Metabolism"
+    n_molecules: 731
+  HemoTox:
+    name: "Hemolytic Toxicity"
+    units: "Log(HD50)"
+    admet_class: "Toxicity"
+    n_molecules: 828
+  HepClear:
+    name: "Hepatic Clearance"
+    units: "Log(mL/min/kg)"
+    admet_class: "Metabolism"
+    n_molecules: 881
+  Caco2:
+    name: "Caco2 Permeability"
+    units: "Log(Papp)"
+    admet_class: "Absorption"
+    n_molecules: 910
+  Sol:
+    name: "Aqueous Solubility"
+    units: "LogS"
+    admet_class: "Absorption"
+    n_molecules: 1128
+  VDss:
+    name: "Volume of Distribution"
+    units: "Log(L/kg)"
+    admet_class: "Distribution"
+    n_molecules: 1130
+  HalfLife:
+    name: "Half-Life"
+    units: "Log(hours)"
+    admet_class: "Metabolism"
+    n_molecules: 1321
